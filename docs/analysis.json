@@ -1,26 +1,27 @@
 {
   "cycle": {
-    "generatedAt": "2026-11-28T22:44:06.122Z",
+    "generatedAt": "2026-11-29T03:18:57.792Z",
     "windowHours": 24,
-    "from": "2026-11-27T22:44:06.122Z",
-    "to": "2026-11-28T22:44:06.122Z"
+    "from": "2026-11-28T03:18:57.792Z",
+    "to": "2026-11-29T03:18:57.792Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 15,
+    "items": 13,
     "files": 3,
-    "withNew": 2,
-    "stale": 1,
+    "withNew": 0,
+    "stale": 3,
     "contested": 1,
     "echoed": 0,
     "americanItems": 4,
-    "archiveCycles": 1425
+    "archiveCycles": 1426
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
     "الكونغرس والتوازن السياسي الأمريكي",
     "مراكز الفكر",
+    "الإعلام المتخصص",
     "الملف الإسرائيلي والتركي",
     "الإعلام الدولي",
     "التقارير الرسمية الدورية",
@@ -44,13 +45,13 @@
         "المصادر الرسمية السورية",
         "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-11-28 22:44",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 4,
-      "score": 36,
+      "score": 27,
       "items": [
         {
           "source": "سانا — قسم السياسة",
@@ -61,7 +62,7 @@
           "link": "https://sana.sy/politics/2647872/",
           "publishedAt": "2026-11-28T19:50:40.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         },
         {
@@ -155,23 +156,21 @@
       "label": "الملف الإسرائيلي",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 3,
+      "independentSources": 2,
       "sources": [
         "North Press Agency (English)",
-        "تلفزيون سوريا",
-        "Al-Monitor"
+        "تلفزيون سوريا"
       ],
       "circles": [
-        "الإعلام السوري المستقل",
-        "الإعلام المتخصص"
+        "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-11-28 22:44",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 23,
+      "score": 9,
       "items": [
         {
           "source": "North Press Agency (English)",
@@ -199,7 +198,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -230,34 +229,6 @@
           ],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "Al-Monitor",
-          "sourceId": "al-monitor",
-          "circle": "الإعلام المتخصص",
-          "title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
-          "excerpt": "<p>Doctors Without Borders (MSF) voiced outrage on Saturday after an Israeli strike killed two staff members at a clinic in Gaza, while the Israeli military said the pair were Hamas \"terrorists\".</p> <p>The Friday night strike in Gaza City ",
-          "link": "https://www.al-monitor.com/originals/2026/11/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-hamas",
-          "publishedAt": "2026-11-28T01:30:21.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الاحتلال يتوغل في تل أحمر بريف القنيطرة ويقيم حاجزا لتفتيش المدنيين",
-          "excerpt": "توغلت قوات الاحتلال الإسرائيلي، الجمعة، في تل أحمر بالقرب من قرية عين النورية ​​​​​​​بريف القنيطرة الشمالي",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D8%AA%D9%84-%D8%A3%D8%AD%D9%85%D8%B1-%D8%A8%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%88%D9%8A%D9%82%D9%8A%D9%85-%D8%AD%D8%A7%D8%AC%D8%B2%D8%A7-%D9%84%D8%AA%D9%81%D8%AA%D9%8A%D8%B4-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86",
-          "publishedAt": "2026-11-27T22:52:07.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
         }
       ]
     },
@@ -273,7 +244,7 @@
       "circles": [
         "المصادر الرسمية السورية"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-11-28 17:03",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-11-28 22:44",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
