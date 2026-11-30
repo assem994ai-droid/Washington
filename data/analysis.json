@@ -1,28 +1,25 @@
 {
   "cycle": {
-    "generatedAt": "2026-11-29T20:37:06.580Z",
+    "generatedAt": "2026-11-30T02:11:45.375Z",
     "windowHours": 24,
-    "from": "2026-11-28T20:37:06.580Z",
-    "to": "2026-11-29T20:37:06.580Z"
+    "from": "2026-11-29T02:11:45.375Z",
+    "to": "2026-11-30T02:11:45.375Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 9,
+    "items": 13,
     "files": 4,
-    "withNew": 4,
-    "stale": 0,
+    "withNew": 1,
+    "stale": 3,
     "contested": 0,
-    "echoed": 0,
-    "americanItems": 1,
-    "archiveCycles": 1428
+    "echoed": 1,
+    "americanItems": 2,
+    "archiveCycles": 1429
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
-    "الكونغرس والتوازن السياسي الأمريكي",
     "مراكز الفكر",
-    "الإعلام المتخصص",
-    "الإعلام الدولي",
     "المصادر الرسمية السورية",
     "التقارير الرسمية الدورية",
     "الملف التركي",
@@ -30,6 +27,119 @@
   ],
   "errors": [],
   "files": [
+    {
+      "id": "israel",
+      "label": "الملف الإسرائيلي",
+      "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
+      "contested": false,
+      "independentSources": 5,
+      "sources": [
+        "The Hill — الكونغرس والسياسة الأمريكية",
+        "Al Jazeera English",
+        "Middle East Eye",
+        "The National",
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "الكونغرس والتوازن السياسي الأمريكي",
+        "الإعلام الدولي",
+        "الإعلام المتخصص",
+        "الإعلام السوري المستقل"
+      ],
+      "history": "تطوّر جديد — 4 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 4,
+      "stale": false,
+      "echoed": true,
+      "usItems": 1,
+      "score": 44,
+      "items": [
+        {
+          "source": "The Hill — الكونغرس والسياسة الأمريكية",
+          "sourceId": "thehill",
+          "circle": "الكونغرس والتوازن السياسي الأمريكي",
+          "title": "Israeli cabinet backs international force&#8217;s initial Gaza deployment",
+          "excerpt": "In a statement on Sunday, the Israeli cabinet said that the aim is “to disarm Hamas.”",
+          "link": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/",
+          "publishedAt": "2026-11-30T00:17:02.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "Al Jazeera English",
+          "sourceId": "aljazeera-en",
+          "circle": "الإعلام الدولي",
+          "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+          "excerpt": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+          "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+          "publishedAt": "2026-11-30T00:02:34.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Middle East Eye",
+          "sourceId": "mee",
+          "circle": "الإعلام المتخصص",
+          "title": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+          "excerpt": "<article data-history-node-id=\"451692\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/israel-approves-deployment-experimental-force-disarm-hamas-gaza\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.mid",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-approves-deployment-experimental-force-disarm-hamas-gaza",
+          "publishedAt": "2026-11-29T23:22:36.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "The National",
+          "sourceId": "the-national",
+          "circle": "الإعلام المتخصص",
+          "title": "Israel to allow pilot of International Stabilisation Force in Gaza",
+          "excerpt": "Israel's cabinet has approved an initial pilot of the International Stabilisation Force to enter Gaza to disarm Hamas, the Israeli foreign ministry said on Sunday.\"Israel's goal is clear and has not changed: the disarmament of Hamas,\" the m",
+          "link": "https://www.thenationalnews.com/news/mena/2026/11/29/israel-to-allow-pilot-of-international-stabilisation-force-in-gaza/",
+          "publishedAt": "2026-11-29T22:09:42.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "قوات الاحتلال الإسرائيلي تتوغل في وادي الرقاد بريف درعا",
+          "excerpt": "توغلت قوات الاحتلال الإسرائيلي، اليوم الأحد، في منطقة وادي الرقاد بريف درعا الغربي.",
+          "link": "https://www.syria.tv/%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%AA%D8%AA%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D9%88%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%AF-%D8%A8%D8%B1%D9%8A%D9%81-%D8%AF%D8%B1%D8%B9%D8%A7",
+          "publishedAt": "2026-11-29T18:39:53.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "عام على مجزرة بيت جن.. تقرير يوثق استمرار انتهاكات الاحتلال وتصاعد توغلاته",
+          "excerpt": "بعد عام على مجزرة بيت جن، استمرار التوغلات والقصف الإسرائيلي ومنع المزارعين من أراضيهم",
+          "link": "https://www.syria.tv/%D8%B9%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D9%85%D8%AC%D8%B2%D8%B1%D8%A9-%D8%A8%D9%8A%D8%AA-%D8%AC%D9%86-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D9%8A%D9%88%D8%AB%D9%82-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D8%AA%D9%87",
+          "publishedAt": "2026-11-29T08:37:07.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": true,
+          "us": false
+        }
+      ]
+    },
     {
       "id": "other",
       "label": "بنود خارج الملفات المعرّفة",
@@ -45,13 +155,13 @@
         "الملف الإسرائيلي والتركي",
         "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-11-29 20:37",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 1,
-      "score": 21,
+      "score": 12,
       "items": [
         {
           "source": "Jerusalem Post — الشرق الأوسط",
@@ -62,7 +172,7 @@
           "link": "https://www.jpost.com/middle-east/article-916504",
           "publishedAt": "2026-11-29T17:52:46.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -116,56 +226,6 @@
       ]
     },
     {
-      "id": "israel",
-      "label": "الملف الإسرائيلي",
-      "verification": "مصدر واحد",
-      "contested": false,
-      "independentSources": 1,
-      "sources": [
-        "تلفزيون سوريا"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل"
-      ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
-      "echoed": false,
-      "usItems": 0,
-      "score": 13,
-      "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "قوات الاحتلال الإسرائيلي تتوغل في وادي الرقاد بريف درعا",
-          "excerpt": "توغلت قوات الاحتلال الإسرائيلي، اليوم الأحد، في منطقة وادي الرقاد بريف درعا الغربي.",
-          "link": "https://www.syria.tv/%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%AA%D8%AA%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D9%88%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%AF-%D8%A8%D8%B1%D9%8A%D9%81-%D8%AF%D8%B1%D8%B9%D8%A7",
-          "publishedAt": "2026-11-29T18:39:53.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "عام على مجزرة بيت جن.. تقرير يوثق استمرار انتهاكات الاحتلال وتصاعد توغلاته",
-          "excerpt": "بعد عام على مجزرة بيت جن، استمرار التوغلات والقصف الإسرائيلي ومنع المزارعين من أراضيهم",
-          "link": "https://www.syria.tv/%D8%B9%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D9%85%D8%AC%D8%B2%D8%B1%D8%A9-%D8%A8%D9%8A%D8%AA-%D8%AC%D9%86-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D9%8A%D9%88%D8%AB%D9%82-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D8%AA%D9%87",
-          "publishedAt": "2026-11-29T08:37:07.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
       "id": "turkey",
       "label": "الملف التركي",
       "verification": "مصدر واحد",
@@ -177,13 +237,13 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-11-29 20:37",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 12,
+      "score": 3,
       "items": [
         {
           "source": "تلفزيون سوريا",
@@ -196,7 +256,7 @@
           "files": [
             "turkey"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         }
       ]
@@ -213,13 +273,13 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-11-29 20:37",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 8,
+      "score": -1,
       "items": [
         {
           "source": "تلفزيون سوريا",
@@ -232,7 +292,7 @@
           "files": [
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         }
       ]

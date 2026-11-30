@@ -1,17 +1,24 @@
 {
   "cycle": {
-    "generatedAt": "2026-11-29T20:37:06.580Z",
+    "generatedAt": "2026-11-30T02:11:45.375Z",
     "windowHours": 24,
-    "from": "2026-11-28T20:37:06.580Z",
-    "to": "2026-11-29T20:37:06.580Z"
+    "from": "2026-11-29T02:11:45.375Z",
+    "to": "2026-11-30T02:11:45.375Z"
   },
   "counts": {
-    "total": 9,
+    "total": 13,
     "byCircle": {
+      "الكونغرس والتوازن السياسي الأمريكي": 1,
+      "الإعلام الدولي": 1,
+      "الإعلام المتخصص": 2,
       "الإعلام السوري المستقل": 8,
       "الملف الإسرائيلي والتركي": 1
     },
     "bySource": {
+      "The Hill — الكونغرس والسياسة الأمريكية": 1,
+      "Al Jazeera English": 1,
+      "Middle East Eye": 1,
+      "The National": 1,
       "تلفزيون سوريا": 6,
       "Jerusalem Post — الشرق الأوسط": 1,
       "North Press Agency (English)": 2
@@ -19,6 +26,42 @@
   },
   "errors": [],
   "items": [
+    {
+      "source": "The Hill — الكونغرس والسياسة الأمريكية",
+      "sourceId": "thehill",
+      "circle": "الكونغرس والتوازن السياسي الأمريكي",
+      "title": "Israeli cabinet backs international force&#8217;s initial Gaza deployment",
+      "excerpt": "In a statement on Sunday, the Israeli cabinet said that the aim is “to disarm Hamas.”",
+      "link": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/",
+      "publishedAt": "2026-11-30T00:17:02.000Z"
+    },
+    {
+      "source": "Al Jazeera English",
+      "sourceId": "aljazeera-en",
+      "circle": "الإعلام الدولي",
+      "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+      "excerpt": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+      "publishedAt": "2026-11-30T00:02:34.000Z"
+    },
+    {
+      "source": "Middle East Eye",
+      "sourceId": "mee",
+      "circle": "الإعلام المتخصص",
+      "title": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+      "excerpt": "<article data-history-node-id=\"451692\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/israel-approves-deployment-experimental-force-disarm-hamas-gaza\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.mid",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-approves-deployment-experimental-force-disarm-hamas-gaza",
+      "publishedAt": "2026-11-29T23:22:36.000Z"
+    },
+    {
+      "source": "The National",
+      "sourceId": "the-national",
+      "circle": "الإعلام المتخصص",
+      "title": "Israel to allow pilot of International Stabilisation Force in Gaza",
+      "excerpt": "Israel's cabinet has approved an initial pilot of the International Stabilisation Force to enter Gaza to disarm Hamas, the Israeli foreign ministry said on Sunday.\"Israel's goal is clear and has not changed: the disarmament of Hamas,\" the m",
+      "link": "https://www.thenationalnews.com/news/mena/2026/11/29/israel-to-allow-pilot-of-international-stabilisation-force-in-gaza/",
+      "publishedAt": "2026-11-29T22:09:42.000Z"
+    },
     {
       "source": "تلفزيون سوريا",
       "sourceId": "syriatv-ar",
