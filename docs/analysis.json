@@ -1,71 +1,123 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-01T16:24:16.174Z",
+    "generatedAt": "2026-12-02T14:00:07.087Z",
     "windowHours": 24,
-    "from": "2026-11-30T16:24:16.174Z",
-    "to": "2026-12-01T16:24:16.174Z"
+    "from": "2026-12-01T14:00:07.087Z",
+    "to": "2026-12-02T14:00:07.087Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 19,
-    "files": 4,
-    "withNew": 4,
-    "stale": 0,
-    "contested": 1,
-    "echoed": 0,
-    "americanItems": 6,
-    "archiveCycles": 1432
+    "items": 26,
+    "files": 6,
+    "withNew": 5,
+    "stale": 1,
+    "contested": 2,
+    "echoed": 1,
+    "americanItems": 3,
+    "archiveCycles": 1433
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
+    "الكونغرس والتوازن السياسي الأمريكي",
     "مراكز الفكر",
     "الإعلام الدولي",
-    "المصادر الرسمية السورية",
-    "الملف التركي"
+    "الملف التركي",
+    "الملف الإسرائيلي"
   ],
   "errors": [],
   "files": [
     {
       "id": "israel",
       "label": "الملف الإسرائيلي",
-      "verification": "متنازع عليه — يحتاج تحققاً",
-      "contested": true,
-      "independentSources": 6,
+      "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
+      "contested": false,
+      "independentSources": 4,
       "sources": [
-        "North Press Agency (English)",
         "تلفزيون سوريا",
-        "Ynet News (English)",
-        "UN Press — بيانات الأمم المتحدة ومجلس الأمن",
-        "The Hill — الكونغرس والسياسة الأمريكية",
-        "Jerusalem Post — الشرق الأوسط"
+        "سانا — قسم السياسة",
+        "North Press Agency (English)",
+        "UN Press — بيانات الأمم المتحدة ومجلس الأمن"
       ],
       "circles": [
         "الإعلام السوري المستقل",
-        "الملف الإسرائيلي",
-        "التقارير الرسمية الدورية",
-        "الكونغرس والتوازن السياسي الأمريكي",
-        "الملف الإسرائيلي والتركي"
+        "المصادر الرسمية السورية",
+        "التقارير الرسمية الدورية"
       ],
-      "history": "تطوّر جديد — 5 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 9 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 5,
+      "newItems": 9,
       "stale": false,
-      "echoed": false,
-      "usItems": 3,
-      "score": 63,
+      "echoed": true,
+      "usItems": 0,
+      "score": 61,
       "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "بعد تصويت أممي واسع.. دمشق ترحب بتنامي الدعم الدولي وتؤكد عدم التنازل عن الجولان",
+          "excerpt": "أكدت الخارجية السورية تمسكها بالجولان المحتل رغم المحادثات الأمنية، وشكرت 138 دولة أيدت قراراً أممياً يطالب بانسحاب إسرائيل.",
+          "link": "https://www.syria.tv/%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B5%D9%88%D9%8A%D8%AA-%D8%A3%D9%85%D9%85%D9%8A-%D9%88%D8%A7%D8%B3%D8%B9-%D8%AF%D9%85%D8%B4%D9%82-%D8%AA%D8%B1%D8%AD%D8%A8-%D8%A8%D8%AA%D9%86%D8%A7%D9%85%D9%8A-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%88%D8%AA%D8%A4%D9%83%D8%AF-%D8%B9%D8%AF%D9%85-%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D8%B2%D9%84-%D8%B9%D9%86-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A7%D9%86",
+          "publishedAt": "2026-12-02T13:23:12.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "بريطانيا تؤكد أن الجولان أرض سورية محتلة ولا تعترف بضمّه",
+          "excerpt": "أكدت المملكة المتحدة أن الجولان أرض سورية محتلة، وأنها لا تعترف بضم ‏إسرائيل له، مشددة على أهمية احترام سيادة سوريا",
+          "link": "https://sana.sy/syria-and-the-world/2651286/",
+          "publishedAt": "2026-12-02T12:17:49.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "زيتون القنيطرة بين التجريف والمنع وغلاء الإنتاج.. مزارعون يخسرون أشجارا ورثوها",
+          "excerpt": "لم يكن المزارع حسن رشيد من جباتا الخشب ريف القنيطرة يتوقع أن ينتهي به الأمر واقفاً أمام أرضه عاجزاً عن الوصول إليها، بعدما أمضى عقوداً في رعاية أشجار الزيتون ال",
+          "link": "https://www.syria.tv/%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D9%81-%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%B9-%D9%88%D8%BA%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D9%85%D8%B2%D8%A7%D8%B1%D8%B9%D9%88%D9%86-%D9%8A%D8%AE%D8%B3%D8%B1%D9%88%D9%86-%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1%D8%A7-%D9%88%D8%B1%D8%AB%D9%88%D9%87%D8%A7",
+          "publishedAt": "2026-12-02T12:12:28.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "سوريا تشكر الدول التي صوتت لصالح قرار الجولان ‏المحتل بالجمعية العامة للأمم المتحدة",
+          "excerpt": "أعربت الجمهورية العربية السورية عن بالغ شكرها ‏وعميق امتنانها للدول الـ 138 التي صوّتت لصالح ‏قرار الجولان السوري في الجمعية العامة للأمم ‏المتحدة، الذي يؤكد بطلان فرض إسرائيل قوانينها ‏وإدارتها على الجولان المحتل، ويطالبها بالانسحاب من ‏كا",
+          "link": "https://sana.sy/syria-and-the-world/2651278/",
+          "publishedAt": "2026-12-02T12:10:22.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "North Press Agency (English)",
           "sourceId": "npasyria-en",
           "circle": "الإعلام السوري المستقل",
-          "title": "UN investigation reports Israel committed war crimes in Lebanon",
-          "excerpt": "QAMISHLI, Syria (North Press)- A United Nations investigation on Tuesday said Israel committed war crimes in Lebanon, citing widespread forced displacement in the south and drone strikes targeting civilians, including medical personnel. The",
-          "link": "https://npasyria.com/en/144218/",
-          "publishedAt": "2026-12-01T13:56:17.000Z",
+          "title": "UN General Assembly demands Israel withdraw from occupied Syrian Golan",
+          "excerpt": "QAMISHLI, Syria (North Press) – The United Nations General Assembly on Tuesday adopted a resolution demanding that Israel withdraw from all of the occupied Syrian Golan to the line of June 4, 1967, reaffirming Syria’s sovereignty over the t",
+          "link": "https://npasyria.com/en/144246/",
+          "publishedAt": "2026-12-02T11:43:40.000Z",
           "files": [
-            "israel",
-            "lebanon"
+            "israel"
           ],
           "seenBefore": false,
           "us": false
@@ -74,13 +126,12 @@
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
           "circle": "الإعلام السوري المستقل",
-          "title": "الطاقة قبل السياسة.. رؤية إسرائيلية لبناء مصالح في قطاع الطاقة مع سوريا ولبنان",
-          "excerpt": "طرح مركز أبحاث عبري تصوراً لبناء مصالح استراتيجية في قطاع الطاقة بين إسرائيل وسوريا ولبنان، عبر إمدادات الغاز الطبيعي والربط الكهربائي مع سوريا ولبنان",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%B1%D8%A4%D9%8A%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%85%D8%B5%D8%A7%D9%84%D8%AD-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%85%D8%B9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%84%D8%A8%D9%86%D8%A7%D9%86",
-          "publishedAt": "2026-12-01T09:18:02.000Z",
+          "title": "بتأييد 138 دولة.. زخم أممي متزايد للمطالبة بإنهاء الاحتلال الإسرائيلي للجولان",
+          "excerpt": "اعتمدت الجمعية العامة للأمم المتحدة قراراً يطالب بانسحاب إسرائيل من الجولان السوري، بتأييد 138 دولة، مقابل معارضة 7 وامتناع 3 دول.",
+          "link": "https://www.syria.tv/%D8%A8%D8%AA%D8%A3%D9%8A%D9%8A%D8%AF-138-%D8%AF%D9%88%D9%84%D8%A9-%D8%B2%D8%AE%D9%85-%D8%A3%D9%85%D9%85%D9%8A-%D9%85%D8%AA%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D9%84%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A9-%D8%A8%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%84%D9%84%D8%AC%D9%88%D9%84%D8%A7%D9%86",
+          "publishedAt": "2026-12-02T11:09:25.000Z",
           "files": [
-            "israel",
-            "lebanon"
+            "israel"
           ],
           "seenBefore": false,
           "us": false
@@ -89,10 +140,10 @@
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
           "circle": "الإعلام السوري المستقل",
-          "title": "\"إسرائيل\" أمام واقع سوري يترسّخ",
-          "excerpt": "منذ سقوط نظام بشار الأسد قبل عامين، وضعت إسرائيل مجموعة من الأهداف الاستراتيجية في سوريا، على رأسها فرض واقع احتلالي جديد في الجنوب، وتدمير ما تبقى من مقدرات..",
-          "link": "https://www.syria.tv/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A3%D9%85%D8%A7%D9%85-%D9%88%D8%A7%D9%82%D8%B9-%D8%B3%D9%88%D8%B1%D9%8A-%D9%8A%D8%AA%D8%B1%D8%B3%D9%91%D8%AE",
-          "publishedAt": "2026-12-01T02:45:05.000Z",
+          "title": "خلال تشرين الثاني 2026.. توثيق 345 انتهاكا للاحتلال الإسرائيلي في الجنوب السوري",
+          "excerpt": "وثّق مراسل تلفزيون سوريا 345 انتهاكاً في مناطق الجنوب السوري، خلال الفترة الممتدة من 1 إلى 30 تشرين الثاني 2026، تركز معظمها في..",
+          "link": "https://www.syria.tv/%D8%AE%D9%84%D8%A7%D9%84-%D8%AA%D8%B4%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-2026-%D8%AA%D9%88%D8%AB%D9%8A%D9%82-345-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A",
+          "publishedAt": "2026-12-02T10:26:43.000Z",
           "files": [
             "israel"
           ],
@@ -100,88 +151,31 @@
           "us": false
         },
         {
-          "source": "Ynet News (English)",
-          "sourceId": "ynet-en",
-          "circle": "الملف الإسرائيلي",
-          "title": "Trump meets Board of Peace officials as Israel clears way for foreign troops in Gaza",
-          "excerpt": "Moroccan and Ugandan troops could enter Gaza as early as January following months of US pressure; Trump meets Kushner, Witkoff, Blair and Mladenov as Netanyahu rejects accusations that Israel is delaying the ceasefire plan and demands Hamas",
-          "link": "https://www.ynetnews.com/article/rkqxuyijmx",
-          "publishedAt": "2026-11-30T23:39:51.000Z",
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "الاحتلال الإسرائيلي يتوغل بدبابتين في ريف القنيطرة ويفتح النار باتجاه وادي طعيم",
+          "excerpt": "توغلت قوات الاحتلال الإسرائيلي بدبابتين في منطقة المعكر غربي صيدا الحانوت بريف القنيطرة، وأطلقت النار باتجاه وادي طعيم، وفق مراسل تلفزيون سوريا.",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D8%A8%D8%AF%D8%A8%D8%A7%D8%A8%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%88%D9%8A%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D9%88%D8%A7%D8%AF%D9%8A-%D8%B7%D8%B9%D9%8A%D9%85",
+          "publishedAt": "2026-12-02T10:12:42.000Z",
           "files": [
             "israel"
           ],
           "seenBefore": false,
-          "us": true
+          "us": false
         },
         {
           "source": "UN Press — بيانات الأمم المتحدة ومجلس الأمن",
           "sourceId": "unpress",
           "circle": "التقارير الرسمية الدورية",
-          "title": "Security Council Hears Cautious Optimism as Hamas Pledges to Disarm, Israel Agrees to Accept Foreign Force in Gaza",
-          "excerpt": "A year after the Security Council endorsed a peace plan for Gaza, Hamas’ agreement to disarm and Israel’s decision to allow an International Stabilization Force to deploy in the Strip have raised hopes for a lasting settlement, but uncertai",
-          "link": "https://press.un.org/en/2026/sc16520.doc.htm",
-          "publishedAt": "2026-11-30T22:30:31.000Z",
-          "files": [
-            "israel",
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "The Hill — الكونغرس والسياسة الأمريكية",
-          "sourceId": "thehill",
-          "circle": "الكونغرس والتوازن السياسي الأمريكي",
-          "title": "Israel greenlights &#8216;initial pilot&#8217; of foreign peacekeepers in Gaza",
-          "excerpt": "Israel is going ahead with an “initial pilot” of foreign peacekeepers in Gaza, the Middle Eastern country said Sunday. “The cabinet decided this evening to allow an initial pilot of the International Stabilization Force (ISF) to enter Gaza ",
-          "link": "https://thehill.com/policy/defense/6249506-trump-peace-plan-gaza-security/",
-          "publishedAt": "2026-11-30T21:08:55.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": true
-        },
-        {
-          "source": "Ynet News (English)",
-          "sourceId": "ynet-en",
-          "circle": "الملف الإسرائيلي",
-          "title": "Netanyahu frustrated by Trump’s delay on Iran strike as cabinet clashes over Gaza aid",
-          "excerpt": "Netanyahu warned that Trump’s reluctance to decide on striking Iran could become more consequential once the new Congress takes office in January; Shin Bet chief David Zini warned that equipment entering Gaza could help Hamas rebuild its ca",
-          "link": "https://www.ynetnews.com/article/bjjkx8s1mx",
-          "publishedAt": "2026-11-30T19:57:17.000Z",
+          "title": "General Assembly Adopts Resolutions Urging Action to Peacefully Settle Question of Palestine, Demanding Israel Withdraw from Occupied Syrian Golan",
+          "excerpt": "The General Assembly today adopted a draft resolution aimed at peacefully settling the question of Palestine, following the 29 November observance of the International Day of Solidarity with the Palestinian People, along with a text demandi",
+          "link": "https://press.un.org/en/2026/ga12811.doc.htm",
+          "publishedAt": "2026-12-01T23:01:39.000Z",
           "files": [
             "israel"
           ],
           "seenBefore": false,
-          "us": true
-        },
-        {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "Israel has only partly met Gaza commitments, Board of Peace's Mladenov tells UN",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/747761' alt='Nickolay Mladenov, the high representative for the International Board of Peace overseeing the Israel-Hama",
-          "link": "https://www.jpost.com/middle-east/article-916631",
-          "publishedAt": "2026-11-30T17:43:55.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Israeli troops enter southern Syrian village in new incursion",
-          "excerpt": "QAMISHLI, Syria (North Press)&#8211; Israeli forces entered Maariya village in the Yarmouk Basin area of western Daraa countryside on Monday, deploying three military vehicles and personnel, amid Israeli helicopter flights over the area. Th",
-          "link": "https://npasyria.com/en/144199/",
-          "publishedAt": "2026-11-30T16:40:22.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
           "us": false
         }
       ]
@@ -189,21 +183,19 @@
     {
       "id": "other",
       "label": "بنود خارج الملفات المعرّفة",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 5,
+      "verification": "متنازع عليه — يحتاج تحققاً",
+      "contested": true,
+      "independentSources": 4,
       "sources": [
-        "The National",
-        "Al-Monitor",
-        "Jerusalem Post — الشرق الأوسط",
         "North Press Agency (English)",
-        "Ynet News (English)"
+        "تلفزيون سوريا",
+        "سانا — قسم السياسة",
+        "The National"
       ],
       "circles": [
-        "الإعلام المتخصص",
-        "الملف الإسرائيلي والتركي",
         "الإعلام السوري المستقل",
-        "الملف الإسرائيلي"
+        "المصادر الرسمية السورية",
+        "الإعلام المتخصص"
       ],
       "history": "تطوّر جديد — 8 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
@@ -214,37 +206,37 @@
       "score": 61,
       "items": [
         {
-          "source": "The National",
-          "sourceId": "the-national",
-          "circle": "الإعلام المتخصص",
-          "title": "Six people to face trial in Italy accused of funding Hamas under guise of humanitarian aid",
-          "excerpt": "Six people have been ordered to stand trial on charges of financing Hamas through charities operating in Italy.Prosecutors allege Palestinian activist Mohammad Hannoun and five others raised funds through charities purportedly set up for hu",
-          "link": "https://www.thenationalnews.com/news/europe/2026/12/01/six-people-to-face-trial-in-italy-accused-of-funding-hamas-under-guise-of-humanitarian-aid/",
-          "publishedAt": "2026-12-01T11:20:51.000Z",
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Syria rejects debts to Russia and Iran, minister says",
+          "excerpt": "QAMISHLI, Syria (North Press) -Syrian Finance Minister Mohammed Yisr Barnieh said on Wednesday that the government does not recognize what he described as “odious debts” owed to Russia and Iran, adding that the debts would be addressed in a",
+          "link": "https://npasyria.com/en/144250/",
+          "publishedAt": "2026-12-02T13:13:42.000Z",
           "files": [],
           "seenBefore": false,
           "us": false
         },
         {
-          "source": "Al-Monitor",
-          "sourceId": "al-monitor",
-          "circle": "الإعلام المتخصص",
-          "title": "Italian judge orders trial for six accused of financing Hamas through charities",
-          "excerpt": "<p>MILAN, Dec 1 (Reuters) - An Italian judge on Tuesday ordered six people, including Palestinian activist Mohammad Hannoun, to stand trial on charges of financing Hamas through charities operating in Italy, in a case that has drawn attenti",
-          "link": "https://www.al-monitor.com/originals/2026/12/italian-judge-orders-trial-six-accused-financing-hamas-through-charities",
-          "publishedAt": "2026-12-01T10:46:33.000Z",
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "قرار رئاسي أميركي يقرّ أهلية سوريا لتلقي مساعدات عسكرية",
+          "excerpt": "أقرّ الرئيس الأميركي دونالد ترمب أهلية سوريا لتلقي مساعدات عسكرية ومواد وخدمات دفاعية، معتبراً أن تقديمها يعزز أمن الولايات المتحدة والسلام العالمي.",
+          "link": "https://www.syria.tv/%D9%82%D8%B1%D8%A7%D8%B1-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D9%82%D8%B1%D9%91-%D8%A3%D9%87%D9%84%D9%8A%D8%A9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%84%D8%AA%D9%84%D9%82%D9%8A-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9",
+          "publishedAt": "2026-12-02T12:22:05.000Z",
           "files": [],
           "seenBefore": false,
-          "us": false
+          "us": true
         },
         {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "Trump calls Eisenkot for first time, discusses Iran, Hamas, expanding Abraham Accords",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3668,w_5500/743849' alt='Gadi Eisenkot, leader of the Yashar party, leaves after voting during the national election, in Herzliya, ",
-          "link": "https://www.jpost.com/middle-east/article-916688",
-          "publishedAt": "2026-12-01T08:07:44.000Z",
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "ترامب يقرّ أهلية سوريا لتلقي المساعدات العسكرية الأمريكية",
+          "excerpt": "أقرّ الرئيس الأمريكي دونالد ترامب أهلية الجمهورية العربية السورية لتلقي ‏المساعدات العسكرية والمواد والخدمات الدفاعية الأمريكية",
+          "link": "https://sana.sy/politics/2651237/",
+          "publishedAt": "2026-12-02T11:08:24.000Z",
           "files": [],
           "seenBefore": false,
           "us": true
@@ -253,10 +245,10 @@
           "source": "North Press Agency (English)",
           "sourceId": "npasyria-en",
           "circle": "الإعلام السوري المستقل",
-          "title": "Paris court sentences French woman who joined ISIS in Syria to 16 years",
-          "excerpt": "QAMISHLI, Syria (North Press) – A Paris court on Monday sentenced a French mother of five who became a propagandist and recruiter for the Islamic State (ISIS) in Syria to 16 years in prison. Emilie König, 41, who is listed by the United Nat",
-          "link": "https://npasyria.com/en/144212/",
-          "publishedAt": "2026-12-01T06:28:39.000Z",
+          "title": "Kurdistan, Iraq leaders reach agreement on three of four disputed issues",
+          "excerpt": "QAMISHLI, Syria (North Press) – Kurdish and Iraqi leaders on Tuesday reached agreements on three of four issues discussed during national dialogue talks in Baghdad, with a joint committee set to follow up on the remaining disputes between t",
+          "link": "https://npasyria.com/en/144234/",
+          "publishedAt": "2026-12-02T06:08:09.000Z",
           "files": [],
           "seenBefore": false,
           "us": false
@@ -265,46 +257,46 @@
           "source": "The National",
           "sourceId": "the-national",
           "circle": "الإعلام المتخصص",
-          "title": "Nusseibeh's UN bid gains ground, Iran's currency dives and UAE reduces petrol prices",
-          "excerpt": "In today's episode of Trending Middle East, Costa Rica's Rebeca Grynspan leads the race to become the next UN secretary general, but the UAE's Lana Nusseibeh is gaining ground. Lebanese authorities arrest Bassam Al Hassan, a former senior m",
-          "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/01/nusseibehs-un-bid-gains-ground-irans-currency-dives-and-uae-reduces-petrol-prices/",
-          "publishedAt": "2026-12-01T05:48:08.000Z",
+          "title": "Jordan pays compensation to families of civilians killed in Syria strikes",
+          "excerpt": "Jordan has paid compensation to the families of civilians killed in the kingdom's air strikes on southern Syria.On Tuesday, Jordanian Foreign Minister Ayman Safadi and Syrian Foreign Minister Asaad Al Shibani met relatives of the civilians ",
+          "link": "https://www.thenationalnews.com/news/mena/2026/12/02/jordan-pays-compensation-to-families-of-civilians-killed-in-syria-strikes/",
+          "publishedAt": "2026-12-02T06:02:47.000Z",
           "files": [],
           "seenBefore": false,
           "us": false
         },
         {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "White House: Trump remains committed to disarming Hamas after Gaza briefing",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2324,w_3486/748663' alt='US President Donald Trump holds a signed resolution, during the inaugural Board of Peace meeting at the U.",
-          "link": "https://www.jpost.com/middle-east/article-916674",
-          "publishedAt": "2026-12-01T01:26:49.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": true
-        },
-        {
-          "source": "Ynet News (English)",
-          "sourceId": "ynet-en",
-          "circle": "الملف الإسرائيلي",
-          "title": "'Loved Jihad from a young age': Report identifies 800 Hamas, Islamic Jihad terrorists linked to UNRWA schools",
-          "excerpt": "UN Watch investigation draws on terrorist organizations' own records to identify 800 operatives who studied or worked at UNRWA schools before joining armed groups; report raises questions about the agency's neutrality ahead of a UN vote to ",
-          "link": "https://www.ynetnews.com/article/ryzodziy7l",
-          "publishedAt": "2026-11-30T21:28:42.000Z",
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "اللاذقية تبدأ تنفيذ قرار حظر سير الدراجات النارية ليلاً وحجز المخالفة منها",
+          "excerpt": "باشرت قوى الأمن الداخلي في محافظة اللاذقية، مساء الثلاثاء، تنفيذ حملة لحجز الدراجات النارية المخالفة لقرار المحافظة القاضي بمنع سيرها خلال ساعات الليل..",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D9%84%D8%A7%D8%B0%D9%82%D9%8A%D8%A9-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D9%82%D8%B1%D8%A7%D8%B1-%D8%AD%D8%B8%D8%B1-%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D8%B1%D9%8A%D8%A9-%D9%84%D9%8A%D9%84%D8%A7%D9%8B-%D9%88%D8%AD%D8%AC%D8%B2-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9-%D9%85%D9%86%D9%87%D8%A7",
+          "publishedAt": "2026-12-01T23:39:06.000Z",
           "files": [],
           "seenBefore": false,
           "us": false
         },
         {
-          "source": "Ynet News (English)",
-          "sourceId": "ynet-en",
-          "circle": "الملف الإسرائيلي",
-          "title": "Wanted over chemical massacre and reportedly protected by US: Assad aide arrested in Beirut",
-          "excerpt": "Bassam al-Hassan was arrested on a French warrant over the 2013 chemical attacks in Syria; a BBC and NPR investigation found he received US protection and financial assistance in exchange for intelligence, including information on missing j",
-          "link": "https://www.ynetnews.com/article/rjadfmsymx",
-          "publishedAt": "2026-11-30T16:38:59.000Z",
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Child killed, two injured in landmine blast in Damascus countryside",
+          "excerpt": "QAMISHLI, Syria (North Press) -A child was killed and two people injured on Tuesday in a landmine explosion east of Dumayr city in Damascus countryside. State media reported that Syrian Arab Red Crescent teams transported the injured to al-",
+          "link": "https://npasyria.com/en/144231/",
+          "publishedAt": "2026-12-01T18:43:48.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Syrian authorities foil sabotage plot in Damascus countryside",
+          "excerpt": "QAMISHLI, Syria (North Press) – Syrian internal security forces said on Tuesday they had dismantled a cell and foiled a sabotage plot in Sayyida Zainab, Damascus countryside, arresting two suspects and seizing explosive devices. The state-r",
+          "link": "https://npasyria.com/en/144224/",
+          "publishedAt": "2026-12-01T17:14:51.000Z",
           "files": [],
           "seenBefore": false,
           "us": false
@@ -314,14 +306,162 @@
     {
       "id": "diplomacy",
       "label": "الحراك الدبلوماسي حول سوريا",
-      "verification": "مصدر واحد",
+      "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 1,
+      "independentSources": 3,
       "sources": [
-        "Ynet News (English)"
+        "تلفزيون سوريا",
+        "North Press Agency (English)",
+        "سانا — قسم السياسة"
       ],
       "circles": [
-        "الملف الإسرائيلي"
+        "الإعلام السوري المستقل",
+        "المصادر الرسمية السورية"
+      ],
+      "history": "تطوّر جديد — 5 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 5,
+      "stale": false,
+      "echoed": false,
+      "usItems": 0,
+      "score": 34,
+      "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "مباحثات أممية مع المركزي السوري لمعالجة فجوة أسعار الصرف",
+          "excerpt": "أكدت الأمم المتحدة في سوريا أن السياسات النقدية هي مسؤولية الحكومة، مثمنة الشراكة معها لمعالجة فجوة أسعار الصرف ودعم التعافي.",
+          "link": "https://www.syria.tv/%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%D8%A7%D8%AA-%D8%A3%D9%85%D9%85%D9%8A%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D9%84%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9-%D9%81%D8%AC%D9%88%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B5%D8%B1%D9%81",
+          "publishedAt": "2026-12-02T07:42:25.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Barzani reiterates Kurdistan&#8217;s constitutional status during talks with Baghdad",
+          "excerpt": "QAMISHLI, Syria (North Press) – Kurdistan Region Prime Minister Masrour Barzani on Tuesday said the Kurdish people would never surrender their constitutional rights, as Kurdish leaders presented a united front during high-level talks with I",
+          "link": "https://npasyria.com/en/144237/",
+          "publishedAt": "2026-12-02T06:46:34.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "بعد غارات درعا.. الشيباني والصفدي يلتقيان ذوي الضحايا ويعلنان إنهاء تبعات الحادث",
+          "excerpt": "أعلنت سوريا والأردن تسوية جميع تبعات حادثة درعا، بعد تسليم الجانب الأردني القيمة المتفق عليها لذوي الضحايا، خلال مباحثات الشيباني والصفدي في دمشق.",
+          "link": "https://www.syria.tv/%D8%A8%D8%B9%D8%AF-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AF%D8%B1%D8%B9%D8%A7-%D8%A7%D9%84%D8%B4%D9%8A%D8%A8%D8%A7%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%B5%D9%81%D8%AF%D9%8A-%D9%8A%D9%84%D8%AA%D9%82%D9%8A%D8%A7%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7-%D9%88%D9%8A%D8%B9%D9%84%D9%86%D8%A7%D9%86-%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%AA%D8%A8%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%D8%AB",
+          "publishedAt": "2026-12-01T20:20:22.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "الأمم المتحدة: معالجة ملف المفقودين في سوريا يتطلب دعماً دولياً",
+          "excerpt": "أكدت رئيسة المؤسسة المستقلة المعنية بالمفقودين في سوريا التابعة للأمم المتحدة ‌‏كارلا كينتانا، أن معالجة ملف المفقودين في سوريا تتطلب دعماً ‏دولياً، وتمثل ‏ضرورة إنسانية وركيزة أساسية لتحقيق الاستقرار في البلاد وبناء ‏سلام دائم.‏",
+          "link": "https://sana.sy/politics/2650641/",
+          "publishedAt": "2026-12-01T17:56:19.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "الشيباني والصفدي يبحثان في دمشق تعزيز الشراكة الاستراتيجية وتسوية تداعيات ‏حادثة درعا",
+          "excerpt": "أكد وزير الخارجية والمغتربين أسعد حسن الشيباني ونائب رئيس الوزراء ووزير ‏الخارجية وشؤون المغتربين الأردني أيمن الصفدي، خلال مباحثات موسعة في دمشق ‏اليوم الثلاثاء، الحرص على تعزيز العلاقات الثنائية والارتقاء بها إلى شراكة ‏استراتيجية، ومواصل",
+          "link": "https://sana.sy/politics/2650620/",
+          "publishedAt": "2026-12-01T17:45:37.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        }
+      ]
+    },
+    {
+      "id": "turkey",
+      "label": "الملف التركي",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 2,
+      "sources": [
+        "سانا — قسم السياسة",
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "المصادر الرسمية السورية",
+        "الإعلام السوري المستقل"
+      ],
+      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 2,
+      "stale": false,
+      "echoed": false,
+      "usItems": 0,
+      "score": 20,
+      "items": [
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "بعد إغلاقها 15 عاماً.. الشيباني يفتتح السفارة السورية في أنقرة",
+          "excerpt": "افتتح وزير الخارجية والمغتربين أسعد حسن الشيباني اليوم الأربعاء سفارة الجمهورية العربية السورية في العاصمة التركية أنقرة، وذلك بحضور نائب وزير الخارجية التركي موسى كولا كليكايا، ونائب وزير الداخلية التركي محمد جانغير، وعدد من السفراء والقائ",
+          "link": "https://sana.sy/syria-and-the-world/2651346/",
+          "publishedAt": "2026-12-02T13:39:10.000Z",
+          "files": [
+            "turkey",
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "بعد إغلاق دام 14 عاما.. السفارة السورية في أنقرة تستعد لفتح أبوابها",
+          "excerpt": "سيعاد افتتاح السفارة السورية في أنقرة اليوم بعد إغلاق دام 14 عاماً، بالتزامن مع لقاء مرتقب لوزير الخارجية أسعد الشيباني بالجالية السورية.",
+          "link": "https://www.syria.tv/%D8%A8%D8%B9%D8%AF-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%AF%D8%A7%D9%85-14-%D8%B9%D8%A7%D9%85%D8%A7-%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A3%D9%86%D9%82%D8%B1%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D9%81%D8%AA%D8%AD-%D8%A3%D8%A8%D9%88%D8%A7%D8%A8%D9%87%D8%A7",
+          "publishedAt": "2026-12-02T10:59:30.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": false,
+          "us": false
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "label": "ملف الاقتصاد وإعادة الإعمار",
+      "verification": "متنازع عليه — يحتاج تحققاً",
+      "contested": true,
+      "independentSources": 1,
+      "sources": [
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "الإعلام السوري المستقل"
       ],
       "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
@@ -329,18 +469,18 @@
       "stale": false,
       "echoed": false,
       "usItems": 1,
-      "score": 11,
+      "score": 14,
       "items": [
         {
-          "source": "Ynet News (English)",
-          "sourceId": "ynet-en",
-          "circle": "الملف الإسرائيلي",
-          "title": "Eisenkot holds first talks with Trump: ‘Looking forward to working with you’",
-          "excerpt": "Is the White House preparing for a change of leadership in Israel? After opposing new strikes on Iran before a stable government is formed, Trump spoke with Eisenkot about the Iranian threat, disarming Hamas and expanding the Abraham Accord",
-          "link": "https://www.ynetnews.com/article/hyhxhj2jqe",
-          "publishedAt": "2026-12-01T06:17:50.000Z",
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "وفد سوري أميركي: واشنطن تراجع قيود سفر السوريين والتحويلات تنتظر ضمانات مصرفية",
+          "excerpt": "ناقشت شخصيات الجالية السورية الأميركية في واشنطن ملف القيود المفروضة على دخول السوريين إلى الولايات المتحدة، والتحويلات المصرفية، وفرص الانفتاح الاقتصادي.",
+          "link": "https://www.syria.tv/%D9%88%D9%81%D8%AF-%D8%B3%D9%88%D8%B1%D9%8A-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%82%D9%8A%D9%88%D8%AF-%D8%B3%D9%81%D8%B1-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%8A%D9%84%D8%A7%D8%AA-%D8%AA%D9%86%D8%AA%D8%B8%D8%B1-%D8%B6%D9%85%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D8%A9",
+          "publishedAt": "2026-12-02T06:45:04.000Z",
           "files": [
-            "diplomacy"
+            "economy"
           ],
           "seenBefore": false,
           "us": true
@@ -359,13 +499,13 @@
       "circles": [
         "الملف الإسرائيلي والتركي"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-01 16:24",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 8,
+      "score": -1,
       "items": [
         {
           "source": "Jerusalem Post — الشرق الأوسط",
@@ -378,7 +518,7 @@
           "files": [
             "lebanon"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         }
       ]
