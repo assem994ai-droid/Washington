@@ -1,20 +1,20 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-05T00:14:34.653Z",
+    "generatedAt": "2026-12-05T07:55:46.287Z",
     "windowHours": 24,
-    "from": "2026-12-04T00:14:34.653Z",
-    "to": "2026-12-05T00:14:34.653Z"
+    "from": "2026-12-04T07:55:46.287Z",
+    "to": "2026-12-05T07:55:46.287Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
     "items": 31,
     "files": 5,
-    "withNew": 3,
-    "stale": 2,
-    "contested": 0,
+    "withNew": 2,
+    "stale": 3,
+    "contested": 1,
     "echoed": 1,
     "americanItems": 4,
-    "archiveCycles": 1437
+    "archiveCycles": 1438
   },
   "emptyCircles": [
     "الكونغرس",
@@ -29,202 +29,17 @@
   "errors": [],
   "files": [
     {
-      "id": "israel",
-      "label": "الملف الإسرائيلي",
-      "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
-      "contested": false,
-      "independentSources": 6,
-      "sources": [
-        "تلفزيون سوريا",
-        "سانا — قسم السياسة",
-        "Middle East Eye",
-        "The National",
-        "Al-Monitor",
-        "North Press Agency (English)"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل",
-        "المصادر الرسمية السورية",
-        "الإعلام المتخصص"
-      ],
-      "history": "تطوّر جديد — 6 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 6,
-      "stale": false,
-      "echoed": true,
-      "usItems": 0,
-      "score": 57,
-      "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "علبي: التوترات الأمنية في جنوبي سوريا نتيجة مباشرة لسياسات الاحتلال الإسرائيلي",
-          "excerpt": "أكد مندوب سوريا الدائم لدى الأمم المتحدة إبراهيم علبي، أن التوترات الأمنية في الجنوب السوري، هي نتيجة مباشرة لتجاوزات الاحتلال الإسرائيلي، مشدداً على وجوب احترا",
-          "link": "https://www.syria.tv/%D8%B9%D9%84%D8%A8%D9%8A-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%86%D8%AA%D9%8A%D8%AC%D8%A9-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9-%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
-          "publishedAt": "2026-12-04T23:48:19.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "علبي: الإجراءات الإسرائيلية هي سبب التحديات الأمنية في جنوب سوريا",
-          "excerpt": "أكد مندوب سوريا الدائم لدى الأمم المتحدة إبراهيم علبي أن التحديات الأمنية في جنوب سوريا هي نتيجة مباشرة للإجراءات التي اتخذها الاحتلال الإسرائيلي بهدف خلق فراغ أمني، وتقييد عمليات قوات الأمم المتحدة، والإضرار بالمدنيين السوريين.",
-          "link": "https://sana.sy/syria-and-the-world/2653984/",
-          "publishedAt": "2026-12-04T23:10:15.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الاحتلال يستهدف بقصف مدفعي أطراف بلدة بيت جن بريف دمشق الغربي",
-          "excerpt": "أفاد مراسل تلفزيون سوريا، الجمعة، بسقوط أربع قذائف مدفعية أطلقتها قوات الاحتلال الإسرائيلي على أطراف بلدة بيت جن في ريف دمشق الغربي.",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A8%D9%82%D8%B5%D9%81-%D9%85%D8%AF%D9%81%D8%B9%D9%8A-%D8%A3%D8%B7%D8%B1%D8%A7%D9%81-%D8%A8%D9%84%D8%AF%D8%A9-%D8%A8%D9%8A%D8%AA-%D8%AC%D9%86-%D8%A8%D8%B1%D9%8A%D9%81-%D8%AF%D9%85%D8%B4%D9%82-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A",
-          "publishedAt": "2026-12-04T21:17:15.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "إسرائيل تنتهك اتفاق 1974 وسفيرها لدى الأمم المتحدة يحمل دمشق مسؤولية التصعيد",
-          "excerpt": "صعّدت إسرائيل عملياتها العسكرية في جنوبي سوريا، الجمعة، في خرق لاتفاق فض الاشتباك لعام 1974",
-          "link": "https://www.syria.tv/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D9%86%D8%AA%D9%87%D9%83-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-1974-%D9%88%D8%B3%D9%81%D9%8A%D8%B1%D9%87%D8%A7-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%8A%D8%AD%D9%85%D9%84-%D8%AF%D9%85%D8%B4%D9%82-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF",
-          "publishedAt": "2026-12-04T19:57:21.000Z",
-          "files": [
-            "israel",
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الاحتلال يجدد عدوانه على وادي عابدين غربي درعا ويتوغل في المنطقة العازلة",
-          "excerpt": "أفاد مراسل تلفزيون سوريا، مساء الجمعة، بأن قوات الاحتلال الإسرائيلي جددت عدوانها على الموقع نفسه في وادي عابدين غربي درعا، الذي ادّعت في وقت سابق استهداف مجموعة",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%AC%D8%AF%D8%AF-%D8%B9%D8%AF%D9%88%D8%A7%D9%86%D9%87-%D8%B9%D9%84%D9%89-%D9%88%D8%A7%D8%AF%D9%8A-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%AF%D8%B1%D8%B9%D8%A7-%D9%88%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B2%D9%84%D8%A9",
-          "publishedAt": "2026-12-04T19:37:25.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "Operation in southern Syria ends after six 'suspects' are 'eliminated': Israeli military",
-          "excerpt": "<article data-history-node-id=\"451941\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/operation-southern-syria-ends-after-six-suspects-eliminated-israeli\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/operation-southern-syria-ends-after-six-suspects-eliminated-israeli",
-          "publishedAt": "2026-12-04T18:57:58.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "The National",
-          "sourceId": "the-national",
-          "circle": "الإعلام المتخصص",
-          "title": "Israeli military says it 'eliminated' six armed men in southern Syria",
-          "excerpt": "​Israel's military said ⁠it \"eliminated\" six ⁠armed men near its \"security zone\" in ⁠southern Syria on Friday after they fired at an Israeli drone, which fell in the area.The ⁠military said it ⁠deployed artillery, tanks ‌and helicopters and",
-          "link": "https://www.thenationalnews.com/news/mena/2026/12/04/israeli-military-says-it-eliminated-six-armed-men-in-southern-syria/",
-          "publishedAt": "2026-12-04T17:25:57.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "Al-Monitor",
-          "sourceId": "al-monitor",
-          "circle": "الإعلام المتخصص",
-          "title": "Israeli military says it killed six armed men in south Syria buffer zone",
-          "excerpt": "The Israeli military is investigating whether the cell that approached the border was linked to Iran or to the Islamic State.",
-          "link": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-killed-six-armed-men-south-syria-buffer-zone",
-          "publishedAt": "2026-12-04T16:36:36.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Israeli military says combat helicopter hit in southern Syria",
-          "excerpt": "QAMISHLI, Syria (North Press)- An Israeli combat helicopter was hit by small-arms fire during a military operation in southern Syria on Friday, sustaining minor damage, the Israeli military said. The military said the helicopter was deploye",
-          "link": "https://npasyria.com/en/144313/",
-          "publishedAt": "2026-12-04T16:33:24.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "إصابة شاب برصاص الاحتلال الإسرائيلي في بلدة الرفيد جنوبي القنيطرة",
-          "excerpt": "أصيب شاب، اليوم الجمعة، برصاص قوات الاحتلال الإسرائيلي في بلدة الرفيد بريف القنيطرة الجنوبي",
-          "link": "https://www.syria.tv/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B4%D8%A7%D8%A8-%D8%A8%D8%B1%D8%B5%D8%A7%D8%B5-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%A8%D9%84%D8%AF%D8%A9-%D8%A7%D9%84%D8%B1%D9%81%D9%8A%D8%AF-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9",
-          "publishedAt": "2026-12-04T11:26:57.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "أذربيجان وجنوبي سوريا.. حدود الجنون الإسرائيلي",
-          "excerpt": "لم تقتصر تداعيات انتصار ثورة الشعب السوري العظيم والتي أدت إلى سقوط النظام في العام 2024 على داخل البلاد وحسب، بل غيرت ديناميات المنطقة والعالم بشكل واضح..",
-          "link": "https://www.syria.tv/%D8%A3%D8%B0%D8%B1%D8%A8%D9%8A%D8%AC%D8%A7%D9%86-%D9%88%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
-          "publishedAt": "2026-12-04T03:43:38.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
       "id": "other",
       "label": "بنود خارج الملفات المعرّفة",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 6,
+      "verification": "متنازع عليه — يحتاج تحققاً",
+      "contested": true,
+      "independentSources": 5,
       "sources": [
         "Al-Monitor",
         "تلفزيون سوريا",
         "Jerusalem Post — الشرق الأوسط",
         "North Press Agency (English)",
-        "سانا — قسم السياسة",
-        "The National"
+        "سانا — قسم السياسة"
       ],
       "circles": [
         "الإعلام المتخصص",
@@ -232,13 +47,13 @@
         "الملف الإسرائيلي والتركي",
         "المصادر الرسمية السورية"
       ],
-      "history": "تطوّر جديد — 4 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 4,
+      "newItems": 1,
       "stale": false,
       "echoed": false,
       "usItems": 3,
-      "score": 56,
+      "score": 44,
       "items": [
         {
           "source": "Al-Monitor",
@@ -249,7 +64,7 @@
           "link": "https://www.al-monitor.com/originals/2026/12/france-expels-pro-palestinian-swedish-academic",
           "publishedAt": "2026-12-04T23:30:24.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -261,7 +76,7 @@
           "link": "https://www.al-monitor.com/originals/2026/12/qatars-emir-trump-discuss-regional-diplomacy-maritime-security-and-gaza",
           "publishedAt": "2026-12-04T20:46:41.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         },
         {
@@ -273,7 +88,7 @@
           "link": "https://www.syria.tv/%D8%B0%D8%B1%D9%8A%D8%B9%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%B9%D8%A8%D8%B1%D9%8A-%D9%85%D9%82%D8%AA%D9%84-6-%D9%85%D8%B3%D9%84%D8%AD%D9%8A%D9%86-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
           "publishedAt": "2026-12-04T18:57:08.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -284,6 +99,18 @@
           "excerpt": "كشف تحقيق استقصائي أعدّه فريق \"مراقبون\" في قناة \"فرانس 24\" عن مؤشرات على إعادة نشر مقاتلين أفغان من ميليشيا \"فاطميون\"، التي قاتلت إلى جانب النظام المخلوع في سور",
           "link": "https://www.syria.tv/%D9%85%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D9%8A%D8%AA%D8%B9%D9%82%D8%A8-%D9%85%D8%B5%D9%8A%D8%B1-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D9%8A-%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D9%81%D8%A7%D8%B7%D9%85%D9%8A%D9%88%D9%86",
           "publishedAt": "2026-12-04T18:54:23.000Z",
+          "files": [],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "Al-Monitor",
+          "sourceId": "al-monitor",
+          "circle": "الإعلام المتخصص",
+          "title": "Iran's debt dispute with Syria exposes Tehran's lost influence: What to know",
+          "excerpt": "Tehran is demanding repayment from a government that rejects the obligations of its deposed predecessor, as the $30 billion question hangs over Iran's relationship with post-Assad Syria.",
+          "link": "https://www.al-monitor.com/originals/2026/12/irans-debt-dispute-syria-exposes-tehrans-lost-influence-what-know",
+          "publishedAt": "2026-12-04T18:48:44.000Z",
           "files": [],
           "seenBefore": false,
           "us": false
@@ -383,16 +210,189 @@
           "files": [],
           "seenBefore": true,
           "us": false
+        }
+      ]
+    },
+    {
+      "id": "israel",
+      "label": "الملف الإسرائيلي",
+      "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
+      "contested": false,
+      "independentSources": 6,
+      "sources": [
+        "North Press Agency (English)",
+        "Middle East Eye",
+        "تلفزيون سوريا",
+        "سانا — قسم السياسة",
+        "The National",
+        "Al-Monitor"
+      ],
+      "circles": [
+        "الإعلام السوري المستقل",
+        "الإعلام المتخصص",
+        "المصادر الرسمية السورية"
+      ],
+      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 2,
+      "stale": false,
+      "echoed": true,
+      "usItems": 0,
+      "score": 41,
+      "items": [
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Syria, Israel trade accusations after deadly clashes in south",
+          "excerpt": "QAMISHLI, Syria (North Press) – Syria and Israel exchanged accusations at the United Nations on Saturday following deadly clashes in southern Syria, as an Israeli military operation against six armed men and reports of further Israeli incur",
+          "link": "https://npasyria.com/en/144319/",
+          "publishedAt": "2026-12-05T06:30:27.000Z",
+          "files": [
+            "israel",
+            "economy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Middle East Eye",
+          "sourceId": "mee",
+          "circle": "الإعلام المتخصص",
+          "title": "Israeli army shells Quneitra outskirts, targets Raqqad Valley in Syria",
+          "excerpt": "<article data-history-node-id=\"451961\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-shells-outskirts-quneitra-fires-mortar-raqqad-valley-syria\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https:/",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-shells-outskirts-quneitra-fires-mortar-raqqad-valley-syria",
+          "publishedAt": "2026-12-05T06:06:41.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "علبي: التوترات الأمنية في جنوبي سوريا نتيجة مباشرة لسياسات الاحتلال الإسرائيلي",
+          "excerpt": "أكد مندوب سوريا الدائم لدى الأمم المتحدة إبراهيم علبي، أن التوترات الأمنية في الجنوب السوري، هي نتيجة مباشرة لتجاوزات الاحتلال الإسرائيلي، مشدداً على وجوب احترا",
+          "link": "https://www.syria.tv/%D8%B9%D9%84%D8%A8%D9%8A-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%86%D8%AA%D9%8A%D8%AC%D8%A9-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9-%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
+          "publishedAt": "2026-12-04T23:48:19.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "علبي: الإجراءات الإسرائيلية هي سبب التحديات الأمنية في جنوب سوريا",
+          "excerpt": "أكد مندوب سوريا الدائم لدى الأمم المتحدة إبراهيم علبي أن التحديات الأمنية في جنوب سوريا هي نتيجة مباشرة للإجراءات التي اتخذها الاحتلال الإسرائيلي بهدف خلق فراغ أمني، وتقييد عمليات قوات الأمم المتحدة، والإضرار بالمدنيين السوريين.",
+          "link": "https://sana.sy/syria-and-the-world/2653984/",
+          "publishedAt": "2026-12-04T23:10:15.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "الاحتلال يستهدف بقصف مدفعي أطراف بلدة بيت جن بريف دمشق الغربي",
+          "excerpt": "أفاد مراسل تلفزيون سوريا، الجمعة، بسقوط أربع قذائف مدفعية أطلقتها قوات الاحتلال الإسرائيلي على أطراف بلدة بيت جن في ريف دمشق الغربي.",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A8%D9%82%D8%B5%D9%81-%D9%85%D8%AF%D9%81%D8%B9%D9%8A-%D8%A3%D8%B7%D8%B1%D8%A7%D9%81-%D8%A8%D9%84%D8%AF%D8%A9-%D8%A8%D9%8A%D8%AA-%D8%AC%D9%86-%D8%A8%D8%B1%D9%8A%D9%81-%D8%AF%D9%85%D8%B4%D9%82-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A",
+          "publishedAt": "2026-12-04T21:17:15.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "إسرائيل تنتهك اتفاق 1974 وسفيرها لدى الأمم المتحدة يحمل دمشق مسؤولية التصعيد",
+          "excerpt": "صعّدت إسرائيل عملياتها العسكرية في جنوبي سوريا، الجمعة، في خرق لاتفاق فض الاشتباك لعام 1974",
+          "link": "https://www.syria.tv/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D9%86%D8%AA%D9%87%D9%83-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-1974-%D9%88%D8%B3%D9%81%D9%8A%D8%B1%D9%87%D8%A7-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%8A%D8%AD%D9%85%D9%84-%D8%AF%D9%85%D8%B4%D9%82-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF",
+          "publishedAt": "2026-12-04T19:57:21.000Z",
+          "files": [
+            "israel",
+            "diplomacy"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "الاحتلال يجدد عدوانه على وادي عابدين غربي درعا ويتوغل في المنطقة العازلة",
+          "excerpt": "أفاد مراسل تلفزيون سوريا، مساء الجمعة، بأن قوات الاحتلال الإسرائيلي جددت عدوانها على الموقع نفسه في وادي عابدين غربي درعا، الذي ادّعت في وقت سابق استهداف مجموعة",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%AC%D8%AF%D8%AF-%D8%B9%D8%AF%D9%88%D8%A7%D9%86%D9%87-%D8%B9%D9%84%D9%89-%D9%88%D8%A7%D8%AF%D9%8A-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%AF%D8%B1%D8%B9%D8%A7-%D9%88%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B2%D9%84%D8%A9",
+          "publishedAt": "2026-12-04T19:37:25.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": true,
+          "us": false
         },
         {
           "source": "The National",
           "sourceId": "the-national",
           "circle": "الإعلام المتخصص",
-          "title": "Syria's navy chief dies in Saudi Arabia, Bitcoin slides amid AI fears and flydubai resumes Tel Aviv flights",
-          "excerpt": "Today on Trending Middle East, four Syrian military officers, including the country’s naval commander, Maj Gen Muhammad Al Saud, have been killed during a training exercise in Saudi Arabia.Bitcoin has dropped to its lowest level in nearly t",
-          "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/04/syrias-navy-chief-dies-in-saudi-arabia-bitcoin-slides-amid-ai-fears-and-flydubai-resumes-tel-aviv-flights/",
-          "publishedAt": "2026-12-04T05:41:39.000Z",
-          "files": [],
+          "title": "Israeli military says it 'eliminated' six armed men in southern Syria",
+          "excerpt": "​Israel's military said ⁠it \"eliminated\" six ⁠armed men near its \"security zone\" in ⁠southern Syria on Friday after they fired at an Israeli drone, which fell in the area.The ⁠military said it ⁠deployed artillery, tanks ‌and helicopters and",
+          "link": "https://www.thenationalnews.com/news/mena/2026/12/04/israeli-military-says-it-eliminated-six-armed-men-in-southern-syria/",
+          "publishedAt": "2026-12-04T17:25:57.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "Al-Monitor",
+          "sourceId": "al-monitor",
+          "circle": "الإعلام المتخصص",
+          "title": "Israeli military says it killed six armed men in south Syria buffer zone",
+          "excerpt": "The Israeli military is investigating whether the cell that approached the border was linked to Iran or to the Islamic State.",
+          "link": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-killed-six-armed-men-south-syria-buffer-zone",
+          "publishedAt": "2026-12-04T16:36:36.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Israeli military says combat helicopter hit in southern Syria",
+          "excerpt": "QAMISHLI, Syria (North Press)- An Israeli combat helicopter was hit by small-arms fire during a military operation in southern Syria on Friday, sustaining minor damage, the Israeli military said. The military said the helicopter was deploye",
+          "link": "https://npasyria.com/en/144313/",
+          "publishedAt": "2026-12-04T16:33:24.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "إصابة شاب برصاص الاحتلال الإسرائيلي في بلدة الرفيد جنوبي القنيطرة",
+          "excerpt": "أصيب شاب، اليوم الجمعة، برصاص قوات الاحتلال الإسرائيلي في بلدة الرفيد بريف القنيطرة الجنوبي",
+          "link": "https://www.syria.tv/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B4%D8%A7%D8%A8-%D8%A8%D8%B1%D8%B5%D8%A7%D8%B5-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%A8%D9%84%D8%AF%D8%A9-%D8%A7%D9%84%D8%B1%D9%81%D9%8A%D8%AF-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9",
+          "publishedAt": "2026-12-04T11:26:57.000Z",
+          "files": [
+            "israel"
+          ],
           "seenBefore": true,
           "us": false
         }
@@ -412,13 +412,13 @@
         "المصادر الرسمية السورية",
         "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-05 00:14",
       "isFollowUp": true,
-      "newItems": 2,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 1,
-      "score": 22,
+      "score": 9,
       "items": [
         {
           "source": "سانا — قسم السياسة",
@@ -431,7 +431,7 @@
           "files": [
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -445,7 +445,7 @@
           "files": [
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -504,7 +504,7 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-04 17:47",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-05 00:14",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
@@ -541,7 +541,7 @@
       "circles": [
         "المصادر الرسمية السورية"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-04 17:47",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-05 00:14",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
