@@ -1,20 +1,20 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-05T16:46:09.223Z",
+    "generatedAt": "2026-12-05T22:51:54.478Z",
     "windowHours": 24,
-    "from": "2026-12-04T16:46:09.223Z",
-    "to": "2026-12-05T16:46:09.223Z"
+    "from": "2026-12-04T22:51:54.478Z",
+    "to": "2026-12-05T22:51:54.478Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 34,
+    "items": 24,
     "files": 6,
-    "withNew": 6,
-    "stale": 0,
-    "contested": 1,
+    "withNew": 3,
+    "stale": 3,
+    "contested": 0,
     "echoed": 0,
-    "americanItems": 4,
-    "archiveCycles": 1439
+    "americanItems": 2,
+    "archiveCycles": 1440
   },
   "emptyCircles": [
     "الكونغرس",
@@ -32,8 +32,9 @@
       "label": "الملف الإسرائيلي",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 5,
+      "independentSources": 6,
       "sources": [
+        "Jerusalem Post — الشرق الأوسط",
         "تلفزيون سوريا",
         "Middle East Eye",
         "The National",
@@ -41,18 +42,47 @@
         "سانا — قسم السياسة"
       ],
       "circles": [
+        "الملف الإسرائيلي والتركي",
         "الإعلام السوري المستقل",
         "الإعلام المتخصص",
         "المصادر الرسمية السورية"
       ],
-      "history": "تطوّر جديد — 9 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 9,
+      "newItems": 2,
       "stale": false,
       "echoed": false,
       "usItems": 0,
-      "score": 72,
+      "score": 43,
       "items": [
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Why Israel and Syria need to find common ground on security after Golan terror incident - analysis",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749341' alt='Israeli military vehicles patrol near the border with Syria in the Golan Heights, a day after a security in",
+          "link": "https://www.jpost.com/middle-east/article-917197",
+          "publishedAt": "2026-12-05T19:47:15.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Mladenov says US, Board of Peace pressure secured Israeli approval for Gaza humanitarian measures",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/749331' alt='Nickolay Mladenov, the high representative for the International Board of Peace overseeing the Israel-Hama",
+          "link": "https://www.jpost.com/middle-east/article-917191",
+          "publishedAt": "2026-12-05T17:22:52.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -64,7 +94,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -79,7 +109,7 @@
             "israel",
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -93,7 +123,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -101,13 +131,13 @@
           "sourceId": "the-national",
           "circle": "الإعلام المتخصص",
           "title": "Israel’s Middle East policies come under scrutiny at Doha Forum",
-          "excerpt": "Officials gathered at the Doha Forum on Saturday denounced the ongoing Israeli policies of aggression in the Middle East, particularly in Gaza, the occupied West Bank, Lebanon and Syria. UN Secretary General Antonio Guterres opened the disc",
+          "excerpt": "Senior officials gathered at the Doha Forum on Saturday denounced the ongoing Israeli policies of aggression in the Middle East, particularly in Gaza, the occupied West Bank, Lebanon and Syria. UN Secretary General Antonio Guterres opened t",
           "link": "https://www.thenationalnews.com/news/mena/2026/12/05/israels-middle-east-policies-come-under-scrutiny-at-doha-forum/",
           "publishedAt": "2026-12-05T16:00:01.000Z",
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -122,7 +152,7 @@
             "israel",
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -136,7 +166,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -151,7 +181,7 @@
             "israel",
             "lebanon"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -165,7 +195,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -176,35 +206,6 @@
           "excerpt": "استهدفت قوات الاحتلال الإسرائيلي، صباح السبت، أطراف بلدة جباتا الخشب في ريف القنيطرة الشمالي، بعدد من القذائف، في استمرار للتصعيد العسكري الإسرائيلي في مناطق جن",
           "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A3%D8%B7%D8%B1%D8%A7%D9%81-%D8%AC%D8%A8%D8%A7%D8%AA%D8%A7-%D8%A7%D9%84%D8%AE%D8%B4%D8%A8-%D8%A8%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81%D8%A7%D8%AA-%D8%B7%D8%A7%D9%84%D8%AA-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
           "publishedAt": "2026-12-05T10:31:07.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Syria, Israel trade accusations after deadly clashes in south",
-          "excerpt": "QAMISHLI, Syria (North Press) – Syria and Israel exchanged accusations at the United Nations on Saturday following deadly clashes in southern Syria, as an Israeli military operation against six armed men and reports of further Israeli incur",
-          "link": "https://npasyria.com/en/144319/",
-          "publishedAt": "2026-12-05T06:30:27.000Z",
-          "files": [
-            "israel",
-            "economy"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "Israeli army shells Quneitra outskirts, targets Raqqad Valley in Syria",
-          "excerpt": "<article data-history-node-id=\"451961\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-shells-outskirts-quneitra-fires-mortar-raqqad-valley-syria\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https:/",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-shells-outskirts-quneitra-fires-mortar-raqqad-valley-syria",
-          "publishedAt": "2026-12-05T06:06:41.000Z",
           "files": [
             "israel"
           ],
@@ -238,249 +239,6 @@
           ],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الاحتلال يستهدف بقصف مدفعي أطراف بلدة بيت جن بريف دمشق الغربي",
-          "excerpt": "أفاد مراسل تلفزيون سوريا، الجمعة، بسقوط أربع قذائف مدفعية أطلقتها قوات الاحتلال الإسرائيلي على أطراف بلدة بيت جن في ريف دمشق الغربي.",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A8%D9%82%D8%B5%D9%81-%D9%85%D8%AF%D9%81%D8%B9%D9%8A-%D8%A3%D8%B7%D8%B1%D8%A7%D9%81-%D8%A8%D9%84%D8%AF%D8%A9-%D8%A8%D9%8A%D8%AA-%D8%AC%D9%86-%D8%A8%D8%B1%D9%8A%D9%81-%D8%AF%D9%85%D8%B4%D9%82-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A",
-          "publishedAt": "2026-12-04T21:17:15.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "إسرائيل تنتهك اتفاق 1974 وسفيرها لدى الأمم المتحدة يحمل دمشق مسؤولية التصعيد",
-          "excerpt": "صعّدت إسرائيل عملياتها العسكرية في جنوبي سوريا، الجمعة، في خرق لاتفاق فض الاشتباك لعام 1974",
-          "link": "https://www.syria.tv/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D9%86%D8%AA%D9%87%D9%83-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-1974-%D9%88%D8%B3%D9%81%D9%8A%D8%B1%D9%87%D8%A7-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%8A%D8%AD%D9%85%D9%84-%D8%AF%D9%85%D8%B4%D9%82-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF",
-          "publishedAt": "2026-12-04T19:57:21.000Z",
-          "files": [
-            "israel",
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الاحتلال يجدد عدوانه على وادي عابدين غربي درعا ويتوغل في المنطقة العازلة",
-          "excerpt": "أفاد مراسل تلفزيون سوريا، مساء الجمعة، بأن قوات الاحتلال الإسرائيلي جددت عدوانها على الموقع نفسه في وادي عابدين غربي درعا، الذي ادّعت في وقت سابق استهداف مجموعة",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%AC%D8%AF%D8%AF-%D8%B9%D8%AF%D9%88%D8%A7%D9%86%D9%87-%D8%B9%D9%84%D9%89-%D9%88%D8%A7%D8%AF%D9%8A-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%AF%D8%B1%D8%B9%D8%A7-%D9%88%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B2%D9%84%D8%A9",
-          "publishedAt": "2026-12-04T19:37:25.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "The National",
-          "sourceId": "the-national",
-          "circle": "الإعلام المتخصص",
-          "title": "Israeli military says it 'eliminated' six armed men in southern Syria",
-          "excerpt": "​Israel's military said ⁠it \"eliminated\" six ⁠armed men near its \"security zone\" in ⁠southern Syria on Friday after they fired at an Israeli drone, which fell in the area.The ⁠military said it ⁠deployed artillery, tanks ‌and helicopters and",
-          "link": "https://www.thenationalnews.com/news/mena/2026/12/04/israeli-military-says-it-eliminated-six-armed-men-in-southern-syria/",
-          "publishedAt": "2026-12-04T17:25:57.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "other",
-      "label": "بنود خارج الملفات المعرّفة",
-      "verification": "متنازع عليه — يحتاج تحققاً",
-      "contested": true,
-      "independentSources": 4,
-      "sources": [
-        "تلفزيون سوريا",
-        "North Press Agency (English)",
-        "Al-Monitor",
-        "Jerusalem Post — الشرق الأوسط"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل",
-        "الإعلام المتخصص",
-        "الملف الإسرائيلي والتركي"
-      ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 2,
-      "stale": false,
-      "echoed": false,
-      "usItems": 2,
-      "score": 38,
-      "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الاحتلال يحشد قواته في ريف درعا ويقصف محيط عابدين وسط استعدادات لعملية تمشيط",
-          "excerpt": "صعّدت قوات الاحتلال الإسرائيلي تحركاتها العسكرية في ريف درعا الغربي، السبت، مع تجدد الاشتباكات مع مسلحين في منطقة حوض اليرموك، واستقدام تعزيزات عسكرية كبيرة إلى",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%AD%D8%B4%D8%AF-%D9%82%D9%88%D8%A7%D8%AA%D9%87-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%AF%D8%B1%D8%B9%D8%A7-%D9%88%D9%8A%D9%82%D8%B5%D9%81-%D9%85%D8%AD%D9%8A%D8%B7-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86-%D9%88%D8%B3%D8%B7-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%84%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%AA%D9%85%D8%B4%D9%8A%D8%B7",
-          "publishedAt": "2026-12-05T10:12:35.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Dutch court sentences former ISIS security chief in Syria to 12 years",
-          "excerpt": "QAMISHLI, Syria (North Press) – A Dutch court on Friday sentenced a 41-year-old former Islamic State (ISIS) security official to 12 years in prison for his senior role in the extremist group&#8217;s security apparatus in southern Damascus b",
-          "link": "https://npasyria.com/en/144328/",
-          "publishedAt": "2026-12-05T09:51:20.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Al-Monitor",
-          "sourceId": "al-monitor",
-          "circle": "الإعلام المتخصص",
-          "title": "France expels pro-Palestinian Swedish academic",
-          "excerpt": "<p>France on Friday deported to Sweden a pro-Palestinian Swedish academic, who was also barred last month from entering Britain, after comments seen as praising the October 7, 2023 Hamas attacks against Israel, a source close to the case sa",
-          "link": "https://www.al-monitor.com/originals/2026/12/france-expels-pro-palestinian-swedish-academic",
-          "publishedAt": "2026-12-04T23:30:24.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "Al-Monitor",
-          "sourceId": "al-monitor",
-          "circle": "الإعلام المتخصص",
-          "title": "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza",
-          "excerpt": "<p>Dec 4 (Reuters) - Qatar's Emir Sheikh Tamim bin Hamad Al Thani and the US President Donald Trump discussed diplomatic efforts to reduce regional tensions, ensure freedom of maritime navigation and strengthen security and stability in the",
-          "link": "https://www.al-monitor.com/originals/2026/12/qatars-emir-trump-discuss-regional-diplomacy-maritime-security-and-gaza",
-          "publishedAt": "2026-12-04T20:46:41.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": true
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "ذريعة لاستمرار الاحتلال.. إعلام عبري: مقتل 6 مسلحين جنوبي سوريا",
-          "excerpt": "زعمت وسائل إعلام إسرائيلية، مساء الجمعة، بأن قوات الاحتلال الإسرائيلي أحبطت \"هجوما كبيرا\" في منطقة هضبة الجولان جنوبي سوريا",
-          "link": "https://www.syria.tv/%D8%B0%D8%B1%D9%8A%D8%B9%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%B9%D8%A8%D8%B1%D9%8A-%D9%85%D9%82%D8%AA%D9%84-6-%D9%85%D8%B3%D9%84%D8%AD%D9%8A%D9%86-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-04T18:57:08.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "من سوريا إلى إيران.. تحقيق يتعقب مصير مقاتلي ميليشيا \"فاطميون\"",
-          "excerpt": "كشف تحقيق استقصائي أعدّه فريق \"مراقبون\" في قناة \"فرانس 24\" عن مؤشرات على إعادة نشر مقاتلين أفغان من ميليشيا \"فاطميون\"، التي قاتلت إلى جانب النظام المخلوع في سور",
-          "link": "https://www.syria.tv/%D9%85%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D9%8A%D8%AA%D8%B9%D9%82%D8%A8-%D9%85%D8%B5%D9%8A%D8%B1-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D9%8A-%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D9%81%D8%A7%D8%B7%D9%85%D9%8A%D9%88%D9%86",
-          "publishedAt": "2026-12-04T18:54:23.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "Al-Monitor",
-          "sourceId": "al-monitor",
-          "circle": "الإعلام المتخصص",
-          "title": "Iran's debt dispute with Syria exposes Tehran's lost influence: What to know",
-          "excerpt": "Tehran is demanding repayment from a government that rejects the obligations of its deposed predecessor, as the $30 billion question hangs over Iran's relationship with post-Assad Syria.",
-          "link": "https://www.al-monitor.com/originals/2026/12/irans-debt-dispute-syria-exposes-tehrans-lost-influence-what-know",
-          "publishedAt": "2026-12-04T18:48:44.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "Slain journalist Marie Colvin's family targets US firms over Syria's $302.5m debt",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2507,w_3500/749261' alt='A man holds a sign honoring journalist Marie Colvin outside her funeral at St. Dominic's Church in Oyster ",
-          "link": "https://www.jpost.com/middle-east/article-917129",
-          "publishedAt": "2026-12-04T17:35:55.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Syria opens urgent U.S. contacts over southern developments",
-          "excerpt": "QAMISHLI, Syria (North Press)&#8211; Syria’s Foreign Ministry opened urgent communication channels with the U.S. and international mediators on Friday evening to brief them on developments in southern Syria, the state-run SANA news agency r",
-          "link": "https://npasyria.com/en/144316/",
-          "publishedAt": "2026-12-04T17:24:57.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": true
-        }
-      ]
-    },
-    {
-      "id": "sanctions",
-      "label": "ملف العقوبات والاعتراف الأمريكي",
-      "verification": "مصدر واحد",
-      "contested": false,
-      "independentSources": 1,
-      "sources": [
-        "تلفزيون سوريا"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل"
-      ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 2,
-      "stale": false,
-      "echoed": false,
-      "usItems": 2,
-      "score": 23,
-      "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "رغم رفع العقوبات.. القيود المصرفية تعرقل الاستجابة الإنسانية في سوريا",
-          "excerpt": "تقرير للإغاثة الإسلامية: تشدد المصارف يؤخر التحويلات لسوريا ويرفع تكلفتها ويعرقل الشراء والموردين، وسط تغطية 35% فقط من خطة الاستجابة الأممية لعام 2026",
-          "link": "https://www.syria.tv/%D8%B1%D8%BA%D9%85-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B1%D9%82%D9%84-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AC%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-05T11:19:18.000Z",
-          "files": [
-            "sanctions",
-            "economy"
-          ],
-          "seenBefore": false,
-          "us": true
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "ملاحقة المنصات الوهمية وفرض عقوبات.. تشريع جديد على طاولة مجلس الشعب السوري",
-          "excerpt": "كشف رئيس لجنة الإعلام في مجلس الشعب السوري، مؤيد قبلاوي، عن العمل على إعداد تشريع خاص لملاحقة المنصات الوهمية، بهدف الحد من انتشار الصفحات التي تنتحل صفة المؤسس",
-          "link": "https://www.syria.tv/%D9%85%D9%84%D8%A7%D8%AD%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%87%D9%85%D9%8A%D8%A9-%D9%88%D9%81%D8%B1%D8%B6-%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%B9%D9%84%D9%89-%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A",
-          "publishedAt": "2026-12-05T10:59:44.000Z",
-          "files": [
-            "sanctions"
-          ],
-          "seenBefore": false,
-          "us": true
         }
       ]
     },
@@ -489,23 +247,40 @@
       "label": "الملف التركي",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 2,
+      "independentSources": 3,
       "sources": [
+        "تلفزيون سوريا",
         "سانا — قسم السياسة",
         "Turkish Minute"
       ],
       "circles": [
+        "الإعلام السوري المستقل",
         "المصادر الرسمية السورية",
         "الملف التركي"
       ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 2,
+      "newItems": 1,
       "stale": false,
       "echoed": false,
       "usItems": 0,
       "score": 20,
       "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "على هامش منتدى الدوحة 2026.. الرئيس الشرع يلتقي فيدان ولافروف وراما",
+          "excerpt": "عقد الرئيس السوري أحمد الشرع، اليوم السبت، سلسلة لقاءات دبلوماسية مع مسؤولين من تركيا وروسيا وألبانيا.",
+          "link": "https://www.syria.tv/%D8%B9%D9%84%D9%89-%D9%87%D8%A7%D9%85%D8%B4-%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%AD%D8%A9-2026-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9-%D9%8A%D9%84%D8%AA%D9%82%D9%8A-%D9%81%D9%8A%D8%AF%D8%A7%D9%86-%D9%88%D9%84%D8%A7%D9%81%D8%B1%D9%88%D9%81-%D9%88%D8%B1%D8%A7%D9%85%D8%A7",
+          "publishedAt": "2026-12-05T16:50:33.000Z",
+          "files": [
+            "turkey",
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "سانا — قسم السياسة",
           "sourceId": "sana-ar",
@@ -518,7 +293,7 @@
             "turkey",
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -531,72 +306,6 @@
           "publishedAt": "2026-12-05T13:38:44.000Z",
           "files": [
             "turkey",
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "diplomacy",
-      "label": "الحراك الدبلوماسي حول سوريا",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 2,
-      "sources": [
-        "Jerusalem Post — الشرق الأوسط",
-        "سانا — قسم السياسة"
-      ],
-      "circles": [
-        "الملف الإسرائيلي والتركي",
-        "المصادر الرسمية السورية"
-      ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
-      "echoed": false,
-      "usItems": 0,
-      "score": 13,
-      "items": [
-        {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "Dangerous associations: Sharaa's ties to ISIS leaders and the Yazidi slaves who say they served him",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1313,w_1969/749170' alt='TWO YAZIDI women spoke with the ‘Post’ about their enslavement by Islamic State, and their claims to have ",
-          "link": "https://www.jpost.com/middle-east/article-917061",
-          "publishedAt": "2026-12-05T11:03:30.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "الرئيس الشرع يصل إلى العاصمة القطرية للمشاركة في &#8220;منتدى الدوحة 2026&#8221;",
-          "excerpt": "وصل الرئيس أحمد الشرع إلى العاصمة القطرية الدوحة، اليوم الجمعة، للمشاركة في أعمال النسخة الرابعة والعشرين من منتدى الدوحة 2026. وكان في استقبال الرئيس الشرع لدى وصوله إلى مطار حمد الدولي، مدير إدارة ‏المراسم بوزارة الخارجية القطرية إبراهيم ",
-          "link": "https://sana.sy/presidency/2653960/",
-          "publishedAt": "2026-12-04T21:23:50.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "سوريا تستعرض جهودها لمكافحة المخدرات وتطوير العدالة الجنائية أمام الأمم المتحدة",
-          "excerpt": "اختتم وفد الجمهورية العربية السورية برئاسة مدير إدارة التعاون الدولي في وزارة الداخلية العميد عبد الرحيم جبارة، مشاركته اليوم الجمعة، ‏في اجتماعات لجنتي المخدرات، ومنع الجريمة والعدالة الجنائية، التابعتين للأمم المتحدة في فيينا.",
-          "link": "https://sana.sy/syria-and-the-world/2653817/",
-          "publishedAt": "2026-12-04T17:58:40.000Z",
-          "files": [
             "diplomacy"
           ],
           "seenBefore": true,
@@ -622,8 +331,22 @@
       "stale": false,
       "echoed": false,
       "usItems": 0,
-      "score": 12,
+      "score": 13,
       "items": [
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Mazloum Abdi outlines Kurdish gains in military, administrative integration",
+          "excerpt": "QAMISHLI, Syria (North Press) – Syrian Presidential Adviser Mazloum Abdi said on Saturday that Kurdish forces and institutions had made significant progress in integrating into Syria’s state structures, stressing that the process had not me",
+          "link": "https://npasyria.com/en/144350/",
+          "publishedAt": "2026-12-05T17:31:48.000Z",
+          "files": [
+            "sdf"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "North Press Agency (English)",
           "sourceId": "npasyria-en",
@@ -636,7 +359,155 @@
             "sdf",
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
+          "us": false
+        }
+      ]
+    },
+    {
+      "id": "sanctions",
+      "label": "ملف العقوبات والاعتراف الأمريكي",
+      "verification": "مصدر واحد",
+      "contested": false,
+      "independentSources": 1,
+      "sources": [
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "الإعلام السوري المستقل"
+      ],
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-05 16:46",
+      "isFollowUp": true,
+      "newItems": 0,
+      "stale": true,
+      "echoed": false,
+      "usItems": 2,
+      "score": 10,
+      "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "رغم رفع العقوبات.. القيود المصرفية تعرقل الاستجابة الإنسانية في سوريا",
+          "excerpt": "تقرير للإغاثة الإسلامية: تشدد المصارف يؤخر التحويلات لسوريا ويرفع تكلفتها ويعرقل الشراء والموردين، وسط تغطية 35% فقط من خطة الاستجابة الأممية لعام 2026",
+          "link": "https://www.syria.tv/%D8%B1%D8%BA%D9%85-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B1%D9%82%D9%84-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AC%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+          "publishedAt": "2026-12-05T11:19:18.000Z",
+          "files": [
+            "sanctions",
+            "economy"
+          ],
+          "seenBefore": true,
+          "us": true
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "ملاحقة المنصات الوهمية وفرض عقوبات.. تشريع جديد على طاولة مجلس الشعب السوري",
+          "excerpt": "كشف رئيس لجنة الإعلام في مجلس الشعب السوري، مؤيد قبلاوي، عن العمل على إعداد تشريع خاص لملاحقة المنصات الوهمية، بهدف الحد من انتشار الصفحات التي تنتحل صفة المؤسس",
+          "link": "https://www.syria.tv/%D9%85%D9%84%D8%A7%D8%AD%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%87%D9%85%D9%8A%D8%A9-%D9%88%D9%81%D8%B1%D8%B6-%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%B9%D9%84%D9%89-%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A",
+          "publishedAt": "2026-12-05T10:59:44.000Z",
+          "files": [
+            "sanctions"
+          ],
+          "seenBefore": true,
+          "us": true
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "label": "بنود خارج الملفات المعرّفة",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 3,
+      "sources": [
+        "تلفزيون سوريا",
+        "North Press Agency (English)",
+        "Al-Monitor"
+      ],
+      "circles": [
+        "الإعلام السوري المستقل",
+        "الإعلام المتخصص"
+      ],
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-05 16:46",
+      "isFollowUp": true,
+      "newItems": 0,
+      "stale": true,
+      "echoed": false,
+      "usItems": 0,
+      "score": 7,
+      "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "الاحتلال يحشد قواته في ريف درعا ويقصف محيط عابدين وسط استعدادات لعملية تمشيط",
+          "excerpt": "صعّدت قوات الاحتلال الإسرائيلي تحركاتها العسكرية في ريف درعا الغربي، السبت، مع تجدد الاشتباكات مع مسلحين في منطقة حوض اليرموك، واستقدام تعزيزات عسكرية كبيرة إلى",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%AD%D8%B4%D8%AF-%D9%82%D9%88%D8%A7%D8%AA%D9%87-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%AF%D8%B1%D8%B9%D8%A7-%D9%88%D9%8A%D9%82%D8%B5%D9%81-%D9%85%D8%AD%D9%8A%D8%B7-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86-%D9%88%D8%B3%D8%B7-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%84%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%AA%D9%85%D8%B4%D9%8A%D8%B7",
+          "publishedAt": "2026-12-05T10:12:35.000Z",
+          "files": [],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Dutch court sentences former ISIS security chief in Syria to 12 years",
+          "excerpt": "QAMISHLI, Syria (North Press) – A Dutch court on Friday sentenced a 41-year-old former Islamic State (ISIS) security official to 12 years in prison for his senior role in the extremist group&#8217;s security apparatus in southern Damascus b",
+          "link": "https://npasyria.com/en/144328/",
+          "publishedAt": "2026-12-05T09:51:20.000Z",
+          "files": [],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "Al-Monitor",
+          "sourceId": "al-monitor",
+          "circle": "الإعلام المتخصص",
+          "title": "France expels pro-Palestinian Swedish academic",
+          "excerpt": "<p>France on Friday deported to Sweden a pro-Palestinian Swedish academic, who was also barred last month from entering Britain, after comments seen as praising the October 7, 2023 Hamas attacks against Israel, a source close to the case sa",
+          "link": "https://www.al-monitor.com/originals/2026/12/france-expels-pro-palestinian-swedish-academic",
+          "publishedAt": "2026-12-04T23:30:24.000Z",
+          "files": [],
+          "seenBefore": true,
+          "us": false
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "label": "الحراك الدبلوماسي حول سوريا",
+      "verification": "مصدر واحد",
+      "contested": false,
+      "independentSources": 1,
+      "sources": [
+        "Jerusalem Post — الشرق الأوسط"
+      ],
+      "circles": [
+        "الملف الإسرائيلي والتركي"
+      ],
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-05 16:46",
+      "isFollowUp": true,
+      "newItems": 0,
+      "stale": true,
+      "echoed": false,
+      "usItems": 0,
+      "score": -1,
+      "items": [
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Dangerous associations: Sharaa's ties to ISIS leaders and the Yazidi slaves who say they served him",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1313,w_1969/749170' alt='TWO YAZIDI women spoke with the ‘Post’ about their enslavement by Islamic State, and their claims to have ",
+          "link": "https://www.jpost.com/middle-east/article-917061",
+          "publishedAt": "2026-12-05T11:03:30.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": true,
           "us": false
         }
       ]
