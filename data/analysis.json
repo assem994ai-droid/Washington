@@ -1,20 +1,20 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-07T02:12:57.073Z",
+    "generatedAt": "2026-12-07T11:40:48.139Z",
     "windowHours": 24,
-    "from": "2026-12-06T02:12:57.073Z",
-    "to": "2026-12-07T02:12:57.073Z"
+    "from": "2026-12-06T11:40:48.139Z",
+    "to": "2026-12-07T11:40:48.139Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 18,
-    "files": 4,
-    "withNew": 3,
+    "items": 17,
+    "files": 3,
+    "withNew": 2,
     "stale": 1,
     "contested": 1,
     "echoed": 2,
     "americanItems": 3,
-    "archiveCycles": 1444
+    "archiveCycles": 1445
   },
   "emptyCircles": [
     "الكونغرس",
@@ -25,39 +25,185 @@
     "الملف التركي",
     "الملف الإسرائيلي"
   ],
-  "errors": [
-    {
-      "source": "Congress.gov — مشاريع تحت المتابعة",
-      "sourceId": "congress-watch",
-      "message": "The operation was aborted due to timeout"
-    }
-  ],
+  "errors": [],
   "files": [
+    {
+      "id": "other",
+      "label": "بنود خارج الملفات المعرّفة",
+      "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
+      "contested": false,
+      "independentSources": 5,
+      "sources": [
+        "سانا — قسم السياسة",
+        "The National",
+        "North Press Agency (English)",
+        "Jerusalem Post — الشرق الأوسط",
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "المصادر الرسمية السورية",
+        "الإعلام المتخصص",
+        "الإعلام السوري المستقل",
+        "الملف الإسرائيلي والتركي"
+      ],
+      "history": "تطوّر جديد — 5 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 5,
+      "stale": false,
+      "echoed": true,
+      "usItems": 2,
+      "score": 49,
+      "items": [
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "نداء أممي لتوفير 37 مليار دولار للمساعدات الإنسانية بينها 2.9 مليار لسوريا",
+          "excerpt": "أطلقت الأمم المتحدة وشركاؤها، اليوم الإثنين، نداءً لجمع 37 مليار دولار أمريكي، بهدف تقديم ‏مساعدات منقذة للحياة إلى 148 مليون شخص في 41 دولة حول العالم خلال العام المقبل، بينها ‌‏2.9 مليار دولار للجمهورية العربية السورية.‏",
+          "link": "https://sana.sy/politics/2656856/",
+          "publishedAt": "2026-12-07T11:07:55.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "The National",
+          "sourceId": "the-national",
+          "circle": "الإعلام المتخصص",
+          "title": "Iran says Syria's debt remains valid despite change of government",
+          "excerpt": "Iran said on Monday that Syria's debt to Tehran remained valid despite the change of government in Damascus, rejecting the Syrian authorities' refusal to repay debts incurred under former president Bashar Al Assad.\"Syria's debt to Iran rema",
+          "link": "https://www.thenationalnews.com/news/mena/2026/12/07/iran-says-syrias-debt-remains-valid-despite-change-of-government/",
+          "publishedAt": "2026-12-07T10:38:53.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Iran says Syria&#8217;s debt remains despite change of government",
+          "excerpt": "DAMASCUS, Syria (North Press) – Iranian Foreign Ministry spokesperson Esmaeil Baghaei said on Monday that Syria&#8217;s debt to Iran remains valid despite the change of government in Damascus. According to Iranian media, Baghaei said the de",
+          "link": "https://npasyria.com/en/144382/",
+          "publishedAt": "2026-12-07T10:04:40.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Syrian Interior Ministry holds military parade in Damascus for National Day",
+          "excerpt": "The post Syrian Interior Ministry holds military parade in Damascus for National Day appeared first on North press agency.",
+          "link": "https://npasyria.com/en/144372/",
+          "publishedAt": "2026-12-07T09:40:58.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "U.S. aircraft strikes tanker after repeated blockade warnings in Gulf of Oman",
+          "excerpt": "DAMASCUS, Syria (North Press) – The U.S. Central Command (CENTCOM) said on Sunday that a U.S. military aircraft had disabled a commercial tanker in the Gulf of Oman after its crew repeatedly ignored warnings while attempting to breach the n",
+          "link": "https://npasyria.com/en/144369/",
+          "publishedAt": "2026-12-07T06:56:25.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "IDF targets Hamas battalion deputy commander in Gaza strike, results unclear - report",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2960,w_4432/536334' alt=' Smoke rises following an Israeli airstrike in Gaza, May 2, 2023; Illustrative. (photo credit: REUTERS/MOH",
+          "link": "https://www.jpost.com/middle-east/article-917334",
+          "publishedAt": "2026-12-06T23:09:14.000Z",
+          "files": [],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "جيش الاحتلال يطلق النار باتجاه منازل في ريف درعا",
+          "excerpt": "أطلق جيش الاحتلال الإسرائيلي الرصاص باتجاه منازل المدنيين في قرية معرية بمنطقة حوض اليرموك في ريف درعا الغربي، بالتزامن مع تحليق طائرات حربية إسرائيلية في أجواء",
+          "link": "https://www.syria.tv/%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%AF%D8%B1%D8%B9%D8%A7",
+          "publishedAt": "2026-12-06T20:30:09.000Z",
+          "files": [],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Syria seizes 362,000 Captagon pills in Damascus countryside",
+          "excerpt": "QAMISHLI, Syria (North Press) – Syria’s Anti-Narcotics Administration seized 362,000 Captagon pills smuggled from Lebanon and arrested three people suspected of involvement in drug trafficking, the administration said on Sunday. The operati",
+          "link": "https://npasyria.com/en/144363/",
+          "publishedAt": "2026-12-06T15:46:43.000Z",
+          "files": [],
+          "seenBefore": true,
+          "us": false
+        }
+      ]
+    },
     {
       "id": "israel",
       "label": "الملف الإسرائيلي",
       "verification": "متنازع عليه — يحتاج تحققاً",
       "contested": true,
-      "independentSources": 4,
+      "independentSources": 3,
       "sources": [
+        "تلفزيون سوريا",
         "The Hill — الكونغرس والسياسة الأمريكية",
-        "Jerusalem Post — الشرق الأوسط",
-        "Al-Monitor",
-        "The National"
+        "Jerusalem Post — الشرق الأوسط"
       ],
       "circles": [
+        "الإعلام السوري المستقل",
         "الكونغرس والتوازن السياسي الأمريكي",
-        "الملف الإسرائيلي والتركي",
-        "الإعلام المتخصص"
+        "الملف الإسرائيلي والتركي"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 1,
+      "newItems": 2,
       "stale": false,
-      "echoed": true,
+      "echoed": false,
       "usItems": 1,
       "score": 31,
       "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "الاحتلال الإسرائيلي يزعم العثور على شارة لـ\"داعش\" على جثة مسلح قُتل جنوبي سوريا",
+          "excerpt": "ادعت هيئة البث الإسرائيلية العثور على شارة تحمل شعار \"داعش\" على جثة أحد الأشخاص الستة الذين أعلن جيش الاحتلال الإسرائيلي قتلهم في المنطقة العازلة جنوبي سوريا..",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%B2%D8%B9%D9%85-%D8%A7%D9%84%D8%B9%D8%AB%D9%88%D8%B1-%D8%B9%D9%84%D9%89-%D8%B4%D8%A7%D8%B1%D8%A9-%D9%84%D9%80%D8%AF%D8%A7%D8%B9%D8%B4-%D8%B9%D9%84%D9%89-%D8%AC%D8%AB%D8%A9-%D9%85%D8%B3%D9%84%D8%AD-%D9%82%D9%8F%D8%AA%D9%84-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+          "publishedAt": "2026-12-07T10:18:34.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "خاص| المتحدثة باسم الحكومة البريطانية: توغلات إسرائيل جنوبي سوريا تقوض الاستقرار",
+          "excerpt": "قالت جوسلين وولار، المتحدثة باسم الحكومة البريطانية لمنطقة الشرق الأوسط وشمال إفريقيا، إن بلادها متفائلة بمستقبل سوريا، وتواصل دعم جهود الشعب السوري والحكومة ..",
+          "link": "https://www.syria.tv/%D8%AE%D8%A7%D8%B5-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%AB%D8%A9-%D8%A8%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D9%82%D9%88%D8%B6-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1",
+          "publishedAt": "2026-12-07T07:39:19.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "The Hill — الكونغرس والسياسة الأمريكية",
           "sourceId": "thehill",
@@ -69,7 +215,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         },
         {
@@ -85,48 +231,6 @@
           ],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "Al-Monitor",
-          "sourceId": "al-monitor",
-          "circle": "الإعلام المتخصص",
-          "title": "Israel kills Hamas military chief in Gaza",
-          "excerpt": "<p>Israel on Sunday killed the top commander of Hamas's military wing, the fifth in his position to die since the start of the Gaza war, as well as other senior militants in a pre-dawn strike in which Palestinian officials said two children",
-          "link": "https://www.al-monitor.com/originals/2026/12/israel-kills-hamas-military-chief-gaza",
-          "publishedAt": "2026-12-06T10:30:25.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "The National",
-          "sourceId": "the-national",
-          "circle": "الإعلام المتخصص",
-          "title": "Hamas military wing chief Nafez Sabih killed in Israeli strike on Gaza city",
-          "excerpt": "The Israeli military has killed Nafez Sabih, the head of Hamas's military wing, in an overnight air strike on Gaza city.The army described him as a central figure in Hamas's leadership in the Gaza Strip. It said the group had attempted to r",
-          "link": "https://www.thenationalnews.com/news/mena/2026/12/06/israel-says-it-killed-hamas-military-wing-chief-in-gaza-city-strike/",
-          "publishedAt": "2026-12-06T10:29:31.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "Al-Monitor",
-          "sourceId": "al-monitor",
-          "circle": "الإعلام المتخصص",
-          "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
-          "excerpt": "<p>CAIRO/TEL AVIV, Dec 7 (Reuters) - Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed three of its commanders.</p",
-          "link": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-chief-hamas-armed-wing-gaza-strike",
-          "publishedAt": "2026-12-06T08:46:28.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
         }
       ]
     },
@@ -135,23 +239,22 @@
       "label": "الملف التركي",
       "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
       "contested": false,
-      "independentSources": 3,
+      "independentSources": 2,
       "sources": [
         "تلفزيون سوريا",
-        "سانا — قسم السياسة",
-        "North Press Agency (English)"
+        "سانا — قسم السياسة"
       ],
       "circles": [
         "الإعلام السوري المستقل",
         "المصادر الرسمية السورية"
       ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-07 02:12",
       "isFollowUp": true,
-      "newItems": 2,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": true,
       "usItems": 0,
-      "score": 28,
+      "score": 10,
       "items": [
         {
           "source": "تلفزيون سوريا",
@@ -164,7 +267,7 @@
           "files": [
             "turkey"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -179,7 +282,7 @@
             "turkey",
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -222,155 +325,6 @@
           "publishedAt": "2026-12-06T16:16:01.000Z",
           "files": [
             "turkey"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "توقعات بـ20 ساعة تغذية في حلب.. سوريا وتركيا تدشنان مشروع الربط الكهربائي",
-          "excerpt": "دشّن وزير الطاقة السوري محمد البشير، ونظيره التركي ألب أرسلان بيرقدار، اليوم الأحد، مشروع الربط الكهربائي السوري – التركي باستطاعة 500 ميغاواط، والذي يُتوقع أن",
-          "link": "https://www.syria.tv/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A8%D9%8020-%D8%B3%D8%A7%D8%B9%D8%A9-%D8%AA%D8%BA%D8%B0%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AD%D9%84%D8%A8-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%AF%D8%B4%D9%86%D8%A7%D9%86-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A",
-          "publishedAt": "2026-12-06T11:31:27.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Syria, Turkey expand energy cooperation with new power link",
-          "excerpt": "DAMASCUS, Syria (North Press) – Syrian Energy Minister Mohammed al-Bashir on Sunday announced the launch of the Syrian-Turkish electricity interconnection project, which will enable Syria to import 500 megawatts of electricity through an in",
-          "link": "https://npasyria.com/en/144360/",
-          "publishedAt": "2026-12-06T09:40:03.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "other",
-      "label": "بنود خارج الملفات المعرّفة",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 3,
-      "sources": [
-        "Jerusalem Post — الشرق الأوسط",
-        "تلفزيون سوريا",
-        "North Press Agency (English)"
-      ],
-      "circles": [
-        "الملف الإسرائيلي والتركي",
-        "الإعلام السوري المستقل"
-      ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
-      "echoed": false,
-      "usItems": 2,
-      "score": 24,
-      "items": [
-        {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "IDF targets Hamas battalion deputy commander in Gaza strike, results unclear - report",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2960,w_4432/536334' alt=' Smoke rises following an Israeli airstrike in Gaza, May 2, 2023; Illustrative. (photo credit: REUTERS/MOH",
-          "link": "https://www.jpost.com/middle-east/article-917334",
-          "publishedAt": "2026-12-06T23:09:14.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "جيش الاحتلال يطلق النار باتجاه منازل في ريف درعا",
-          "excerpt": "أطلق جيش الاحتلال الإسرائيلي الرصاص باتجاه منازل المدنيين في قرية معرية بمنطقة حوض اليرموك في ريف درعا الغربي، بالتزامن مع تحليق طائرات حربية إسرائيلية في أجواء",
-          "link": "https://www.syria.tv/%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%AF%D8%B1%D8%B9%D8%A7",
-          "publishedAt": "2026-12-06T20:30:09.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Syria seizes 362,000 Captagon pills in Damascus countryside",
-          "excerpt": "QAMISHLI, Syria (North Press) – Syria’s Anti-Narcotics Administration seized 362,000 Captagon pills smuggled from Lebanon and arrested three people suspected of involvement in drug trafficking, the administration said on Sunday. The operati",
-          "link": "https://npasyria.com/en/144363/",
-          "publishedAt": "2026-12-06T15:46:43.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "دراسة لمعهد واشنطن: الفساد وضعف المؤسسات يهددان إعادة إعمار سوريا",
-          "excerpt": "اعتبرت دراسة صادرة عن معهد واشنطن لسياسة الشرق الأدنى أن رفع العقوبات الأميركية عن سوريا وإعادتها إلى النظام المالي الدولي يمثلان خطوة أولى نحو التعافي الاقتصاد",
-          "link": "https://www.syria.tv/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%85%D8%B9%D9%87%D8%AF-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF-%D9%88%D8%B6%D8%B9%D9%81-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D9%8A%D9%87%D8%AF%D8%AF%D8%A7%D9%86-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A5%D8%B9%D9%85%D8%A7%D8%B1-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-06T09:39:07.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": true
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "CENTCOM says U.S. destroyer USS John Paul Jones transits Arabian Sea",
-          "excerpt": "DAMASCUS, Syria (North Press) – The U.S. Central Command (CENTCOM) on Sunday said that the guided-missile destroyer USS John Paul Jones had transited the Arabian Sea to support military operations in the Middle East. CENTCOM also released p",
-          "link": "https://npasyria.com/en/144357/",
-          "publishedAt": "2026-12-06T07:20:33.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": true
-        }
-      ]
-    },
-    {
-      "id": "diplomacy",
-      "label": "الحراك الدبلوماسي حول سوريا",
-      "verification": "مصدر واحد",
-      "contested": false,
-      "independentSources": 1,
-      "sources": [
-        "North Press Agency (English)"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل"
-      ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-06 20:54",
-      "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
-      "echoed": false,
-      "usItems": 0,
-      "score": -1,
-      "items": [
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Al-Sharaa, Iraqi PM discuss cooperation, regional de-escalation",
-          "excerpt": "DAMASCUS, Syria (North Press) – Syrian President Ahmad al-Sharaa and Iraqi Prime Minister Ali al-Zaidi discussed ways to strengthen cooperation between their countries and the importance of reducing regional tensions during a phone call lat",
-          "link": "https://npasyria.com/en/144354/",
-          "publishedAt": "2026-12-06T06:26:47.000Z",
-          "files": [
-            "diplomacy"
           ],
           "seenBefore": true,
           "us": false
