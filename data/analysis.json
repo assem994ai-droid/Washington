@@ -1,55 +1,162 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-08T11:21:32.076Z",
+    "generatedAt": "2026-12-08T22:31:24.361Z",
     "windowHours": 24,
-    "from": "2026-12-07T11:21:32.076Z",
-    "to": "2026-12-08T11:21:32.076Z"
+    "from": "2026-12-07T22:31:24.361Z",
+    "to": "2026-12-08T22:31:24.361Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 22,
-    "files": 5,
-    "withNew": 4,
+    "items": 17,
+    "files": 6,
+    "withNew": 5,
     "stale": 1,
     "contested": 1,
     "echoed": 0,
-    "americanItems": 3,
-    "archiveCycles": 1447
+    "americanItems": 5,
+    "archiveCycles": 1448
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
+    "الكونغرس والتوازن السياسي الأمريكي",
     "مراكز الفكر",
-    "الملف الإسرائيلي والتركي",
     "الإعلام الدولي",
     "التقارير الرسمية الدورية",
-    "الملف التركي"
+    "الملف الإسرائيلي"
   ],
   "errors": [],
   "files": [
     {
-      "id": "other",
-      "label": "بنود خارج الملفات المعرّفة",
-      "verification": "متنازع عليه — يحتاج تحققاً",
-      "contested": true,
-      "independentSources": 3,
+      "id": "turkey",
+      "label": "الملف التركي",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 2,
       "sources": [
-        "North Press Agency (English)",
-        "تلفزيون سوريا",
-        "The Hill — الكونغرس والسياسة الأمريكية"
+        "سانا — قسم السياسة",
+        "Turkish Minute"
       ],
       "circles": [
-        "الإعلام السوري المستقل",
-        "الكونغرس والتوازن السياسي الأمريكي"
+        "المصادر الرسمية السورية",
+        "الملف التركي"
       ],
-      "history": "تطوّر جديد — 7 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 5 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 7,
+      "newItems": 5,
+      "stale": false,
+      "echoed": false,
+      "usItems": 0,
+      "score": 35,
+      "items": [
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "تركيا تضيء برج تشامليجا في إسطنبول بألوان العلم السوري احتفاء بذكرى التحرير",
+          "excerpt": "أضاءت تركيا، مساء اليوم الثلاثاء، برج تشامليجا، أحد أبرز المعالم في مدينة إسطنبول، بألوان العلم السوري، احتفاء بالذكرى السنوية الثانية لتحرير سوريا.",
+          "link": "https://sana.sy/syria-and-the-world/2659300/",
+          "publishedAt": "2026-12-08T20:13:38.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Turkish Minute",
+          "sourceId": "turkishminute",
+          "circle": "الملف التركي",
+          "title": "2 years after Assad’s fall, Turkey’s gains in Syria hinge on economic recovery",
+          "excerpt": "Bünyamin Tekin Turkey has gained a friendly government in Damascus and seen Kurdish military power retreat from much of Syria, but two years after the fall of Bashar al-Assad, preserving those gains depends on whether economic recovery can ",
+          "link": "https://turkishminute.com/2026/12/08/2-years-after-assads-fall-turkeys-gains-in-syria-hinge-on-economic-recovery/",
+          "publishedAt": "2026-12-08T16:43:28.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "الرئيس الشرع يتلقى اتصالاً هاتفياً من الرئيس التركي بمناسبة الذكرى الثانية للتحرير",
+          "excerpt": "تلقى الرئيس أحمد الشرع، اليوم الثلاثاء، اتصالاً هاتفياً من اليوم الرئيس التركي رجب طيب ‏أردوغان هنأه خلاله بمناسبة الذكرى الثانية للتحرير، متمنياً لسوريا وشعبها دوام الأمن ‏والاستقرار، ومزيداً من التقدم والازدهار.‏",
+          "link": "https://sana.sy/politics/2658908/",
+          "publishedAt": "2026-12-08T15:53:50.000Z",
+          "files": [
+            "turkey",
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "أردوغان يهنئ سوريا بالذكرى الثانية للتحرير ويجدد التزام بلاده بدعمها",
+          "excerpt": "هنأ الرئيس التركي رجب طيب أردوغان سوريا بمناسبة الذكرى الثانية للتحرير (اليوم الوطني السوري)، مؤكداً استمرار دعم بلاده سوريا والشعب السوري في مختلف المجالات، وفي مقدمتها الدفاع والنقل والطاقة.",
+          "link": "https://sana.sy/syria-and-the-world/2658421/",
+          "publishedAt": "2026-12-08T12:23:39.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "في ذكرى التحرير.. تركيا تجدد دعمها لسوريا وتؤكد مواصلة تعزيز الروابط الأخوية بين البلدين",
+          "excerpt": "جددت تركيا، اليوم الثلاثاء، تأكيد دعمها للشعب السوري ووقوفها إلى جانبه في مساعيه لبناء مستقبل تسوده الحرية والسلام والأمن والازدهار، وذلك بمناسبة الذكرى الثانية لتحرير سوريا.",
+          "link": "https://sana.sy/syria-and-the-world/2658415/",
+          "publishedAt": "2026-12-08T11:39:10.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": false,
+          "us": false
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "label": "بنود خارج الملفات المعرّفة",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 3,
+      "sources": [
+        "The National",
+        "North Press Agency (English)",
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "الإعلام المتخصص",
+        "الإعلام السوري المستقل"
+      ],
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 1,
       "stale": false,
       "echoed": false,
       "usItems": 3,
-      "score": 59,
+      "score": 27,
       "items": [
+        {
+          "source": "The National",
+          "sourceId": "the-national",
+          "circle": "الإعلام المتخصص",
+          "title": "US Commerce Department eases export controls on Syria",
+          "excerpt": "The US Commerce Department has issued a final ruling easing export controls on Syria, increasing access to American goods and technology, according to a notice posted on the Federal Register on Tuesday.The final rule removes Syria from the ",
+          "link": "https://www.thenationalnews.com/news/us/2026/12/08/syria-export-controls/",
+          "publishedAt": "2026-12-08T21:45:51.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
         {
           "source": "North Press Agency (English)",
           "sourceId": "npasyria-en",
@@ -59,7 +166,7 @@
           "link": "https://npasyria.com/en/144417/",
           "publishedAt": "2026-12-08T09:30:14.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -71,7 +178,7 @@
           "link": "https://www.syria.tv/%D8%A8%D8%B1%D8%A7%D9%83-%D9%8A%D9%87%D9%86%D8%A6-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D9%8A%D9%86-%D8%A8%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D9%88%D9%8A%D8%A4%D9%83%D8%AF-%D8%AF%D8%B9%D9%85-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D9%88%D9%85%D8%B3%D8%AA%D9%82%D8%B1%D8%A9",
           "publishedAt": "2026-12-08T08:40:34.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         },
         {
@@ -83,44 +190,8 @@
           "link": "https://npasyria.com/en/144414/",
           "publishedAt": "2026-12-08T08:00:38.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Syria rejects Iran&#8217;s claims over Assad-era debts",
-          "excerpt": "DAMASCUS, Syria (North Press) – Syria on Monday rejected Iran&#8217;s claims over outstanding debts, saying it would not make the Syrian people pay for financial obligations arising from the al-Assad regime&#8217;s policies, particularly th",
-          "link": "https://npasyria.com/en/144411/",
-          "publishedAt": "2026-12-08T07:53:53.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Syrian Yazidis urge Damascus to reverse Islamic education curriculum",
-          "excerpt": "QAMISHLI, Syria (North Press) – The Union of Yazidis in Syria on Sunday called on Damascus to reverse the introduction of Islamic religious education for Yazidi students, saying the decision disregards their religious and cultural identity.",
-          "link": "https://npasyria.com/en/144403/",
-          "publishedAt": "2026-12-08T06:41:38.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Two years after Assad&#8217;s fall, Syria&#8217;s Kurds face unresolved political future",
-          "excerpt": "QAMISHLI, Syria (North Press) – As Syria marks the second anniversary of the fall of Bashar al-Assad&#8217;s regime on Dec. 8, 2026, the country&#8217;s Kurds find themselves at a critical turning point, having moved from years of autonomou",
-          "link": "https://npasyria.com/en/144397/",
-          "publishedAt": "2026-12-08T05:59:58.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
         },
         {
           "source": "تلفزيون سوريا",
@@ -131,44 +202,8 @@
           "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%B6%D9%85%D9%86-%D9%85%D9%86%D8%A7%D8%B4%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AC%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%85%D9%8A%D8%A9-%D9%84%D8%B9%D8%A7%D9%85-2027-37-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A7%D8%AA",
           "publishedAt": "2026-12-08T01:27:40.000Z",
           "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Two years after Assad’s fall, Syria struggles to restore security",
-          "excerpt": "QAMISHLI, Syria (North Press) – Two years after Bashar al-Assad was ousted on Dec. 8, 2024, Syria is still grappling with the challenge of restoring security, unifying its armed forces and rebuilding state institutions, while Israeli incurs",
-          "link": "https://npasyria.com/en/144394/",
-          "publishedAt": "2026-12-07T18:58:21.000Z",
-          "files": [],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Syrian, Jordanian leaders discuss bilateral ties in Dead Sea meeting",
-          "excerpt": "QAMISHLI, Syria (North Press) – Syrian President Ahmed al-Sharaa met Jordan’s King Abdullah II on Monday on the sidelines of the international conference “Safeguarding Humanity in War,” held at the Dead Sea. The two leaders discussed ways t",
-          "link": "https://npasyria.com/en/144386/",
-          "publishedAt": "2026-12-07T15:16:43.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "The Hill — الكونغرس والسياسة الأمريكية",
-          "sourceId": "thehill",
-          "circle": "الكونغرس والتوازن السياسي الأمريكي",
-          "title": "Supreme Court denies bid to revive Jewish students’ suit against MIT over alleged antisemitism",
-          "excerpt": "The Supreme Court declined on Monday to take up a bid by two Massachusetts Institute of Technology (MIT) students and a group dedicated to combatting antisemitism to revive a lawsuit alleging the university failed to protect Jewish students",
-          "link": "https://thehill.com/regulation/court-battles/6143898-supreme-court-mit-lawsuit-antisemitism/",
-          "publishedAt": "2026-12-07T14:50:16.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": true
         }
       ]
     },
@@ -179,34 +214,35 @@
       "contested": false,
       "independentSources": 2,
       "sources": [
-        "Ynet News (English)",
+        "Jerusalem Post — الشرق الأوسط",
         "تلفزيون سوريا"
       ],
       "circles": [
-        "الملف الإسرائيلي",
+        "الملف الإسرائيلي والتركي",
         "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 3 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 3,
+      "newItems": 1,
       "stale": false,
       "echoed": false,
-      "usItems": 0,
-      "score": 28,
+      "usItems": 1,
+      "score": 19,
       "items": [
         {
-          "source": "Ynet News (English)",
-          "sourceId": "ynet-en",
-          "circle": "الملف الإسرائيلي",
-          "title": "Two years after Assad's fall, Syria's new leader faces unrest, minority tensions and Israel",
-          "excerpt": "Ahmed al-Sharaa has gained international recognition and strengthened Damascus' ties abroad, but Syria's Druze and Kurdish communities remain divided over his rule; as tensions rise along the Israeli border, he hopes a change of government ",
-          "link": "https://www.ynetnews.com/article/h16o0gsgqg",
-          "publishedAt": "2026-12-08T04:41:49.000Z",
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Trump administration seeks to resume Israel-Syria security talks under Eisenkot government",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_929,w_1400/749666' alt='Israeli technology is also Israel's most prestigious calling card. Gadi Eisenkot. (photo credit: REUVEN CAS",
+          "link": "https://www.jpost.com/middle-east/article-917544",
+          "publishedAt": "2026-12-08T18:49:26.000Z",
           "files": [
-            "israel"
+            "israel",
+            "diplomacy"
           ],
           "seenBefore": false,
-          "us": false
+          "us": true
         },
         {
           "source": "تلفزيون سوريا",
@@ -219,63 +255,43 @@
           "files": [
             "israel"
           ],
+          "seenBefore": true,
+          "us": false
+        }
+      ]
+    },
+    {
+      "id": "congress",
+      "label": "ملف الكونغرس والتشريع",
+      "verification": "متنازع عليه — يحتاج تحققاً",
+      "contested": true,
+      "independentSources": 1,
+      "sources": [
+        "The National"
+      ],
+      "circles": [
+        "الإعلام المتخصص"
+      ],
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 1,
+      "stale": false,
+      "echoed": false,
+      "usItems": 0,
+      "score": 15,
+      "items": [
+        {
+          "source": "The National",
+          "sourceId": "the-national",
+          "circle": "الإعلام المتخصص",
+          "title": "Syria and Iran in war of words over billions in Assad debt",
+          "excerpt": "A war of words is escalating between Iran and Syria after Damascus rejected Tehran's demands to pay an old debt, reviving divides over Iran's support for Bashar Al Assad during the Syrian civil war.Iran says its claims remain valid despite ",
+          "link": "https://www.thenationalnews.com/news/mena/2026/12/08/syria-iran-debt/",
+          "publishedAt": "2026-12-08T12:18:52.000Z",
+          "files": [
+            "congress"
+          ],
           "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Ynet News (English)",
-          "sourceId": "ynet-en",
-          "circle": "الملف الإسرائيلي",
-          "title": "Inside Eisenkot’s inner circle: the advisers poised to shape Israel’s next government",
-          "excerpt": "Former IDF generals Nitzan Alon and Daniel Hagari are being considered for senior security and communications roles, while longtime advisers and a former Netanyahu chief of staff could join the Prime Minister’s Office; Gal Golan could make ",
-          "link": "https://www.ynetnews.com/article/bjuv2wexqx",
-          "publishedAt": "2026-12-07T17:33:26.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "باحثة إسرائيلية تكشف \"مأزق تل أبيب جنوبي سوريا\" وتحذّر من استمرار الاحتلال",
-          "excerpt": "كشفت الباحثة الإسرائيلية كرميت فالينسي عن مأزق تواجهه إسرائيل في جنوبي سوريا، معتبرة أن استمرار الوجود العسكري الإسرائيلي داخل الأراضي السورية، وتصاعد الاحتكاك",
-          "link": "https://www.syria.tv/%D8%A8%D8%A7%D8%AD%D8%AB%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D8%A3%D8%B2%D9%82-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%AA%D8%AD%D8%B0%D9%91%D8%B1-%D9%85%D9%86-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84",
-          "publishedAt": "2026-12-07T13:37:35.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "بمناسبة ذكرى التحرير.. عرض ميداني للأمن الداخلي في مدينة السلام بالقنيطرة | صور",
-          "excerpt": "نظّمت قوى الأمن الداخلي في محافظة القنيطرة مسيراً في مدينة السلام، احتفاءً بالذكرى الثانية لتحرير سوريا، ضمن سلسلة من الفعاليات الوطنية التي تشهدها المحافظة ...",
-          "link": "https://www.syria.tv/%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%B9%D8%B1%D8%B6-%D9%85%D9%8A%D8%AF%D8%A7%D9%86%D9%8A-%D9%84%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%A8%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%B5%D9%88%D8%B1",
-          "publishedAt": "2026-12-07T13:21:49.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "خاص| كبير مستشاري مجموعة الأزمات: تفاؤل حذر بشأن فرص التفاوض بين سوريا وإسرائيل",
-          "excerpt": "قال نوح بونزي، كبير المستشارين في مجموعة الأزمات الدولية، إن الحضور السوري في منتدى الدوحة كان قوياً ولافتاً، مشيراً إلى أن الاهتمام بسوريا ما زال مستمراً، رغم",
-          "link": "https://www.syria.tv/%D8%AE%D8%A7%D8%B5-%D9%83%D8%A8%D9%8A%D8%B1-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%8A-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A7%D8%AA-%D8%AA%D9%81%D8%A7%D8%A4%D9%84-%D8%AD%D8%B0%D8%B1-%D8%A8%D8%B4%D8%A3%D9%86-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D9%88%D8%B6-%D8%A8%D9%8A%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
-          "publishedAt": "2026-12-07T12:38:43.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
           "us": false
         }
       ]
@@ -283,25 +299,37 @@
     {
       "id": "diplomacy",
       "label": "الحراك الدبلوماسي حول سوريا",
-      "verification": "مصدران مستقلان فأكثر",
+      "verification": "مصدر واحد",
       "contested": false,
-      "independentSources": 2,
+      "independentSources": 1,
       "sources": [
-        "تلفزيون سوريا",
-        "سانا — قسم السياسة"
+        "تلفزيون سوريا"
       ],
       "circles": [
-        "الإعلام السوري المستقل",
-        "المصادر الرسمية السورية"
+        "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 2,
+      "newItems": 1,
       "stale": false,
       "echoed": false,
-      "usItems": 0,
-      "score": 17,
+      "usItems": 1,
+      "score": 13,
       "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "الخارجية الأميركية لتلفزيون سوريا: نهنئ السوريين بالتحرير وندعم وحدة بلادهم",
+          "excerpt": "هنأت الخارجية الأميركية السوريين بعيد التحرير، مؤكدة دعم وحدة سوريا واستقرارها، ومشيدة بالتعاون الدولي ورفع العقوبات وفتح فرص الاستثمار.",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%86%D9%87%D9%86%D8%A6-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D9%88%D9%86%D8%AF%D8%B9%D9%85-%D9%88%D8%AD%D8%AF%D8%A9-%D8%A8%D9%84%D8%A7%D8%AF%D9%87%D9%85",
+          "publishedAt": "2026-12-08T19:32:38.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": true
+        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -313,7 +341,7 @@
           "files": [
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -324,20 +352,6 @@
           "excerpt": "وزيرة الشؤون الاجتماعية تبحث بالدوحة تعزيز التعاون التعليمي والمهني مع قطر ومواءمة مخرجاته مع سوق العمل",
           "link": "https://www.syria.tv/%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%82%D8%B7%D8%B1%D9%8A%D8%A9-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D9%81%D8%A7%D8%A1%D8%A7%D8%AA-%D9%88%D8%AF%D9%85%D8%AC-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9",
           "publishedAt": "2026-12-08T08:31:32.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "الخارجية: سوريا ترفض تحميل شعبها تبعات التدخل العسكري الإيراني",
-          "excerpt": "أعلن مستشار الشؤون الأفرو-آسيوية في وزارة الخارجية والمغتربين محمد الجفال أن الوزارة تتابع التصريحات الصادرة عن الجانب الإيراني بشأن الديون التي تدّعي إيران استحقاقها على سوريا، مؤكداً التزام الحكومة السورية التام بجميع الاتفاقيات الدولية ا",
-          "link": "https://sana.sy/politics/2657845/",
-          "publishedAt": "2026-12-07T21:29:37.000Z",
           "files": [
             "diplomacy"
           ],
@@ -358,13 +372,13 @@
       "circles": [
         "الإعلام المتخصص"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-08 11:21",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 8,
+      "score": -1,
       "items": [
         {
           "source": "The National",
@@ -376,58 +390,6 @@
           "publishedAt": "2026-12-08T03:00:00.000Z",
           "files": [
             "economy"
-          ],
-          "seenBefore": false,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "turkey",
-      "label": "الملف التركي",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 2,
-      "sources": [
-        "تلفزيون سوريا",
-        "سانا — قسم السياسة"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل",
-        "المصادر الرسمية السورية"
-      ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-08 00:48",
-      "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
-      "echoed": false,
-      "usItems": 0,
-      "score": 7,
-      "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "يعرب بدر يكشف تفاصيل الربط السككي بين السعودية وتركيا عبر سوريا",
-          "excerpt": "كشف وزير النقل السوري عن دراسة إيطالية بتكليف سعودي لمشروع الربط السككي بين الخليج وتركيا عبر سوريا والأردن، ودراسة مرتقبة للبنك الدولي في 2027.",
-          "link": "https://www.syria.tv/%D9%8A%D8%B9%D8%B1%D8%A8-%D8%A8%D8%AF%D8%B1-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D8%B3%D9%83%D9%83%D9%8A-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-07T20:40:11.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "الرئيس التركي يجدد موقف بلاده الداعم لسوريا ‏",
-          "excerpt": "جدّد الرئيس التركي رجب طيب أردوغان التأكيد على موقف ‏بلاده الداعم لسوريا في جميع المجالات، وفي مقدمتها الدفاع ‏والنقل والطاقة.‏",
-          "link": "https://sana.sy/politics/2657635/",
-          "publishedAt": "2026-12-07T19:58:35.000Z",
-          "files": [
-            "turkey"
           ],
           "seenBefore": true,
           "us": false
