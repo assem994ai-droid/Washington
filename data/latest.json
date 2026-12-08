@@ -1,30 +1,115 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-07T11:40:48.139Z",
+    "generatedAt": "2026-12-08T00:48:45.280Z",
     "windowHours": 24,
-    "from": "2026-12-06T11:40:48.139Z",
-    "to": "2026-12-07T11:40:48.139Z"
+    "from": "2026-12-07T00:48:45.280Z",
+    "to": "2026-12-08T00:48:45.280Z"
   },
   "counts": {
-    "total": 17,
+    "total": 16,
     "byCircle": {
       "المصادر الرسمية السورية": 3,
-      "الإعلام المتخصص": 1,
-      "الإعلام السوري المستقل": 10,
-      "الملف الإسرائيلي والتركي": 2,
-      "الكونغرس والتوازن السياسي الأمريكي": 1
+      "الإعلام السوري المستقل": 11,
+      "الكونغرس والتوازن السياسي الأمريكي": 1,
+      "الإعلام المتخصص": 1
     },
     "bySource": {
       "سانا — قسم السياسة": 3,
-      "The National": 1,
       "تلفزيون سوريا": 6,
-      "North Press Agency (English)": 4,
-      "Jerusalem Post — الشرق الأوسط": 2,
-      "The Hill — الكونغرس والسياسة الأمريكية": 1
+      "North Press Agency (English)": 5,
+      "The Hill — الكونغرس والسياسة الأمريكية": 1,
+      "The National": 1
     }
   },
-  "errors": [],
+  "errors": [
+    {
+      "source": "FDD — مؤسسة الدفاع عن الديمقراطيات",
+      "sourceId": "fdd",
+      "message": "الخادم ردّ برمز 502"
+    }
+  ],
   "items": [
+    {
+      "source": "سانا — قسم السياسة",
+      "sourceId": "sana-ar",
+      "circle": "المصادر الرسمية السورية",
+      "title": "الخارجية: سوريا ترفض تحميل شعبها تبعات التدخل العسكري الإيراني",
+      "excerpt": "أعلن مستشار الشؤون الأفرو-آسيوية في وزارة الخارجية والمغتربين محمد الجفال أن الوزارة تتابع التصريحات الصادرة عن الجانب الإيراني بشأن الديون التي تدّعي إيران استحقاقها على سوريا، مؤكداً التزام الحكومة السورية التام بجميع الاتفاقيات الدولية ا",
+      "link": "https://sana.sy/politics/2657845/",
+      "publishedAt": "2026-12-07T21:29:37.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "يعرب بدر يكشف تفاصيل الربط السككي بين السعودية وتركيا عبر سوريا",
+      "excerpt": "كشف وزير النقل السوري عن دراسة إيطالية بتكليف سعودي لمشروع الربط السككي بين الخليج وتركيا عبر سوريا والأردن، ودراسة مرتقبة للبنك الدولي في 2027.",
+      "link": "https://www.syria.tv/%D9%8A%D8%B9%D8%B1%D8%A8-%D8%A8%D8%AF%D8%B1-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D8%B3%D9%83%D9%83%D9%8A-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+      "publishedAt": "2026-12-07T20:40:11.000Z"
+    },
+    {
+      "source": "سانا — قسم السياسة",
+      "sourceId": "sana-ar",
+      "circle": "المصادر الرسمية السورية",
+      "title": "الرئيس التركي يجدد موقف بلاده الداعم لسوريا ‏",
+      "excerpt": "جدّد الرئيس التركي رجب طيب أردوغان التأكيد على موقف ‏بلاده الداعم لسوريا في جميع المجالات، وفي مقدمتها الدفاع ‏والنقل والطاقة.‏",
+      "link": "https://sana.sy/politics/2657635/",
+      "publishedAt": "2026-12-07T19:58:35.000Z"
+    },
+    {
+      "source": "North Press Agency (English)",
+      "sourceId": "npasyria-en",
+      "circle": "الإعلام السوري المستقل",
+      "title": "Two years after Assad’s fall, Syria struggles to restore security",
+      "excerpt": "QAMISHLI, Syria (North Press) – Two years after Bashar al-Assad was ousted on Dec. 8, 2024, Syria is still grappling with the challenge of restoring security, unifying its armed forces and rebuilding state institutions, while Israeli incurs",
+      "link": "https://npasyria.com/en/144394/",
+      "publishedAt": "2026-12-07T18:58:21.000Z"
+    },
+    {
+      "source": "North Press Agency (English)",
+      "sourceId": "npasyria-en",
+      "circle": "الإعلام السوري المستقل",
+      "title": "Syrian, Jordanian leaders discuss bilateral ties in Dead Sea meeting",
+      "excerpt": "QAMISHLI, Syria (North Press) – Syrian President Ahmed al-Sharaa met Jordan’s King Abdullah II on Monday on the sidelines of the international conference “Safeguarding Humanity in War,” held at the Dead Sea. The two leaders discussed ways t",
+      "link": "https://npasyria.com/en/144386/",
+      "publishedAt": "2026-12-07T15:16:43.000Z"
+    },
+    {
+      "source": "The Hill — الكونغرس والسياسة الأمريكية",
+      "sourceId": "thehill",
+      "circle": "الكونغرس والتوازن السياسي الأمريكي",
+      "title": "Supreme Court denies bid to revive Jewish students’ suit against MIT over alleged antisemitism",
+      "excerpt": "The Supreme Court declined on Monday to take up a bid by two Massachusetts Institute of Technology (MIT) students and a group dedicated to combatting antisemitism to revive a lawsuit alleging the university failed to protect Jewish students",
+      "link": "https://thehill.com/regulation/court-battles/6143898-supreme-court-mit-lawsuit-antisemitism/",
+      "publishedAt": "2026-12-07T14:50:16.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "باحثة إسرائيلية تكشف \"مأزق تل أبيب جنوبي سوريا\" وتحذّر من استمرار الاحتلال",
+      "excerpt": "كشفت الباحثة الإسرائيلية كرميت فالينسي عن مأزق تواجهه إسرائيل في جنوبي سوريا، معتبرة أن استمرار الوجود العسكري الإسرائيلي داخل الأراضي السورية، وتصاعد الاحتكاك",
+      "link": "https://www.syria.tv/%D8%A8%D8%A7%D8%AD%D8%AB%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D8%A3%D8%B2%D9%82-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%AA%D8%AD%D8%B0%D9%91%D8%B1-%D9%85%D9%86-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84",
+      "publishedAt": "2026-12-07T13:37:35.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "بمناسبة ذكرى التحرير.. عرض ميداني للأمن الداخلي في مدينة السلام بالقنيطرة | صور",
+      "excerpt": "نظّمت قوى الأمن الداخلي في محافظة القنيطرة مسيراً في مدينة السلام، احتفاءً بالذكرى الثانية لتحرير سوريا، ضمن سلسلة من الفعاليات الوطنية التي تشهدها المحافظة ...",
+      "link": "https://www.syria.tv/%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%B9%D8%B1%D8%B6-%D9%85%D9%8A%D8%AF%D8%A7%D9%86%D9%8A-%D9%84%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%A8%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%B5%D9%88%D8%B1",
+      "publishedAt": "2026-12-07T13:21:49.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "خاص| كبير مستشاري مجموعة الأزمات: تفاؤل حذر بشأن فرص التفاوض بين سوريا وإسرائيل",
+      "excerpt": "قال نوح بونزي، كبير المستشارين في مجموعة الأزمات الدولية، إن الحضور السوري في منتدى الدوحة كان قوياً ولافتاً، مشيراً إلى أن الاهتمام بسوريا ما زال مستمراً، رغم",
+      "link": "https://www.syria.tv/%D8%AE%D8%A7%D8%B5-%D9%83%D8%A8%D9%8A%D8%B1-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%8A-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A7%D8%AA-%D8%AA%D9%81%D8%A7%D8%A4%D9%84-%D8%AD%D8%B0%D8%B1-%D8%A8%D8%B4%D8%A3%D9%86-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D9%88%D8%B6-%D8%A8%D9%8A%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
+      "publishedAt": "2026-12-07T12:38:43.000Z"
+    },
     {
       "source": "سانا — قسم السياسة",
       "sourceId": "sana-ar",
@@ -38,8 +123,8 @@
       "source": "The National",
       "sourceId": "the-national",
       "circle": "الإعلام المتخصص",
-      "title": "Iran says Syria's debt remains valid despite change of government",
-      "excerpt": "Iran said on Monday that Syria's debt to Tehran remained valid despite the change of government in Damascus, rejecting the Syrian authorities' refusal to repay debts incurred under former president Bashar Al Assad.\"Syria's debt to Iran rema",
+      "title": "Syria's debt to Iran remains valid despite change of government, Tehran says",
+      "excerpt": "Tehran has said that Syria's debt to Iran remains valid despite the change of government in Damascus, rejecting the Syrian authorities' refusal to repay debts incurred under former president Bashar Al Assad.\"Syria's debt to Iran remains val",
       "link": "https://www.thenationalnews.com/news/mena/2026/12/07/iran-says-syrias-debt-remains-valid-despite-change-of-government/",
       "publishedAt": "2026-12-07T10:38:53.000Z"
     },
@@ -87,96 +172,6 @@
       "excerpt": "DAMASCUS, Syria (North Press) – The U.S. Central Command (CENTCOM) said on Sunday that a U.S. military aircraft had disabled a commercial tanker in the Gulf of Oman after its crew repeatedly ignored warnings while attempting to breach the n",
       "link": "https://npasyria.com/en/144369/",
       "publishedAt": "2026-12-07T06:56:25.000Z"
-    },
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "circle": "الإعلام السوري المستقل",
-      "title": "أُوقف في اللاذقية.. تركيا تسجن متزعم شبكة إجرامية",
-      "excerpt": "أودعت السلطات التركية متزعم منظمة للجريمة المنظمة، محمد علي بهجيجي، السجن في ولاية هاتاي، عقب استكمال الإجراءات القانونية بحقه",
-      "link": "https://www.syria.tv/%D8%A3%D9%8F%D9%88%D9%82%D9%81-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%A7%D8%B0%D9%82%D9%8A%D8%A9-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AC%D9%86-%D9%85%D8%AA%D8%B2%D8%B9%D9%85-%D8%B4%D8%A8%D9%83%D8%A9-%D8%A5%D8%AC%D8%B1%D8%A7%D9%85%D9%8A%D8%A9",
-      "publishedAt": "2026-12-07T00:00:54.000Z"
-    },
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "circle": "الإعلام السوري المستقل",
-      "title": "فيدان: قلق دولي من مساعي إسرائيل لزعزعة استقرار سوريا والمنطقة",
-      "excerpt": "قال وزير الخارجية التركي هاكان فيدان إن الأسرة الدولية تشعر بالقلق إزاء الاستراتيجية الإسرائيلية الرامية إلى زعزعة الاستقرار في سوريا والمنطقة",
-      "link": "https://www.syria.tv/%D9%81%D9%8A%D8%AF%D8%A7%D9%86-%D9%82%D9%84%D9%82-%D8%AF%D9%88%D9%84%D9%8A-%D9%85%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%84%D8%B2%D8%B9%D8%B2%D8%B9%D8%A9-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9",
-      "publishedAt": "2026-12-06T23:54:24.000Z"
-    },
-    {
-      "source": "Jerusalem Post — الشرق الأوسط",
-      "sourceId": "jpost-me",
-      "circle": "الملف الإسرائيلي والتركي",
-      "title": "IDF targets Hamas battalion deputy commander in Gaza strike, results unclear - report",
-      "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2960,w_4432/536334' alt=' Smoke rises following an Israeli airstrike in Gaza, May 2, 2023; Illustrative. (photo credit: REUTERS/MOH",
-      "link": "https://www.jpost.com/middle-east/article-917334",
-      "publishedAt": "2026-12-06T23:09:14.000Z"
-    },
-    {
-      "source": "The Hill — الكونغرس والسياسة الأمريكية",
-      "sourceId": "thehill",
-      "circle": "الكونغرس والتوازن السياسي الأمريكي",
-      "title": "Israel says it killed Hamas commander in Gaza strike",
-      "excerpt": "The Israeli military announced Sunday that it killed the commander of Hamas’s military wing, Nafez Sabih, in an overnight air strike in Gaza City. “Recently, Hamas under his leadership continued efforts to restore its capabilities and obstr",
-      "link": "https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/",
-      "publishedAt": "2026-12-06T22:19:02.000Z"
-    },
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "circle": "الإعلام السوري المستقل",
-      "title": "جيش الاحتلال يطلق النار باتجاه منازل في ريف درعا",
-      "excerpt": "أطلق جيش الاحتلال الإسرائيلي الرصاص باتجاه منازل المدنيين في قرية معرية بمنطقة حوض اليرموك في ريف درعا الغربي، بالتزامن مع تحليق طائرات حربية إسرائيلية في أجواء",
-      "link": "https://www.syria.tv/%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%AF%D8%B1%D8%B9%D8%A7",
-      "publishedAt": "2026-12-06T20:30:09.000Z"
-    },
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "circle": "الإعلام السوري المستقل",
-      "title": "فيدان يحذّر من تداعيات التصعيد الإسرائيلي في سوريا",
-      "excerpt": "حذّر وزير الخارجية التركي هاكان فيدان من استمرار الهجمات الإسرائيلية على سوريا، وأكد أنها تهدد جهود الحفاظ على وحدة البلاد واستقرارها، ولا تخدم مصالح دول",
-      "link": "https://www.syria.tv/%D9%81%D9%8A%D8%AF%D8%A7%D9%86-%D9%8A%D8%AD%D8%B0%D9%91%D8%B1-%D9%85%D9%86-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-      "publishedAt": "2026-12-06T19:24:05.000Z"
-    },
-    {
-      "source": "سانا — قسم السياسة",
-      "sourceId": "sana-ar",
-      "circle": "المصادر الرسمية السورية",
-      "title": "فيدان يحذّر من تداعيات الاعتداءات الإسرائيلية على استقرار سوريا",
-      "excerpt": "حذّر وزير الخارجية التركي هاكان فيدان اليوم الأحد، من تداعيات المحاولات الإسرائيلية لزعزعة الاستقرار في سوريا، مؤكداً أن استمرار الاعتداءات الإسرائيلية قد يقوض الجهود الإقليمية والدولية الرامية إلى الحفاظ على وحدة سوريا واستقرارها.",
-      "link": "https://sana.sy/syria-and-the-world/2656107/",
-      "publishedAt": "2026-12-06T17:32:35.000Z"
-    },
-    {
-      "source": "سانا — قسم السياسة",
-      "sourceId": "sana-ar",
-      "circle": "المصادر الرسمية السورية",
-      "title": "السفير التركي بدمشق: الربط الكهربائي مع سوريا يعزز إمدادات الطاقة ويدعم التعافي",
-      "excerpt": "أكد السفير التركي في سوريا نوح يلماز أهمية افتتاح خط نقل الكهرباء بين محطة بيرجيك التركية ومحطة تحويل حلب (‏F‏)، معتبراً أن المشروع يشكل خطوة مهمة نحو تعزيز البنية التحتية لقطاع الطاقة في سوريا وتحسين إمدادات الكهرباء، ودعم تنشيط الحياة الا",
-      "link": "https://sana.sy/politics/2655961/",
-      "publishedAt": "2026-12-06T16:16:01.000Z"
-    },
-    {
-      "source": "Jerusalem Post — الشرق الأوسط",
-      "sourceId": "jpost-me",
-      "circle": "الملف الإسرائيلي والتركي",
-      "title": "Damascus working to keep Syria-Israel border calm as disputes block progress, says ex-Rabin adviser",
-      "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3000,w_4500/749506' alt='A view of the border fence and military warning signs along the Israeli border with Syria in the Golan Hei",
-      "link": "https://www.jpost.com/middle-east/article-917305",
-      "publishedAt": "2026-12-06T16:06:48.000Z"
-    },
-    {
-      "source": "North Press Agency (English)",
-      "sourceId": "npasyria-en",
-      "circle": "الإعلام السوري المستقل",
-      "title": "Syria seizes 362,000 Captagon pills in Damascus countryside",
-      "excerpt": "QAMISHLI, Syria (North Press) – Syria’s Anti-Narcotics Administration seized 362,000 Captagon pills smuggled from Lebanon and arrested three people suspected of involvement in drug trafficking, the administration said on Sunday. The operati",
-      "link": "https://npasyria.com/en/144363/",
-      "publishedAt": "2026-12-06T15:46:43.000Z"
     }
   ]
 }
