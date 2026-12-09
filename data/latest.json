@@ -1,30 +1,132 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-08T22:31:24.361Z",
+    "generatedAt": "2026-12-09T07:05:06.766Z",
     "windowHours": 24,
-    "from": "2026-12-07T22:31:24.361Z",
-    "to": "2026-12-08T22:31:24.361Z"
+    "from": "2026-12-08T07:05:06.766Z",
+    "to": "2026-12-09T07:05:06.766Z"
   },
   "counts": {
-    "total": 17,
+    "total": 24,
     "byCircle": {
-      "الإعلام المتخصص": 3,
-      "المصادر الرسمية السورية": 4,
-      "الإعلام السوري المستقل": 8,
+      "الإعلام السوري المستقل": 9,
+      "المصادر الرسمية السورية": 7,
+      "الإعلام المتخصص": 5,
+      "الإعلام الدولي": 1,
       "الملف الإسرائيلي والتركي": 1,
       "الملف التركي": 1
     },
     "bySource": {
-      "The National": 3,
-      "سانا — قسم السياسة": 4,
-      "تلفزيون سوريا": 6,
+      "North Press Agency (English)": 2,
+      "سانا — قسم السياسة": 7,
+      "تلفزيون سوريا": 7,
+      "The National": 4,
+      "Al Jazeera English": 1,
+      "Al-Monitor": 1,
       "Jerusalem Post — الشرق الأوسط": 1,
-      "Turkish Minute": 1,
-      "North Press Agency (English)": 2
+      "Turkish Minute": 1
     }
   },
   "errors": [],
   "items": [
+    {
+      "source": "North Press Agency (English)",
+      "sourceId": "npasyria-en",
+      "circle": "الإعلام السوري المستقل",
+      "title": "Saudi Arabia reports 13 injured, including Syrians, in Riyadh tower strike",
+      "excerpt": "DAMASCUS, Syria (North Press) – Thirteen people were injured when a projectile struck a tower in the Saudi capital, Riyadh, on Wednesday, including residents of Syrian, Egyptian, Indian, Yemeni, Tunisian and Palestinian nationalities, Saudi",
+      "link": "https://npasyria.com/en/144475/",
+      "publishedAt": "2026-12-09T07:00:07.000Z"
+    },
+    {
+      "source": "سانا — قسم السياسة",
+      "sourceId": "sana-ar",
+      "circle": "المصادر الرسمية السورية",
+      "title": "النائب الأمريكي ويلسون يشيد بالتطورات في سوريا خلال ‏العامين الأخيرين",
+      "excerpt": "أشاد عضو مجلس النواب الأمريكي جو ويلسون بالتطورات ‏التي شهدتها سوريا خلال العامين الأخيرين، منذ سقوط النظام ‏البائد، وذلك بمناسبة الذكرى الثانية للتحرير.‏",
+      "link": "https://sana.sy/syria-and-the-world/2659764/",
+      "publishedAt": "2026-12-09T06:38:52.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "واشنطن تنقل سوريا إلى المجموعة B: نهاية الحظر الشامل وبداية الانفتاح التكنولوجي",
+      "excerpt": "أصدرت وزارة التجارة الأميركية قراراً نهائياً دخل حيز التنفيذ في الثامن من كانون الأول 2026، يقضي بإزالة سوريا من قائمة الدول الخاضعة لأشد قيود التصدير المجموعةE",
+      "link": "https://www.syria.tv/%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D9%86%D9%82%D9%84-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-b-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84-%D9%88%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D9%81%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A",
+      "publishedAt": "2026-12-09T06:08:46.000Z"
+    },
+    {
+      "source": "The National",
+      "sourceId": "the-national",
+      "circle": "الإعلام المتخصص",
+      "title": "Houthis strike Riyadh's Kingdom Tower, UAE secures $43bn in water pledges and US eases Syrian export controls",
+      "excerpt": "Today on Trending Middle East, a Houthi attack has damaged the landmark Kingdom Tower in central Riyadh, injuring at least 13 people. The UAE has set the tone for this week’s UN Water Conference in Abu Dhabi by securing $43 billion in pledg",
+      "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/09/houthis-strike-riyadhs-kingdom-tower-uae-secures-43bn-in-water-pledges-and-us-eases-syrian-export-controls/",
+      "publishedAt": "2026-12-09T05:57:14.000Z"
+    },
+    {
+      "source": "The National",
+      "sourceId": "the-national",
+      "circle": "الإعلام المتخصص",
+      "title": "Barack Obama's favourite books of 2026 include two on the Middle East",
+      "excerpt": "A novel exploring the Palestinian experience of exile and a non-fiction account of the Syrian revolution are among Barack Obama's favourite books of 2026.The former US president has included Palestinian-American novelist Hannah Lillith Assa",
+      "link": "https://www.thenationalnews.com/arts-culture/books/2026/12/09/barack-obamas-favourite-books-of-2026-include-two-on-the-middle-east/",
+      "publishedAt": "2026-12-09T04:58:21.000Z"
+    },
+    {
+      "source": "Al Jazeera English",
+      "sourceId": "aljazeera-en",
+      "circle": "الإعلام الدولي",
+      "title": "Syria lights night sky with joy two years after Assad overthrow",
+      "excerpt": "Thousands gathered in Damascus to mark two years since the overthrow of Bashar al-Assad.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
+      "publishedAt": "2026-12-09T01:27:39.000Z"
+    },
+    {
+      "source": "سانا — قسم السياسة",
+      "sourceId": "sana-ar",
+      "circle": "المصادر الرسمية السورية",
+      "title": "باراك: قرار تخفيف قيود التصدير الأمريكية يفتح آفاقاً واسعة ‏لإعادة إعمار سوريا",
+      "excerpt": "أكد المبعوث الرئاسي الخاص للولايات المتحدة إلى سوريا والعراق، ‏توماس باراك، أن ‏قرار وزارة التجارة الأمريكية بتخفيف ضوابط التصدير المفروضة على سوريا يشكل ‏محطة مفصلية في مسار العلاقات الثنائية، ويفتح آفاقاً واسعة أمام الشركات الأمريكية ‏للم",
+      "link": "https://sana.sy/syria-and-the-world/2659581/",
+      "publishedAt": "2026-12-09T00:22:13.000Z"
+    },
+    {
+      "source": "سانا — قسم السياسة",
+      "sourceId": "sana-ar",
+      "circle": "المصادر الرسمية السورية",
+      "title": "السيناتور الأمريكي جيم ريش: نتطلع إلى مستقبل مزدهر وآمن لسوريا",
+      "excerpt": "هنأ رئيس لجنة العلاقات الخارجية في مجلس الشيوخ الأمريكي السيناتور جيم ريش، اليوم الثلاثاء، الشعب السوري بمناسبة ذكرى اليوم الوطني السوري، معرباً عن تطلعه إلى مستقبل مزدهر وآمن لسوريا.",
+      "link": "https://sana.sy/syria-and-the-world/2659574/",
+      "publishedAt": "2026-12-09T00:13:42.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "صور| في عيد التحرير.. تركيا والأردن يضيئان معالم بألوان العلم السوري",
+      "excerpt": "أضاء الأردن وتركيا جسر عبدون وخزنة البترا وبرج تشامليجا بألوان العلم السوري، احتفاءً بالذكرى الثانية للتحرير وانتصار الثورة السورية.",
+      "link": "https://www.syria.tv/%D8%B5%D9%88%D8%B1-%D9%81%D9%8A-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D8%B6%D9%8A%D8%A6%D8%A7%D9%86-%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D8%A8%D8%A3%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A",
+      "publishedAt": "2026-12-08T23:55:43.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "توم باراك: رفع قيود التصدير عن سوريا إنجاز مهم في مسيرة التطبيع الأميركي السوري",
+      "excerpt": "قال المبعوث الأميركي الخاص إلى سوريا توم باراك، في منشور له على منصة \"إكس\"، إن قرار وزارة التجارة الأميركية بتخفيف قيود التصدير المفروضة على سوريا",
+      "link": "https://www.syria.tv/%D8%AA%D9%88%D9%85-%D8%A8%D8%A7%D8%B1%D8%A7%D9%83-%D8%B1%D9%81%D8%B9-%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D8%B9%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A5%D9%86%D8%AC%D8%A7%D8%B2-%D9%85%D9%87%D9%85-%D9%81%D9%8A-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A",
+      "publishedAt": "2026-12-08T23:07:01.000Z"
+    },
+    {
+      "source": "Al-Monitor",
+      "sourceId": "al-monitor",
+      "circle": "الإعلام المتخصص",
+      "title": "US eases Syria export controls on anniversary of Assad’s fall",
+      "excerpt": "The move could pave the way for greater American investment in Syria’s reconstruction and technology sectors.",
+      "link": "https://www.al-monitor.com/originals/2026/12/us-eases-syria-export-controls-anniversary-assads-fall",
+      "publishedAt": "2026-12-08T22:22:09.000Z"
+    },
     {
       "source": "The National",
       "sourceId": "the-national",
@@ -141,42 +243,6 @@
       "excerpt": "وزيرة الشؤون الاجتماعية تبحث بالدوحة تعزيز التعاون التعليمي والمهني مع قطر ومواءمة مخرجاته مع سوق العمل",
       "link": "https://www.syria.tv/%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%82%D8%B7%D8%B1%D9%8A%D8%A9-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D9%81%D8%A7%D8%A1%D8%A7%D8%AA-%D9%88%D8%AF%D9%85%D8%AC-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9",
       "publishedAt": "2026-12-08T08:31:32.000Z"
-    },
-    {
-      "source": "North Press Agency (English)",
-      "sourceId": "npasyria-en",
-      "circle": "الإعلام السوري المستقل",
-      "title": "Barrack says U.S. supports unified Syria, Kurdish integration",
-      "excerpt": "QAMISHLI, Syria (North Press) – U.S. Ambassador to Turkey and Special Envoy for Syria Tom Barrack said on Tuesday that Washington supports a sovereign, unified and stable Syria, highlighting Kurdish integration, security cooperation and eco",
-      "link": "https://npasyria.com/en/144414/",
-      "publishedAt": "2026-12-08T08:00:38.000Z"
-    },
-    {
-      "source": "The National",
-      "sourceId": "the-national",
-      "circle": "الإعلام المتخصص",
-      "title": "Two years after Assad's fall, Syria reconstruction faces mounting obstacles",
-      "excerpt": "Dust billows in the old quarter of Damascus as workers convert a cluster of courtyard houses into a luxury hotel. Across Syria, the government is promoting an ambitious rebuilding drive, with real estate, hotels and commercial developments ",
-      "link": "https://www.thenationalnews.com/news/mena/2026/12/07/syria-reconstruction-economy-assad/",
-      "publishedAt": "2026-12-08T03:00:00.000Z"
-    },
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "circle": "الإعلام السوري المستقل",
-      "title": "هل يغير آيزنكوت سياسة إسرائيل تجاه سوريا؟",
-      "excerpt": "يفتح تكليف الرئيس الإسرائيلي إسحاق هرتسوغ رئيس الأركان الأسبق غادي آيزنكوت بتشكيل الحكومة، في حين يواصل بنيامين نتنياهو إدارة حكومة تصريف الأعمال، باب البحث",
-      "link": "https://www.syria.tv/%D9%87%D9%84-%D9%8A%D8%BA%D9%8A%D8%B1-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%AC%D8%A7%D9%87-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7%D8%9F",
-      "publishedAt": "2026-12-08T01:48:20.000Z"
-    },
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "circle": "الإعلام السوري المستقل",
-      "title": "سوريا ضمن مناشدات الاستجابة الأممية لعام 2027.. 37 مليار دولار لمواجهة الأزمات",
-      "excerpt": "حلت سوريا ضمن قائمة أكبر المناشدات الإنسانية التي أطلقتها الأمم المتحدة لعام 2027، في وقت أعلن فيه مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا)",
-      "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%B6%D9%85%D9%86-%D9%85%D9%86%D8%A7%D8%B4%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AC%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%85%D9%8A%D8%A9-%D9%84%D8%B9%D8%A7%D9%85-2027-37-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A7%D8%AA",
-      "publishedAt": "2026-12-08T01:27:40.000Z"
     }
   ]
 }

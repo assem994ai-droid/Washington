@@ -1,150 +1,167 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-08T22:31:24.361Z",
+    "generatedAt": "2026-12-09T07:05:06.766Z",
     "windowHours": 24,
-    "from": "2026-12-07T22:31:24.361Z",
-    "to": "2026-12-08T22:31:24.361Z"
+    "from": "2026-12-08T07:05:06.766Z",
+    "to": "2026-12-09T07:05:06.766Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 17,
+    "items": 24,
     "files": 6,
-    "withNew": 5,
-    "stale": 1,
-    "contested": 1,
-    "echoed": 0,
-    "americanItems": 5,
-    "archiveCycles": 1448
+    "withNew": 3,
+    "stale": 3,
+    "contested": 2,
+    "echoed": 2,
+    "americanItems": 10,
+    "archiveCycles": 1449
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
     "الكونغرس والتوازن السياسي الأمريكي",
     "مراكز الفكر",
-    "الإعلام الدولي",
     "التقارير الرسمية الدورية",
     "الملف الإسرائيلي"
   ],
   "errors": [],
   "files": [
     {
-      "id": "turkey",
-      "label": "الملف التركي",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 2,
-      "sources": [
-        "سانا — قسم السياسة",
-        "Turkish Minute"
-      ],
-      "circles": [
-        "المصادر الرسمية السورية",
-        "الملف التركي"
-      ],
-      "history": "تطوّر جديد — 5 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 5,
-      "stale": false,
-      "echoed": false,
-      "usItems": 0,
-      "score": 35,
-      "items": [
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "تركيا تضيء برج تشامليجا في إسطنبول بألوان العلم السوري احتفاء بذكرى التحرير",
-          "excerpt": "أضاءت تركيا، مساء اليوم الثلاثاء، برج تشامليجا، أحد أبرز المعالم في مدينة إسطنبول، بألوان العلم السوري، احتفاء بالذكرى السنوية الثانية لتحرير سوريا.",
-          "link": "https://sana.sy/syria-and-the-world/2659300/",
-          "publishedAt": "2026-12-08T20:13:38.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Turkish Minute",
-          "sourceId": "turkishminute",
-          "circle": "الملف التركي",
-          "title": "2 years after Assad’s fall, Turkey’s gains in Syria hinge on economic recovery",
-          "excerpt": "Bünyamin Tekin Turkey has gained a friendly government in Damascus and seen Kurdish military power retreat from much of Syria, but two years after the fall of Bashar al-Assad, preserving those gains depends on whether economic recovery can ",
-          "link": "https://turkishminute.com/2026/12/08/2-years-after-assads-fall-turkeys-gains-in-syria-hinge-on-economic-recovery/",
-          "publishedAt": "2026-12-08T16:43:28.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "الرئيس الشرع يتلقى اتصالاً هاتفياً من الرئيس التركي بمناسبة الذكرى الثانية للتحرير",
-          "excerpt": "تلقى الرئيس أحمد الشرع، اليوم الثلاثاء، اتصالاً هاتفياً من اليوم الرئيس التركي رجب طيب ‏أردوغان هنأه خلاله بمناسبة الذكرى الثانية للتحرير، متمنياً لسوريا وشعبها دوام الأمن ‏والاستقرار، ومزيداً من التقدم والازدهار.‏",
-          "link": "https://sana.sy/politics/2658908/",
-          "publishedAt": "2026-12-08T15:53:50.000Z",
-          "files": [
-            "turkey",
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "أردوغان يهنئ سوريا بالذكرى الثانية للتحرير ويجدد التزام بلاده بدعمها",
-          "excerpt": "هنأ الرئيس التركي رجب طيب أردوغان سوريا بمناسبة الذكرى الثانية للتحرير (اليوم الوطني السوري)، مؤكداً استمرار دعم بلاده سوريا والشعب السوري في مختلف المجالات، وفي مقدمتها الدفاع والنقل والطاقة.",
-          "link": "https://sana.sy/syria-and-the-world/2658421/",
-          "publishedAt": "2026-12-08T12:23:39.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "في ذكرى التحرير.. تركيا تجدد دعمها لسوريا وتؤكد مواصلة تعزيز الروابط الأخوية بين البلدين",
-          "excerpt": "جددت تركيا، اليوم الثلاثاء، تأكيد دعمها للشعب السوري ووقوفها إلى جانبه في مساعيه لبناء مستقبل تسوده الحرية والسلام والأمن والازدهار، وذلك بمناسبة الذكرى الثانية لتحرير سوريا.",
-          "link": "https://sana.sy/syria-and-the-world/2658415/",
-          "publishedAt": "2026-12-08T11:39:10.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": false,
-          "us": false
-        }
-      ]
-    },
-    {
       "id": "other",
       "label": "بنود خارج الملفات المعرّفة",
-      "verification": "مصدران مستقلان فأكثر",
+      "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
       "contested": false,
-      "independentSources": 3,
+      "independentSources": 6,
       "sources": [
-        "The National",
         "North Press Agency (English)",
-        "تلفزيون سوريا"
+        "سانا — قسم السياسة",
+        "The National",
+        "Al Jazeera English",
+        "تلفزيون سوريا",
+        "Al-Monitor"
       ],
       "circles": [
+        "الإعلام السوري المستقل",
+        "المصادر الرسمية السورية",
         "الإعلام المتخصص",
-        "الإعلام السوري المستقل"
+        "الإعلام الدولي"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 9 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 1,
+      "newItems": 9,
       "stale": false,
-      "echoed": false,
-      "usItems": 3,
-      "score": 27,
+      "echoed": true,
+      "usItems": 7,
+      "score": 87,
       "items": [
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Saudi Arabia reports 13 injured, including Syrians, in Riyadh tower strike",
+          "excerpt": "DAMASCUS, Syria (North Press) – Thirteen people were injured when a projectile struck a tower in the Saudi capital, Riyadh, on Wednesday, including residents of Syrian, Egyptian, Indian, Yemeni, Tunisian and Palestinian nationalities, Saudi",
+          "link": "https://npasyria.com/en/144475/",
+          "publishedAt": "2026-12-09T07:00:07.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "النائب الأمريكي ويلسون يشيد بالتطورات في سوريا خلال ‏العامين الأخيرين",
+          "excerpt": "أشاد عضو مجلس النواب الأمريكي جو ويلسون بالتطورات ‏التي شهدتها سوريا خلال العامين الأخيرين، منذ سقوط النظام ‏البائد، وذلك بمناسبة الذكرى الثانية للتحرير.‏",
+          "link": "https://sana.sy/syria-and-the-world/2659764/",
+          "publishedAt": "2026-12-09T06:38:52.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "The National",
+          "sourceId": "the-national",
+          "circle": "الإعلام المتخصص",
+          "title": "Houthis strike Riyadh's Kingdom Tower, UAE secures $43bn in water pledges and US eases Syrian export controls",
+          "excerpt": "Today on Trending Middle East, a Houthi attack has damaged the landmark Kingdom Tower in central Riyadh, injuring at least 13 people. The UAE has set the tone for this week’s UN Water Conference in Abu Dhabi by securing $43 billion in pledg",
+          "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/09/houthis-strike-riyadhs-kingdom-tower-uae-secures-43bn-in-water-pledges-and-us-eases-syrian-export-controls/",
+          "publishedAt": "2026-12-09T05:57:14.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "The National",
+          "sourceId": "the-national",
+          "circle": "الإعلام المتخصص",
+          "title": "Barack Obama's favourite books of 2026 include two on the Middle East",
+          "excerpt": "A novel exploring the Palestinian experience of exile and a non-fiction account of the Syrian revolution are among Barack Obama's favourite books of 2026.The former US president has included Palestinian-American novelist Hannah Lillith Assa",
+          "link": "https://www.thenationalnews.com/arts-culture/books/2026/12/09/barack-obamas-favourite-books-of-2026-include-two-on-the-middle-east/",
+          "publishedAt": "2026-12-09T04:58:21.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "Al Jazeera English",
+          "sourceId": "aljazeera-en",
+          "circle": "الإعلام الدولي",
+          "title": "Syria lights night sky with joy two years after Assad overthrow",
+          "excerpt": "Thousands gathered in Damascus to mark two years since the overthrow of Bashar al-Assad.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
+          "publishedAt": "2026-12-09T01:27:39.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "باراك: قرار تخفيف قيود التصدير الأمريكية يفتح آفاقاً واسعة ‏لإعادة إعمار سوريا",
+          "excerpt": "أكد المبعوث الرئاسي الخاص للولايات المتحدة إلى سوريا والعراق، ‏توماس باراك، أن ‏قرار وزارة التجارة الأمريكية بتخفيف ضوابط التصدير المفروضة على سوريا يشكل ‏محطة مفصلية في مسار العلاقات الثنائية، ويفتح آفاقاً واسعة أمام الشركات الأمريكية ‏للم",
+          "link": "https://sana.sy/syria-and-the-world/2659581/",
+          "publishedAt": "2026-12-09T00:22:13.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "السيناتور الأمريكي جيم ريش: نتطلع إلى مستقبل مزدهر وآمن لسوريا",
+          "excerpt": "هنأ رئيس لجنة العلاقات الخارجية في مجلس الشيوخ الأمريكي السيناتور جيم ريش، اليوم الثلاثاء، الشعب السوري بمناسبة ذكرى اليوم الوطني السوري، معرباً عن تطلعه إلى مستقبل مزدهر وآمن لسوريا.",
+          "link": "https://sana.sy/syria-and-the-world/2659574/",
+          "publishedAt": "2026-12-09T00:13:42.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "توم باراك: رفع قيود التصدير عن سوريا إنجاز مهم في مسيرة التطبيع الأميركي السوري",
+          "excerpt": "قال المبعوث الأميركي الخاص إلى سوريا توم باراك، في منشور له على منصة \"إكس\"، إن قرار وزارة التجارة الأميركية بتخفيف قيود التصدير المفروضة على سوريا",
+          "link": "https://www.syria.tv/%D8%AA%D9%88%D9%85-%D8%A8%D8%A7%D8%B1%D8%A7%D9%83-%D8%B1%D9%81%D8%B9-%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D8%B9%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A5%D9%86%D8%AC%D8%A7%D8%B2-%D9%85%D9%87%D9%85-%D9%81%D9%8A-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A",
+          "publishedAt": "2026-12-08T23:07:01.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Al-Monitor",
+          "sourceId": "al-monitor",
+          "circle": "الإعلام المتخصص",
+          "title": "US eases Syria export controls on anniversary of Assad’s fall",
+          "excerpt": "The move could pave the way for greater American investment in Syria’s reconstruction and technology sectors.",
+          "link": "https://www.al-monitor.com/originals/2026/12/us-eases-syria-export-controls-anniversary-assads-fall",
+          "publishedAt": "2026-12-08T22:22:09.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
         {
           "source": "The National",
           "sourceId": "the-national",
@@ -154,7 +171,7 @@
           "link": "https://www.thenationalnews.com/news/us/2026/12/08/syria-export-controls/",
           "publishedAt": "2026-12-08T21:45:51.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         },
         {
@@ -180,45 +197,130 @@
           "files": [],
           "seenBefore": true,
           "us": true
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Barrack says U.S. supports unified Syria, Kurdish integration",
-          "excerpt": "QAMISHLI, Syria (North Press) – U.S. Ambassador to Turkey and Special Envoy for Syria Tom Barrack said on Tuesday that Washington supports a sovereign, unified and stable Syria, highlighting Kurdish integration, security cooperation and eco",
-          "link": "https://npasyria.com/en/144414/",
-          "publishedAt": "2026-12-08T08:00:38.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": true
-        },
+        }
+      ]
+    },
+    {
+      "id": "turkey",
+      "label": "الملف التركي",
+      "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
+      "contested": false,
+      "independentSources": 3,
+      "sources": [
+        "تلفزيون سوريا",
+        "سانا — قسم السياسة",
+        "Turkish Minute"
+      ],
+      "circles": [
+        "الإعلام السوري المستقل",
+        "المصادر الرسمية السورية",
+        "الملف التركي"
+      ],
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 1,
+      "stale": false,
+      "echoed": true,
+      "usItems": 0,
+      "score": 23,
+      "items": [
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
           "circle": "الإعلام السوري المستقل",
-          "title": "سوريا ضمن مناشدات الاستجابة الأممية لعام 2027.. 37 مليار دولار لمواجهة الأزمات",
-          "excerpt": "حلت سوريا ضمن قائمة أكبر المناشدات الإنسانية التي أطلقتها الأمم المتحدة لعام 2027، في وقت أعلن فيه مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا)",
-          "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%B6%D9%85%D9%86-%D9%85%D9%86%D8%A7%D8%B4%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AC%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%85%D9%8A%D8%A9-%D9%84%D8%B9%D8%A7%D9%85-2027-37-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A7%D8%AA",
-          "publishedAt": "2026-12-08T01:27:40.000Z",
-          "files": [],
+          "title": "صور| في عيد التحرير.. تركيا والأردن يضيئان معالم بألوان العلم السوري",
+          "excerpt": "أضاء الأردن وتركيا جسر عبدون وخزنة البترا وبرج تشامليجا بألوان العلم السوري، احتفاءً بالذكرى الثانية للتحرير وانتصار الثورة السورية.",
+          "link": "https://www.syria.tv/%D8%B5%D9%88%D8%B1-%D9%81%D9%8A-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D8%B6%D9%8A%D8%A6%D8%A7%D9%86-%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D8%A8%D8%A3%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A",
+          "publishedAt": "2026-12-08T23:55:43.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "تركيا تضيء برج تشامليجا في إسطنبول بألوان العلم السوري احتفاء بذكرى التحرير",
+          "excerpt": "أضاءت تركيا، مساء اليوم الثلاثاء، برج تشامليجا، أحد أبرز المعالم في مدينة إسطنبول، بألوان العلم السوري، احتفاء بالذكرى السنوية الثانية لتحرير سوريا.",
+          "link": "https://sana.sy/syria-and-the-world/2659300/",
+          "publishedAt": "2026-12-08T20:13:38.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "Turkish Minute",
+          "sourceId": "turkishminute",
+          "circle": "الملف التركي",
+          "title": "2 years after Assad’s fall, Turkey’s gains in Syria hinge on economic recovery",
+          "excerpt": "Bünyamin Tekin Turkey has gained a friendly government in Damascus and seen Kurdish military power retreat from much of Syria, but two years after the fall of Bashar al-Assad, preserving those gains depends on whether economic recovery can ",
+          "link": "https://turkishminute.com/2026/12/08/2-years-after-assads-fall-turkeys-gains-in-syria-hinge-on-economic-recovery/",
+          "publishedAt": "2026-12-08T16:43:28.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "الرئيس الشرع يتلقى اتصالاً هاتفياً من الرئيس التركي بمناسبة الذكرى الثانية للتحرير",
+          "excerpt": "تلقى الرئيس أحمد الشرع، اليوم الثلاثاء، اتصالاً هاتفياً من اليوم الرئيس التركي رجب طيب ‏أردوغان هنأه خلاله بمناسبة الذكرى الثانية للتحرير، متمنياً لسوريا وشعبها دوام الأمن ‏والاستقرار، ومزيداً من التقدم والازدهار.‏",
+          "link": "https://sana.sy/politics/2658908/",
+          "publishedAt": "2026-12-08T15:53:50.000Z",
+          "files": [
+            "turkey",
+            "diplomacy"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "أردوغان يهنئ سوريا بالذكرى الثانية للتحرير ويجدد التزام بلاده بدعمها",
+          "excerpt": "هنأ الرئيس التركي رجب طيب أردوغان سوريا بمناسبة الذكرى الثانية للتحرير (اليوم الوطني السوري)، مؤكداً استمرار دعم بلاده سوريا والشعب السوري في مختلف المجالات، وفي مقدمتها الدفاع والنقل والطاقة.",
+          "link": "https://sana.sy/syria-and-the-world/2658421/",
+          "publishedAt": "2026-12-08T12:23:39.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "في ذكرى التحرير.. تركيا تجدد دعمها لسوريا وتؤكد مواصلة تعزيز الروابط الأخوية بين البلدين",
+          "excerpt": "جددت تركيا، اليوم الثلاثاء، تأكيد دعمها للشعب السوري ووقوفها إلى جانبه في مساعيه لبناء مستقبل تسوده الحرية والسلام والأمن والازدهار، وذلك بمناسبة الذكرى الثانية لتحرير سوريا.",
+          "link": "https://sana.sy/syria-and-the-world/2658415/",
+          "publishedAt": "2026-12-08T11:39:10.000Z",
+          "files": [
+            "turkey"
+          ],
           "seenBefore": true,
           "us": false
         }
       ]
     },
     {
-      "id": "israel",
-      "label": "الملف الإسرائيلي",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 2,
+      "id": "sanctions",
+      "label": "ملف العقوبات والاعتراف الأمريكي",
+      "verification": "متنازع عليه — يحتاج تحققاً",
+      "contested": true,
+      "independentSources": 1,
       "sources": [
-        "Jerusalem Post — الشرق الأوسط",
         "تلفزيون سوريا"
       ],
       "circles": [
-        "الملف الإسرائيلي والتركي",
         "الإعلام السوري المستقل"
       ],
       "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
@@ -227,7 +329,44 @@
       "stale": false,
       "echoed": false,
       "usItems": 1,
-      "score": 19,
+      "score": 18,
+      "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "واشنطن تنقل سوريا إلى المجموعة B: نهاية الحظر الشامل وبداية الانفتاح التكنولوجي",
+          "excerpt": "أصدرت وزارة التجارة الأميركية قراراً نهائياً دخل حيز التنفيذ في الثامن من كانون الأول 2026، يقضي بإزالة سوريا من قائمة الدول الخاضعة لأشد قيود التصدير المجموعةE",
+          "link": "https://www.syria.tv/%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D9%86%D9%82%D9%84-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-b-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84-%D9%88%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D9%81%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A",
+          "publishedAt": "2026-12-09T06:08:46.000Z",
+          "files": [
+            "sanctions",
+            "economy"
+          ],
+          "seenBefore": false,
+          "us": true
+        }
+      ]
+    },
+    {
+      "id": "israel",
+      "label": "الملف الإسرائيلي",
+      "verification": "مصدر واحد",
+      "contested": false,
+      "independentSources": 1,
+      "sources": [
+        "Jerusalem Post — الشرق الأوسط"
+      ],
+      "circles": [
+        "الملف الإسرائيلي والتركي"
+      ],
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-08 22:31",
+      "isFollowUp": true,
+      "newItems": 0,
+      "stale": true,
+      "echoed": false,
+      "usItems": 1,
+      "score": 6,
       "items": [
         {
           "source": "Jerusalem Post — الشرق الأوسط",
@@ -241,22 +380,8 @@
             "israel",
             "diplomacy"
           ],
-          "seenBefore": false,
-          "us": true
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "هل يغير آيزنكوت سياسة إسرائيل تجاه سوريا؟",
-          "excerpt": "يفتح تكليف الرئيس الإسرائيلي إسحاق هرتسوغ رئيس الأركان الأسبق غادي آيزنكوت بتشكيل الحكومة، في حين يواصل بنيامين نتنياهو إدارة حكومة تصريف الأعمال، باب البحث",
-          "link": "https://www.syria.tv/%D9%87%D9%84-%D9%8A%D8%BA%D9%8A%D8%B1-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%AC%D8%A7%D9%87-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7%D8%9F",
-          "publishedAt": "2026-12-08T01:48:20.000Z",
-          "files": [
-            "israel"
-          ],
           "seenBefore": true,
-          "us": false
+          "us": true
         }
       ]
     },
@@ -272,13 +397,13 @@
       "circles": [
         "الإعلام المتخصص"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-08 22:31",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 15,
+      "score": 6,
       "items": [
         {
           "source": "The National",
@@ -291,7 +416,7 @@
           "files": [
             "congress"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         }
       ]
@@ -308,13 +433,13 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-08 22:31",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 1,
-      "score": 13,
+      "score": 4,
       "items": [
         {
           "source": "تلفزيون سوريا",
@@ -327,7 +452,7 @@
           "files": [
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         },
         {
@@ -354,42 +479,6 @@
           "publishedAt": "2026-12-08T08:31:32.000Z",
           "files": [
             "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "economy",
-      "label": "ملف الاقتصاد وإعادة الإعمار",
-      "verification": "مصدر واحد",
-      "contested": false,
-      "independentSources": 1,
-      "sources": [
-        "The National"
-      ],
-      "circles": [
-        "الإعلام المتخصص"
-      ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-08 11:21",
-      "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
-      "echoed": false,
-      "usItems": 0,
-      "score": -1,
-      "items": [
-        {
-          "source": "The National",
-          "sourceId": "the-national",
-          "circle": "الإعلام المتخصص",
-          "title": "Two years after Assad's fall, Syria reconstruction faces mounting obstacles",
-          "excerpt": "Dust billows in the old quarter of Damascus as workers convert a cluster of courtyard houses into a luxury hotel. Across Syria, the government is promoting an ambitious rebuilding drive, with real estate, hotels and commercial developments ",
-          "link": "https://www.thenationalnews.com/news/mena/2026/12/07/syria-reconstruction-economy-assad/",
-          "publishedAt": "2026-12-08T03:00:00.000Z",
-          "files": [
-            "economy"
           ],
           "seenBefore": true,
           "us": false
