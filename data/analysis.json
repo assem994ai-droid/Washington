@@ -1,25 +1,25 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-11T20:12:17.924Z",
+    "generatedAt": "2026-12-12T10:34:03.528Z",
     "windowHours": 24,
-    "from": "2026-12-10T20:12:17.924Z",
-    "to": "2026-12-11T20:12:17.924Z"
+    "from": "2026-12-11T10:34:03.528Z",
+    "to": "2026-12-12T10:34:03.528Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 23,
+    "items": 35,
     "files": 4,
     "withNew": 4,
     "stale": 0,
     "contested": 1,
-    "echoed": 1,
-    "americanItems": 1,
-    "archiveCycles": 1453
+    "echoed": 2,
+    "americanItems": 2,
+    "archiveCycles": 1454
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
-    "الملف الإسرائيلي والتركي",
+    "مراكز الفكر",
     "الإعلام الدولي",
     "التقارير الرسمية الدورية",
     "الملف التركي",
@@ -34,26 +34,153 @@
       "contested": true,
       "independentSources": 5,
       "sources": [
-        "سانا — قسم السياسة",
         "تلفزيون سوريا",
-        "North Press Agency (English)",
-        "Atlantic Council — المجلس الأطلسي",
-        "The Hill — الكونغرس والسياسة الأمريكية"
+        "Middle East Eye",
+        "سانا — قسم السياسة",
+        "The Hill — الكونغرس والسياسة الأمريكية",
+        "North Press Agency (English)"
       ],
       "circles": [
-        "المصادر الرسمية السورية",
         "الإعلام السوري المستقل",
-        "مراكز الفكر",
+        "الإعلام المتخصص",
+        "المصادر الرسمية السورية",
         "الكونغرس والتوازن السياسي الأمريكي"
       ],
-      "history": "تطوّر جديد — 10 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 9 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 10,
+      "newItems": 9,
       "stale": false,
-      "echoed": false,
+      "echoed": true,
       "usItems": 1,
-      "score": 78,
+      "score": 79,
       "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "الاحتلال الإسرائيلي يتوغل في ريف القنيطرة الأوسط",
+          "excerpt": "توغلت قوات الاحتلال الإسرائيلي، اليوم السبت، برتل عسكري في عدد من مناطق ريف القنيطرة الأوسط جنوبي سوريا، في استمرار للانتهاكات الإسرائيلية المتكررة",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+          "publishedAt": "2026-12-12T09:11:22.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "حكومة آيزنكوت.. هل تتغير سياسة الاحتلال الإسرائيلي تجاه سوريا؟",
+          "excerpt": "أثار وصول غادي آيزنكوت إلى رئاسة حكومة الاحتلال الإسرائيلي تساؤلات بشأن مستقبل السياسة الإسرائيلية في المنطقة، ولا سيما تجاه سوريا",
+          "link": "https://www.syria.tv/%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%87%D9%84-%D8%AA%D8%AA%D8%BA%D9%8A%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%AA%D8%AC%D8%A7%D9%87-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7%D8%9F",
+          "publishedAt": "2026-12-12T09:11:11.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Middle East Eye",
+          "sourceId": "mee",
+          "circle": "الإعلام المتخصص",
+          "title": "Hamas accuses new Israeli government of escalating Gaza attacks 'significantly'",
+          "excerpt": "<article data-history-node-id=\"452271\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-new-israeli-government-escalating-gaza-attacks\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middle",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-new-israeli-government-escalating-gaza-attacks",
+          "publishedAt": "2026-12-12T06:42:46.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "في اتصال مع الشيباني.. بن فرحان يدين توغلات الاحتلال ويؤكد دعم أمن سوريا",
+          "excerpt": "دان وزير الخارجية السعودي فيصل بن فرحان، خلال اتصال هاتفي مع نظيره السوري أسعد الشيباني، توغلات الاحتلال الإسرائيلي في الأراضي السورية.",
+          "link": "https://www.syria.tv/%D9%81%D9%8A-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D8%B4%D9%8A%D8%A8%D8%A7%D9%86%D9%8A-%D8%A8%D9%86-%D9%81%D8%B1%D8%AD%D8%A7%D9%86-%D9%8A%D8%AF%D9%8A%D9%86-%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D9%8A%D8%A4%D9%83%D8%AF-%D8%AF%D8%B9%D9%85-%D8%A3%D9%85%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+          "publishedAt": "2026-12-12T03:34:22.000Z",
+          "files": [
+            "israel",
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Middle East Eye",
+          "sourceId": "mee",
+          "circle": "الإعلام المتخصص",
+          "title": "UN warns Israel's actions in Syria could reignite conflict",
+          "excerpt": "<article data-history-node-id=\"452264\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/un-warns-israels-actions-syria-could-reignite-conflict\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middleeastey",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/un-warns-israels-actions-syria-could-reignite-conflict",
+          "publishedAt": "2026-12-12T03:34:07.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "قطر والأردن والجامعة العربية تدين توغلات الاحتلال جنوبي سوريا وتحذر من تداعياتها",
+          "excerpt": "أدانت قطر والأردن وجامعة الدول العربية، مساء الجمعة، توغلات قوات الاحتلال الإسرائيلي في ريفي درعا والقنيطرة جنوبي سوريا، وما رافقها من اختطاف لسكان.",
+          "link": "https://www.syria.tv/%D9%82%D8%B7%D8%B1-%D9%88%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%88%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%AF%D9%8A%D9%86-%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA%D9%87%D8%A7",
+          "publishedAt": "2026-12-11T21:06:29.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "قطر تدين توغلات الاحتلال الإسرائيلي في ريفي القنيطرة ودرعا وتطالب بوقف اعتداءاته",
+          "excerpt": "أدانت قطر بشدة توغلات قوات الاحتلال الإسرائيلي في ريفي القنيطرة ودرعا، وما رافقها من اعتقالات وانتهاكات بحق المدنيين، مؤكدة أنها تشكل انتهاكاً صارخاً لسيادة سوريا وسلامة أراضيها، وخرقاً فاضحاً لمبادئ القانون الدولي، وتهديداً خطيراً لأمن واس",
+          "link": "https://sana.sy/politics/2662433/",
+          "publishedAt": "2026-12-11T20:45:00.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "الكويت تدين التوغلات الإسرائيلية وعمليات الاعتقال في ريفي القنيطرة ‏ودرعا",
+          "excerpt": "أدانت الكويت بشدة توغلات قوات الاحتلال الإسرائيلي في ريفي القنيطرة ودرعا، ‏وما رافقها من اعتقالات وانتهاكات بحق المدنيين السوريين.‏",
+          "link": "https://sana.sy/politics/2662412/",
+          "publishedAt": "2026-12-11T20:38:43.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "The Hill — الكونغرس والسياسة الأمريكية",
+          "sourceId": "thehill",
+          "circle": "الكونغرس والتوازن السياسي الأمريكي",
+          "title": "Fetterman after Eisenkot victory: &#8216;My support for Israel is unbreakable&#8217;",
+          "excerpt": "Sen. John Fetterman (D-Pa.) declared his support for Israel is “unbreakable” as the country enters a new era under Prime Minister Gadi Eisenkot following Benjamin Netanyahu’s ouster. “My support for Israel is unbreakable,” Fetterman wrote T",
+          "link": "https://thehill.com/homenews/senate/6275588-fetterman-supports-israel-eisenkot/",
+          "publishedAt": "2026-12-11T20:12:16.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": true
+        },
         {
           "source": "سانا — قسم السياسة",
           "sourceId": "sana-ar",
@@ -65,7 +192,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -79,7 +206,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -93,7 +220,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -108,7 +235,7 @@
             "israel",
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -122,7 +249,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -136,7 +263,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -150,7 +277,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -165,7 +292,7 @@
             "israel",
             "lebanon"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -179,64 +306,8 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "قوات الاحتلال الإسرائيلي تختطف شابا خلال توغلها في ريف درعا",
-          "excerpt": "توغّلت قوات الاحتلال الإسرائيلي في ريف درعا الغربي، واختطفت شابا من أبناء المنطقة",
-          "link": "https://www.syria.tv/%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%AA%D8%AE%D8%AA%D8%B7%D9%81-%D8%B4%D8%A7%D8%A8%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%AA%D9%88%D8%BA%D9%84%D9%87%D8%A7-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%AF%D8%B1%D8%B9%D8%A7",
-          "publishedAt": "2026-12-11T09:02:12.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الاحتلال يتوغل في ريف القنيطرة الأوسط ويستهدف أطراف الصمدانية الشرقية",
-          "excerpt": "توغّلت قوات الاحتلال الإسرائيلي، مساء الخميس، في قرية رويحينة بريف القنيطرة الأوسط، بالتزامن مع إطلاق النار باتجاه الأراضي الزراعية المحيطة بالقرية، في حين استه",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7-%D9%88%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A3%D8%B7%D8%B1%D8%A7%D9%81-%D8%A7%D9%84%D8%B5%D9%85%D8%AF%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9",
-          "publishedAt": "2026-12-11T00:00:10.000Z",
-          "files": [
-            "israel"
-          ],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "Atlantic Council — المجلس الأطلسي",
-          "sourceId": "atlantic-council",
-          "circle": "مراكز الفكر",
-          "title": "What Israel’s new Eisenkot government means for the region and the world",
-          "excerpt": "Atlantic Council experts look at how Israel’s relationships across the Middle East—from Gaza and the West Bank to Lebanon, Syria, and Iran—and beyond might change. The post What Israel’s new Eisenkot government means for the region and the ",
-          "link": "https://www.atlanticcouncil.org/dispatches/what-israels-new-eisenkot-government-means-for-the-region-and-the-world/",
-          "publishedAt": "2026-12-10T23:25:08.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "The Hill — الكونغرس والسياسة الأمريكية",
-          "sourceId": "thehill",
-          "circle": "الكونغرس والتوازن السياسي الأمريكي",
-          "title": "Netanyahu ousted as Eisenkot confirmed as Israel&#8217;s prime minister",
-          "excerpt": "Israeli Prime Minister Benjamin Netanyahu&#8217;s tenure has officially come to an end&#160;as the Knesset approved the incoming government led by Gadi Eisenkot on Thursday.&#160; Eisenkot, a decorated former military officer, is set to imm",
-          "link": "https://thehill.com/policy/international/6272914-gadi-eisenkot-ousts-netanyahu-israel/",
-          "publishedAt": "2026-12-10T20:41:29.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": true
         }
       ]
     },
@@ -245,23 +316,62 @@
       "label": "بنود خارج الملفات المعرّفة",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 2,
+      "independentSources": 4,
       "sources": [
+        "North Press Agency (English)",
+        "Jerusalem Post — الشرق الأوسط",
         "سانا — قسم السياسة",
         "تلفزيون سوريا"
       ],
       "circles": [
-        "المصادر الرسمية السورية",
-        "الإعلام السوري المستقل"
+        "الإعلام السوري المستقل",
+        "الملف الإسرائيلي والتركي",
+        "المصادر الرسمية السورية"
       ],
-      "history": "تطوّر جديد — 5 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 3 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 5,
+      "newItems": 3,
       "stale": false,
       "echoed": false,
-      "usItems": 0,
-      "score": 31,
+      "usItems": 1,
+      "score": 34,
       "items": [
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Trump administration moves to exclude undocumented migrants from U.S. census",
+          "excerpt": "QAMISHLI, Syria (North Press) – The U.S. Justice Department cleared the way for the federal government to exclude undocumented migrants from the country&#8217;s decennial census, potentially reshaping political representation and the distri",
+          "link": "https://npasyria.com/en/144571/",
+          "publishedAt": "2026-12-12T10:10:24.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "UN urges sustained support for Syria as humanitarian needs remain high",
+          "excerpt": "QAMISHLI, Syria (North Press) – United Nations officials and diplomats called for sustained international support for Syria during a Security Council meeting on Friday, as the country marked two years since the fall of the Bashar al-Assad r",
+          "link": "https://npasyria.com/en/144565/",
+          "publishedAt": "2026-12-12T07:19:11.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Hamas exploits UN humanitarian resources, threatens and extorts Gazans to reassert control - report",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2771,w_4376/728237' alt='Palestinian Hamas terrorists stand guard at a site as Hamas says it continues to search for the bodies of ",
+          "link": "https://www.jpost.com/middle-east/article-917908",
+          "publishedAt": "2026-12-12T03:51:13.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "سانا — قسم السياسة",
           "sourceId": "sana-ar",
@@ -271,7 +381,7 @@
           "link": "https://sana.sy/syria-and-the-world/2662377/",
           "publishedAt": "2026-12-11T19:35:15.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -283,7 +393,7 @@
           "link": "https://www.syria.tv/%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D8%AA%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%A8%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D9%87%D8%A7-%D9%85%D8%B9-%D8%B4%D8%AE%D8%B5%D9%8A%D8%A7%D8%AA-%D9%85%D8%B1%D8%AA%D8%A8%D8%B7%D8%A9-%D8%A8%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%88%D8%B9-%D9%88%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
           "publishedAt": "2026-12-11T15:53:10.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -295,7 +405,7 @@
           "link": "https://www.syria.tv/%D9%81%D9%88%D8%B1%D9%8A%D9%86-%D8%A3%D9%81%D9%8A%D8%B1%D8%B2-%D8%AA%D8%B1%D8%B3%D9%85-%D9%85%D9%84%D8%A7%D9%85%D8%AD-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A3%D9%85%D9%86%D9%8A-%D8%A8%D9%8A%D9%86-%D8%AF%D9%85%D8%B4%D9%82-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D8%A7-%D8%B4%D8%B1%D9%88%D8%B7%D9%87%D8%9F",
           "publishedAt": "2026-12-11T12:44:34.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -307,6 +417,46 @@
           "link": "https://www.syria.tv/%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%A8%D8%B1%D9%8A-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A7%D8%AA-%D8%A3%D9%85-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D9%84%D9%88%D8%A8%D8%9F",
           "publishedAt": "2026-12-11T11:15:16.000Z",
           "files": [],
+          "seenBefore": true,
+          "us": false
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "label": "الحراك الدبلوماسي حول سوريا",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 3,
+      "sources": [
+        "سانا — قسم السياسة",
+        "تلفزيون سوريا",
+        "The National"
+      ],
+      "circles": [
+        "المصادر الرسمية السورية",
+        "الإعلام السوري المستقل",
+        "الإعلام المتخصص"
+      ],
+      "history": "تطوّر جديد — 4 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 4,
+      "stale": false,
+      "echoed": false,
+      "usItems": 0,
+      "score": 30,
+      "items": [
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "علبي أمام مجلس الأمن: السوريون استعادوا بلادهم قبل عامين ويواصلون اليوم بناءها معاً",
+          "excerpt": "أكد مندوب سوريا الدائم لدى الأمم المتحدة إبراهيم علبي أن السوريين استعادوا بلادهم قبل عامين، ويواصلون اليوم بناءها معاً، داعياً الدول الأعضاء في مجلس الأمن إلى مواصلة دعم هذه المسيرة، لأن استقرار سوريا وازدهارها يمثلان مصلحة مشتركة للمنطقة ",
+          "link": "https://sana.sy/syria-and-the-world/2662497/",
+          "publishedAt": "2026-12-11T23:50:40.000Z",
+          "files": [
+            "diplomacy"
+          ],
           "seenBefore": false,
           "us": false
         },
@@ -314,12 +464,56 @@
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
           "circle": "الإعلام السوري المستقل",
-          "title": "وكالة اللجوء الأوروبية تحدّث تقييمها لسوريا.. من يستحق اللجوء ومن يُستبعد منه؟",
-          "excerpt": "تقييم أوروبي جديد لسوريا نهاية 2026: القنيطرة وحدها عالية الخطورة، ودمشق بديل حماية مشروط، مع استبعاد ملفات التجنيد وحل «قسد» من اللجوء التلقائي",
-          "link": "https://www.syria.tv/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%84%D8%AC%D9%88%D8%A1-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AF%D9%91%D8%AB-%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D9%87%D8%A7-%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%85%D9%86-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82-%D8%A7%D9%84%D9%84%D8%AC%D9%88%D8%A1-%D9%88%D9%85%D9%86-%D9%8A%D9%8F%D8%B3%D8%AA%D8%A8%D8%B9%D8%AF-%D9%85%D9%86%D9%87%D8%9F",
-          "publishedAt": "2026-12-11T09:35:01.000Z",
-          "files": [],
+          "title": "أمام مجلس الأمن.. علبي يستعرض تحولات سوريا ويدعو إلى وقف انتهاكات الاحتلال",
+          "excerpt": "أكد مندوب سوريا الدائم لدى الأمم المتحدة، إبراهيم علبي، أن سوريا انتقلت خلال العامين الماضيين من كونها جزءاً من المشكلة إلى جزء من الحل.",
+          "link": "https://www.syria.tv/%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%B9%D9%84%D8%A8%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D9%88%D9%82%D9%81-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84",
+          "publishedAt": "2026-12-11T23:07:55.000Z",
+          "files": [
+            "diplomacy"
+          ],
           "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "سوريا في مجلس الأمن.. إشادة بالتقدم السياسي ومطالب بدعم الإعمار وإنهاء الاحتلال",
+          "excerpt": "أشاد مسؤولون أمميون ومندوبو دول في مجلس الأمن الدولي بالتقدم الذي أحرزته سوريا خلال العامين الماضيين.",
+          "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%81%D9%8A-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A5%D8%B4%D8%A7%D8%AF%D8%A9-%D8%A8%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A-%D9%88%D9%85%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%A5%D8%B9%D9%85%D8%A7%D8%B1-%D9%88%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84",
+          "publishedAt": "2026-12-11T22:40:34.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "البعثة السورية لدى الأمم المتحدة تقيم حفل استقبال في نيويورك بمناسبة اليوم الوطني",
+          "excerpt": "أقام الوفد الدائم للجمهورية العربية السورية لدى الأمم المتحدة في نيويورك، في الثامن من كانون الأول الجاري، حفل استقبال بمناسبة اليوم الوطني السوري «عيد التحرير»، بحضور دبلوماسي وأممي واسع، ومشاركة عدد كبير من سفراء الدول وممثلي البعثات الدب",
+          "link": "https://sana.sy/politics/2662418/",
+          "publishedAt": "2026-12-11T21:04:42.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "The National",
+          "sourceId": "the-national",
+          "circle": "الإعلام المتخصص",
+          "title": "UK in talks with Iraq over return of ISIS members to serve prison sentences",
+          "excerpt": "The UK government has held talks with Iraq about the potential transfer of British ISIS members in Iraqi prisons.At least 10 men accused of travelling from Britain to join ISIS are set to go on trial in Iraq early next year, after they were",
+          "link": "https://www.thenationalnews.com/news/uk/2026/12/11/uk-in-talks-with-iraq-over-return-of-isis-members-to-serve-prison-sentences/",
+          "publishedAt": "2026-12-11T11:16:02.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": true,
           "us": false
         }
       ]
@@ -331,12 +525,12 @@
       "contested": false,
       "independentSources": 2,
       "sources": [
-        "تلفزيون سوريا",
-        "سانا — قسم السياسة"
+        "سانا — قسم السياسة",
+        "تلفزيون سوريا"
       ],
       "circles": [
-        "الإعلام السوري المستقل",
-        "المصادر الرسمية السورية"
+        "المصادر الرسمية السورية",
+        "الإعلام السوري المستقل"
       ],
       "history": "تطوّر جديد — 3 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
@@ -344,8 +538,51 @@
       "stale": false,
       "echoed": true,
       "usItems": 0,
-      "score": 25,
+      "score": 27,
       "items": [
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "تركيا تجدد إدانتها الانتهاكات الإسرائيلية في جنوب سوريا",
+          "excerpt": "أدانت وزارة الخارجية التركية التوغلات الإسرائيلية في محافظتي القنيطرة ودرعا، والاعتداءات التي تستهدف المواطنين السوريين، مطالبةً بوقف هذه الانتهاكات فوراً واحترام سيادة سوريا ووحدة أراضيها.",
+          "link": "https://sana.sy/politics/2662607/",
+          "publishedAt": "2026-12-12T09:22:43.000Z",
+          "files": [
+            "turkey",
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "رئيس البرلمان التركي يزور عدداً من المعالم التاريخية في دمشق",
+          "excerpt": "أجرى رئيس البرلمان التركي نعمان قورتولموش والوفد المرافق له جولة في عدد من الأحياء والمعالم التاريخية بالعاصمة دمشق، اليوم الجمعة، برفقة رئيس مجلس الشعب السوري عبد الحميد العواك، ومعاون وزير الأوقاف للشؤون الدينية ضياء الدين البرشة، وعدد من",
+          "link": "https://sana.sy/syria-and-the-world/2662443/",
+          "publishedAt": "2026-12-11T21:30:01.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "قورتولموش: نعمل على تعزيز العلاقات بين سوريا وتركيا",
+          "excerpt": "أعرب رئيس البرلمان التركي نعمان قورتولموش عن تقديره للرئيس أحمد الشرع على ‌‏حسن الاستقبال وكرم الضيافة، آملاً أن تسهم زيارته إلى دمشق في تعزيز ‏العلاقات ‏بين البلدين.‏",
+          "link": "https://sana.sy/syria-and-the-world/2662413/",
+          "publishedAt": "2026-12-11T20:46:28.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -358,7 +595,7 @@
             "turkey",
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -371,72 +608,6 @@
           "publishedAt": "2026-12-11T18:56:08.000Z",
           "files": [
             "turkey",
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "رئيس البرلمان التركي يصل دمشق على رأس وفد موسع",
-          "excerpt": "وصل رئيس البرلمان التركي نعمان قورتولموش العاصمة دمشق على رأس وفد، تمهيدا لمباحثات رسمية",
-          "link": "https://www.syria.tv/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A-%D9%8A%D8%B5%D9%84-%D8%AF%D9%85%D8%B4%D9%82-%D8%B9%D9%84%D9%89-%D8%B1%D8%A3%D8%B3-%D9%88%D9%81%D8%AF-%D9%85%D9%88%D8%B3%D8%B9",
-          "publishedAt": "2026-12-11T09:01:48.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": false,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "diplomacy",
-      "label": "الحراك الدبلوماسي حول سوريا",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 2,
-      "sources": [
-        "The National",
-        "تلفزيون سوريا"
-      ],
-      "circles": [
-        "الإعلام المتخصص",
-        "الإعلام السوري المستقل"
-      ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
-      "echoed": false,
-      "usItems": 0,
-      "score": 12,
-      "items": [
-        {
-          "source": "The National",
-          "sourceId": "the-national",
-          "circle": "الإعلام المتخصص",
-          "title": "UK in talks with Iraq over return of ISIS members to serve prison sentences",
-          "excerpt": "The UK government has held talks with Iraq about the potential transfer of British ISIS members in Iraqi prisons.At least 10 men accused of travelling from Britain to join ISIS are set to go on trial in Iraq early next year, after they were",
-          "link": "https://www.thenationalnews.com/news/uk/2026/12/11/uk-in-talks-with-iraq-over-return-of-isis-members-to-serve-prison-sentences/",
-          "publishedAt": "2026-12-11T11:16:02.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "تعيين هند قبوات مبعوثة خاصة للوساطة وشؤون المرأة في وزارة الخارجية السورية",
-          "excerpt": "أعلنت وزارة الخارجية السورية تعيين هند قبوات مبعوثة خاصة للوساطة وشؤون المرأة في الوزارة، وذلك بعد مغادرتها منصب وزيرة الشؤون الاجتماعية والعمل، الذي شغلته منذ",
-          "link": "https://www.syria.tv/%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D9%87%D9%86%D8%AF-%D9%82%D8%A8%D9%88%D8%A7%D8%AA-%D9%85%D8%A8%D8%B9%D9%88%D8%AB%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%84%D9%84%D9%88%D8%B3%D8%A7%D8%B7%D8%A9-%D9%88%D8%B4%D8%A4%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9-%D9%81%D9%8A-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9",
-          "publishedAt": "2026-12-10T20:32:33.000Z",
-          "files": [
             "diplomacy"
           ],
           "seenBefore": true,
