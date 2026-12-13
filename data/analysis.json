@@ -1,26 +1,29 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-13T02:15:36.682Z",
+    "generatedAt": "2026-12-13T16:06:19.279Z",
     "windowHours": 24,
-    "from": "2026-12-12T02:15:36.682Z",
-    "to": "2026-12-13T02:15:36.682Z"
+    "from": "2026-12-12T16:06:19.279Z",
+    "to": "2026-12-13T16:06:19.279Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 19,
+    "items": 18,
     "files": 4,
-    "withNew": 4,
-    "stale": 0,
+    "withNew": 3,
+    "stale": 1,
     "contested": 0,
-    "echoed": 0,
-    "americanItems": 1,
-    "archiveCycles": 1455
+    "echoed": 1,
+    "americanItems": 0,
+    "archiveCycles": 1456
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
     "الكونغرس والتوازن السياسي الأمريكي",
     "مراكز الفكر",
+    "الإعلام المتخصص",
+    "الإعلام الدولي",
+    "المصادر الرسمية السورية",
     "التقارير الرسمية الدورية",
     "الملف التركي",
     "الملف الإسرائيلي"
@@ -30,30 +33,138 @@
     {
       "id": "israel",
       "label": "الملف الإسرائيلي",
-      "verification": "مصدران مستقلان فأكثر",
+      "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
       "contested": false,
-      "independentSources": 5,
+      "independentSources": 3,
       "sources": [
-        "تلفزيون سوريا",
         "Jerusalem Post — الشرق الأوسط",
-        "Middle East Eye",
-        "سانا — قسم السياسة",
-        "The National"
+        "North Press Agency (English)",
+        "تلفزيون سوريا"
       ],
       "circles": [
-        "الإعلام السوري المستقل",
         "الملف الإسرائيلي والتركي",
-        "الإعلام المتخصص",
-        "المصادر الرسمية السورية"
+        "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 7 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 8 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 7,
+      "newItems": 8,
       "stale": false,
-      "echoed": false,
+      "echoed": true,
       "usItems": 0,
-      "score": 57,
+      "score": 55,
       "items": [
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Syria-Israel smuggling cases, involving IDF soldiers, Syrian civilians is a wake-up call - analysis",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3933,w_5900/691013' alt='Israeli Border Police walk near the ceasefire line between the Golan Heights and Syria, in Majdal Shams, J",
+          "link": "https://www.jpost.com/middle-east/article-918032",
+          "publishedAt": "2026-12-13T14:56:17.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Israel uncovers Syria arms-smuggling network involving soldiers",
+          "excerpt": "DAMASCUS, Syria (North Press) – Israel&#8217;s Shin Bet security agency on Sunday announced that it had uncovered a large-scale weapons smuggling network operating from Syria into Israel, with dozens of suspects arrested, including active-d",
+          "link": "https://npasyria.com/en/144592/",
+          "publishedAt": "2026-12-13T11:23:23.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "إسرائيل تعلن تفكيك شبكة تهريب أسلحة من سوريا وتتهم جنودا بالتورط فيها",
+          "excerpt": "أعلن جهاز الأمن العام الإسرائيلي (الشاباك) والشرطة الإسرائيلية، الأحد، تفكيك شبكة واسعة لتهريب الأسلحة من سوريا إلى إسرائيل، أسفرت عن اعتقال عشرات الأشخاص، بينه",
+          "link": "https://www.syria.tv/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D9%81%D9%83%D9%8A%D9%83-%D8%B4%D8%A8%D9%83%D8%A9-%D8%AA%D9%87%D8%B1%D9%8A%D8%A8-%D8%A3%D8%B3%D9%84%D8%AD%D8%A9-%D9%85%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%AA%D8%AA%D9%87%D9%85-%D8%AC%D9%86%D9%88%D8%AF%D8%A7-%D8%A8%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D8%B7-%D9%81%D9%8A%D9%87%D8%A7",
+          "publishedAt": "2026-12-13T10:31:20.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "7 خطوات تقترحها صحيفة إسرائيلية لتغيير علاقة حكومة الاحتلال مع سوريا",
+          "excerpt": "تطرح صحيفة إسرائيلية 7 خطوات لتغيير العلاقات مع سوريا، تشمل الوجود العسكري في الجنوب ومستقبل السويداء والدروز والتنسيق الأمني ومكافحة تهريب الأسلحة.",
+          "link": "https://www.syria.tv/7-%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D8%AA%D9%82%D8%AA%D8%B1%D8%AD%D9%87%D8%A7-%D8%B5%D8%AD%D9%8A%D9%81%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%84%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%B9%D9%84%D8%A7%D9%82%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%85%D8%B9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+          "publishedAt": "2026-12-13T09:32:39.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "بعد رحيل نتنياهو.. هل تنهي حكومة الاحتلال تدخلها في السويداء أم تغيّر أسلوبها؟",
+          "excerpt": "ناقش برنامج \"سوريا اليوم\" سؤالين متصلين: ما الذي يمكن أن يتغيّر في سياسة حكومة الاحتلال الجديدة، وما الذي تستطيع دمشق وأهالي السويداء إنجازه لفتح باب التسوية؟",
+          "link": "https://www.syria.tv/%D8%A8%D8%B9%D8%AF-%D8%B1%D8%AD%D9%8A%D9%84-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%87%D9%84-%D8%AA%D9%86%D9%87%D9%8A-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%AA%D8%AF%D8%AE%D9%84%D9%87%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF%D8%A7%D8%A1-%D8%A3%D9%85-%D8%AA%D8%BA%D9%8A%D9%91%D8%B1-%D8%A3%D8%B3%D9%84%D9%88%D8%A8%D9%87%D8%A7%D8%9F",
+          "publishedAt": "2026-12-13T08:29:02.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Israel targets farmland, fires artillery in Syria&#8217;s Quneitra",
+          "excerpt": "DAMASCUS, Syria (North Press) – The Israeli military on Saturday shelled agricultural land in the northern countryside of Quneitra, southern Syria. Al-Ikhbariya Syria news channel reported that Israeli forces shelled agricultural land betwe",
+          "link": "https://npasyria.com/en/144580/",
+          "publishedAt": "2026-12-13T06:51:59.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "الاحتلال الإسرائيلي يتوغل وسط القنيطرة ويفرج عن خمسة مختطفين في ريفها الشمالي",
+          "excerpt": "توغلت دورية من قوات الاحتلال الإسرائيلي، صباح الأحد، في ريف القنيطرة الأوسط.",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%88%D9%8A%D9%81%D8%B1%D8%AC-%D8%B9%D9%86-%D8%AE%D9%85%D8%B3%D8%A9-%D9%85%D8%AE%D8%AA%D8%B7%D9%81%D9%8A%D9%86-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81%D9%87%D8%A7-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A",
+          "publishedAt": "2026-12-13T05:55:21.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "آيزنكوت وسوريا.. هل تتراجع إسرائيل عن صناعة الخطر الذي تخشاه؟",
+          "excerpt": "قد تبدو مفارقة أن نقول إن أحد سبل \"تحصين\" أمن إسرائيل يكمن في تقليص احتلالها للأراضي السورية، وإتاحة المجال للدولة في دمشق كي تستعيد قدرتها على ضبط الجنوب السور",
+          "link": "https://www.syria.tv/%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%87%D9%84-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%B9%D9%86-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%AE%D8%B7%D8%B1-%D8%A7%D9%84%D8%B0%D9%8A-%D8%AA%D8%AE%D8%B4%D8%A7%D9%87%D8%9F",
+          "publishedAt": "2026-12-13T03:57:43.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -65,7 +176,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -79,119 +190,6 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "Hamas says Israel's 'policy of killing has not changed' in Gaza after Eisenkot takes over",
-          "excerpt": "<article data-history-node-id=\"452296\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/hamas-says-israels-policy-killing-has-not-changed-gaza-after-eisenkot\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://w",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-says-israels-policy-killing-has-not-changed-gaza-after-eisenkot",
-          "publishedAt": "2026-12-12T15:57:17.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "التعاون الإسلامي تدين توغلات الاحتلال الإسرائيلي في الأراضي السورية",
-          "excerpt": "أدانت منظمة التعاون الإسلامي، اليوم السبت، توغل قوات الاحتلال الإسرائيلي بريفَي ‏درعا والقنيطرة، داعيةً المجتمع الدولي لوضع حد لهذه الانتهاكات.‏",
-          "link": "https://sana.sy/politics/2662746/",
-          "publishedAt": "2026-12-12T12:50:26.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الأندوف تتفقد وادي الرقاد غربي درعا عقب الاعتاداءات الإسرائيلية في المنطقة",
-          "excerpt": "تجولت دورية تابعة لقوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف)، السبت، في وادي الرقاد بريف درعا الغربي، لمراقبة الأوضاع الميدانية، عقب الأحداث التي شهدتها الم",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%88%D9%81-%D8%AA%D8%AA%D9%81%D9%82%D8%AF-%D9%88%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%AF-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%AF%D8%B1%D8%B9%D8%A7-%D8%B9%D9%82%D8%A8-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%A7%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9",
-          "publishedAt": "2026-12-12T12:20:13.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "The National",
-          "sourceId": "the-national",
-          "circle": "الإعلام المتخصص",
-          "title": "Israeli strikes kill at least 10 in Gaza on Eisenkot's first full day as PM",
-          "excerpt": "Israeli strikes killed at least 10 Palestinians in Gaza on Friday, Prime Minister Gadi Eisenkot's first full day in office, local and medical sources said.Hamas on Saturday described the attacks as a “significant escalation” by the new gove",
-          "link": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/",
-          "publishedAt": "2026-12-12T11:37:01.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "Syria’s new regime faces an old problem as jihadists within its ranks threaten Israel",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2625,w_3937/750221' alt='AN IDF soldier patrols the Israel-Syria border this week. The continued presence of Sunni jihadist groups ",
-          "link": "https://www.jpost.com/middle-east/article-917815",
-          "publishedAt": "2026-12-12T10:59:05.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الاحتلال الإسرائيلي يتوغل في ريف القنيطرة الأوسط",
-          "excerpt": "توغلت قوات الاحتلال الإسرائيلي، اليوم السبت، برتل عسكري في عدد من مناطق ريف القنيطرة الأوسط جنوبي سوريا، في استمرار للانتهاكات الإسرائيلية المتكررة",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
-          "publishedAt": "2026-12-12T09:11:22.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "حكومة آيزنكوت.. هل تتغير سياسة الاحتلال الإسرائيلي تجاه سوريا؟",
-          "excerpt": "أثار وصول غادي آيزنكوت إلى رئاسة حكومة الاحتلال الإسرائيلي تساؤلات بشأن مستقبل السياسة الإسرائيلية في المنطقة، ولا سيما تجاه سوريا",
-          "link": "https://www.syria.tv/%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%87%D9%84-%D8%AA%D8%AA%D8%BA%D9%8A%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%AA%D8%AC%D8%A7%D9%87-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7%D8%9F",
-          "publishedAt": "2026-12-12T09:11:11.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "في اتصال مع الشيباني.. بن فرحان يدين توغلات الاحتلال ويؤكد دعم أمن سوريا",
-          "excerpt": "دان وزير الخارجية السعودي فيصل بن فرحان، خلال اتصال هاتفي مع نظيره السوري أسعد الشيباني، توغلات الاحتلال الإسرائيلي في الأراضي السورية.",
-          "link": "https://www.syria.tv/%D9%81%D9%8A-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D8%B4%D9%8A%D8%A8%D8%A7%D9%86%D9%8A-%D8%A8%D9%86-%D9%81%D8%B1%D8%AD%D8%A7%D9%86-%D9%8A%D8%AF%D9%8A%D9%86-%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D9%8A%D8%A4%D9%83%D8%AF-%D8%AF%D8%B9%D9%85-%D8%A3%D9%85%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-12T03:34:22.000Z",
-          "files": [
-            "israel",
-            "diplomacy"
-          ],
           "seenBefore": true,
           "us": false
         }
@@ -202,45 +200,30 @@
       "label": "بنود خارج الملفات المعرّفة",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 3,
+      "independentSources": 2,
       "sources": [
-        "Al Jazeera English",
-        "North Press Agency (English)",
-        "Jerusalem Post — الشرق الأوسط"
+        "تلفزيون سوريا",
+        "North Press Agency (English)"
       ],
       "circles": [
-        "الإعلام الدولي",
-        "الإعلام السوري المستقل",
-        "الملف الإسرائيلي والتركي"
+        "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 4 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 2,
+      "newItems": 4,
       "stale": false,
       "echoed": false,
-      "usItems": 1,
-      "score": 25,
+      "usItems": 0,
+      "score": 26,
       "items": [
         {
-          "source": "Al Jazeera English",
-          "sourceId": "aljazeera-en",
-          "circle": "الإعلام الدولي",
-          "title": "Syrian activist returns to Sednaya prison where he was detained",
-          "excerpt": "Omar Alshogre revisited Syria’s notorious Sednaya prison for the first time since he left in 2015.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-omar-alshogre-returns-saydnaya-prison-syria?traffic_source=rss",
-          "publishedAt": "2026-12-12T19:33:11.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Al Jazeera English",
-          "sourceId": "aljazeera-en",
-          "circle": "الإعلام الدولي",
-          "title": "Who should be responsible for ISIL-linked detainees?",
-          "excerpt": "US wants countries to repatriate their citizens from Syria and Iraq.",
-          "link": "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss",
-          "publishedAt": "2026-12-12T19:31:28.000Z",
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "في ذكرى التحرير.. كيف واجه السوريون آلة الموت وانتزعوا حريّتهم؟",
+          "excerpt": "شهدت الأعوام ما بين 2014 و2018 تحوّلاً جذرياً في علاقة السوريين مع الموت؛ مئات الشهداء يسقطون يومياً بقصف الطائرات والبراميل المتفجرة والقنابل العنقودية وحتى صو",
+          "link": "https://www.syria.tv/%D9%81%D9%8A-%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D9%83%D9%8A%D9%81-%D9%88%D8%A7%D8%AC%D9%87-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D9%88%D9%86-%D8%A2%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%AA-%D9%88%D8%A7%D9%86%D8%AA%D8%B2%D8%B9%D9%88%D8%A7-%D8%AD%D8%B1%D9%8A%D9%91%D8%AA%D9%87%D9%85%D8%9F",
+          "publishedAt": "2026-12-13T13:39:18.000Z",
           "files": [],
           "seenBefore": false,
           "us": false
@@ -249,36 +232,36 @@
           "source": "North Press Agency (English)",
           "sourceId": "npasyria-en",
           "circle": "الإعلام السوري المستقل",
-          "title": "Trump administration moves to exclude undocumented migrants from U.S. census",
-          "excerpt": "QAMISHLI, Syria (North Press) – The U.S. Justice Department cleared the way for the federal government to exclude undocumented migrants from the country&#8217;s decennial census, potentially reshaping political representation and the distri",
-          "link": "https://npasyria.com/en/144571/",
-          "publishedAt": "2026-12-12T10:10:24.000Z",
+          "title": "Low attendance marks 10th edition of Qamishli Book Fair compared with last year",
+          "excerpt": "QAMISHLI, Syria (North Press) – The 10th Qamishli Book Fair has seen a low turnout of visitors and participating publishers compared with previous editions, with participants and members of the organizing committee attributing the decline t",
+          "link": "https://npasyria.com/en/144583/",
+          "publishedAt": "2026-12-13T11:07:53.000Z",
           "files": [],
-          "seenBefore": true,
-          "us": true
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "UN urges sustained support for Syria as humanitarian needs remain high",
-          "excerpt": "QAMISHLI, Syria (North Press) – United Nations officials and diplomats called for sustained international support for Syria during a Security Council meeting on Friday, as the country marked two years since the fall of the Bashar al-Assad r",
-          "link": "https://npasyria.com/en/144565/",
-          "publishedAt": "2026-12-12T07:19:11.000Z",
-          "files": [],
-          "seenBefore": true,
+          "seenBefore": false,
           "us": false
         },
         {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "Hamas exploits UN humanitarian resources, threatens and extorts Gazans to reassert control - report",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2771,w_4376/728237' alt='Palestinian Hamas terrorists stand guard at a site as Hamas says it continues to search for the bodies of ",
-          "link": "https://www.jpost.com/middle-east/article-917908",
-          "publishedAt": "2026-12-12T03:51:13.000Z",
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "ديون إيران على سوريا؟ أم تعويضات سوريا من إيران؟",
+          "excerpt": "تحوّل الخلاف بين دمشق وطهران حول الديون التي تقول إيران إنها قدمتها لنظام الأسد المخلوع إلى اختبار قانوني وسياسي وسيادي يتعلق بطبيعة الالتزامات التي...",
+          "link": "https://www.syria.tv/%D8%AF%D9%8A%D9%88%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7%D8%9F-%D8%A3%D9%85-%D8%AA%D8%B9%D9%88%D9%8A%D8%B6%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%85%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D8%9F",
+          "publishedAt": "2026-12-13T03:59:35.000Z",
           "files": [],
-          "seenBefore": true,
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "بين حاجز اللغة وفجوة العمر.. هل ينصف التعليم التعويضي الطلاب السوريين العائدين؟",
+          "excerpt": "في الرابعة عشرة من عمرها، بدأت فاطمة تعلّم الحروف الأبجدية باللغة العربية، بعدما أمضت سنوات دراستها في تركيا. ورغم الصعوبات التي واجهتها في..",
+          "link": "https://www.syria.tv/%D8%A8%D9%8A%D9%86-%D8%AD%D8%A7%D8%AC%D8%B2-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D9%88%D9%81%D8%AC%D9%88%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D8%B1-%D9%87%D9%84-%D9%8A%D9%86%D8%B5%D9%81-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%AA%D8%B9%D9%88%D9%8A%D8%B6%D9%8A-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D8%A6%D8%AF%D9%8A%D9%86%D8%9F",
+          "publishedAt": "2026-12-13T03:55:23.000Z",
+          "files": [],
+          "seenBefore": false,
           "us": false
         }
       ]
@@ -288,25 +271,38 @@
       "label": "الملف التركي",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 3,
+      "independentSources": 2,
       "sources": [
         "تلفزيون سوريا",
-        "Jerusalem Post — الشرق الأوسط",
-        "سانا — قسم السياسة"
+        "Jerusalem Post — الشرق الأوسط"
       ],
       "circles": [
         "الإعلام السوري المستقل",
-        "الملف الإسرائيلي والتركي",
-        "المصادر الرسمية السورية"
+        "الملف الإسرائيلي والتركي"
       ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 2,
+      "newItems": 1,
       "stale": false,
       "echoed": false,
       "usItems": 0,
-      "score": 24,
+      "score": 17,
       "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "فيدان: إسرائيل تسعى لتحقيق أمنها على حساب استقرار سوريا وجيرانها",
+          "excerpt": "أكد وزير الخارجية التركي هاكان فيدان أن سياسات إسرائيل التوسعية تعرقل استقرار سوريا، مشدداً على دعم أنقرة وحدة البلاد وإقامة نظام سياسي شامل.",
+          "link": "https://www.syria.tv/%D9%81%D9%8A%D8%AF%D8%A7%D9%86-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B3%D8%B9%D9%89-%D9%84%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%A3%D9%85%D9%86%D9%87%D8%A7-%D8%B9%D9%84%D9%89-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%AC%D9%8A%D8%B1%D8%A7%D9%86%D9%87%D8%A7",
+          "publishedAt": "2026-12-13T04:01:39.000Z",
+          "files": [
+            "turkey",
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -318,7 +314,7 @@
           "files": [
             "turkey"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -331,21 +327,6 @@
           "publishedAt": "2026-12-12T17:03:39.000Z",
           "files": [
             "turkey"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "تركيا تجدد إدانتها الانتهاكات الإسرائيلية في جنوب سوريا",
-          "excerpt": "أدانت وزارة الخارجية التركية التوغلات الإسرائيلية في محافظتي القنيطرة ودرعا، والاعتداءات التي تستهدف المواطنين السوريين، مطالبةً بوقف هذه الانتهاكات فوراً واحترام سيادة سوريا ووحدة أراضيها.",
-          "link": "https://sana.sy/politics/2662607/",
-          "publishedAt": "2026-12-12T09:22:43.000Z",
-          "files": [
-            "turkey",
-            "israel"
           ],
           "seenBefore": true,
           "us": false
@@ -364,13 +345,13 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-13 02:15",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 8,
+      "score": -1,
       "items": [
         {
           "source": "تلفزيون سوريا",
@@ -383,7 +364,7 @@
           "files": [
             "economy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         }
       ]
