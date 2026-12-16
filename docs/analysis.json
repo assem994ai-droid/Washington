@@ -1,20 +1,20 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-15T21:57:13.827Z",
+    "generatedAt": "2026-12-16T09:42:35.218Z",
     "windowHours": 24,
-    "from": "2026-12-14T21:57:13.827Z",
-    "to": "2026-12-15T21:57:13.827Z"
+    "from": "2026-12-15T09:42:35.218Z",
+    "to": "2026-12-16T09:42:35.218Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 29,
-    "files": 6,
-    "withNew": 6,
-    "stale": 0,
+    "items": 25,
+    "files": 5,
+    "withNew": 2,
+    "stale": 3,
     "contested": 0,
     "echoed": 0,
-    "americanItems": 6,
-    "archiveCycles": 1459
+    "americanItems": 3,
+    "archiveCycles": 1460
   },
   "emptyCircles": [
     "الكونغرس",
@@ -31,31 +31,113 @@
       "label": "بنود خارج الملفات المعرّفة",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 7,
+      "independentSources": 6,
       "sources": [
-        "تلفزيون سوريا",
-        "Al-Monitor",
-        "Atlantic Council — المجلس الأطلسي",
-        "The National",
         "North Press Agency (English)",
+        "The National",
+        "تلفزيون سوريا",
         "Jerusalem Post — الشرق الأوسط",
-        "سانا — قسم السياسة"
+        "FDD — مؤسسة الدفاع عن الديمقراطيات",
+        "Atlantic Council — المجلس الأطلسي"
       ],
       "circles": [
         "الإعلام السوري المستقل",
         "الإعلام المتخصص",
-        "مراكز الفكر",
         "الملف الإسرائيلي والتركي",
-        "المصادر الرسمية السورية"
+        "مراكز الفكر"
       ],
-      "history": "تطوّر جديد — 11 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 7 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 11,
+      "newItems": 7,
       "stale": false,
       "echoed": false,
-      "usItems": 5,
-      "score": 95,
+      "usItems": 3,
+      "score": 67,
       "items": [
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "From a Local Dispute to Hate Speech: How Rumours Escalated Tensions in Jdeidet Artouz",
+          "excerpt": "Nayef Al-Bayoush &#8211; Damascus The events in the town of JdeidetArtouz, in the Qatana area of Rural Damascus Governorate, in late August, were not merely a local dispute that developed into confrontations between groups of residents. Whi",
+          "link": "https://npasyria.com/en/144679/",
+          "publishedAt": "2026-12-16T09:12:04.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "The National",
+          "sourceId": "the-national",
+          "circle": "الإعلام المتخصص",
+          "title": "Syria says joint military training with Saudi Arabia to begin soon",
+          "excerpt": "Syria and Saudi Arabia will soon launch a series of joint military training courses under a defence co-operation agreement signed in November, Syrian state media reported on Wednesday.The courses will focus on developing the capabilities of",
+          "link": "https://www.thenationalnews.com/news/gulf/2026/12/16/syria-says-joint-military-training-with-saudi-arabia-to-begin-soon/",
+          "publishedAt": "2026-12-16T09:11:25.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "بين شروط دمشق وحسابات آيزنكوت.. ما فرص التوصل إلى اتفاق أمني؟",
+          "excerpt": "تتجدد المساعي الأميركية لاستئناف المفاوضات بين سوريا والاحتلال الإسرائيلي، وسط خلافات بشأن الانسحاب والترتيبات الأمنية ومستقبل الجنوب السوري.",
+          "link": "https://www.syria.tv/%D8%A8%D9%8A%D9%86-%D8%B4%D8%B1%D9%88%D8%B7-%D8%AF%D9%85%D8%B4%D9%82-%D9%88%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D8%A7-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%84-%D8%A5%D9%84%D9%89-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A3%D9%85%D9%86%D9%8A%D8%9F",
+          "publishedAt": "2026-12-16T07:56:15.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Syria expects 'goodwill gestures' from Eisenkot government before initiating negotiations - report",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751041' alt='People walk past billboards depicting the Syrian flag in the centre of Damascus on December 7, 2026. Syria",
+          "link": "https://www.jpost.com/middle-east/article-918362",
+          "publishedAt": "2026-12-16T06:58:12.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Syria grants Starlink nationwide license to provide satellite internet",
+          "excerpt": "QAMISHLI, Syria (North Press) – Syria&#8217;s telecommunications regulator signed a nationwide licensing agreement with U.S.-based SpaceX on Tuesday authorizing its Starlink satellite internet service to operate across the country by land, ",
+          "link": "https://npasyria.com/en/144670/",
+          "publishedAt": "2026-12-16T05:58:16.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "قبيل لقاء ترمب.. الكابينت يبحث التطورات في سوريا في أول اجتماع برئاسة آيزنكوت",
+          "excerpt": "بحث المجلس الوزاري السياسي والأمني المصغر لدى الاحتلال الإسرائيلي (الكابينت)، مساء الثلاثاء، التطورات في سوريا، إلى جانب ملفات لبنان وقطاع غزة وإيران..",
+          "link": "https://www.syria.tv/%D9%82%D8%A8%D9%8A%D9%84-%D9%84%D9%82%D8%A7%D8%A1-%D8%AA%D8%B1%D9%85%D8%A8-%D8%A7%D9%84%D9%83%D8%A7%D8%A8%D9%8A%D9%86%D8%AA-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A3%D9%88%D9%84-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A8%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
+          "publishedAt": "2026-12-15T22:32:48.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "FDD — مؤسسة الدفاع عن الديمقراطيات",
+          "sourceId": "fdd",
+          "circle": "مراكز الفكر",
+          "title": "Syria arrests Islamic State commander linked to killing Americans, Jordanian pilot",
+          "excerpt": "On December 14, Syrian security forces said they arrested an Islamic State commander linked to attacks on US forces in 2019 and the murder of a Jordanian pilot in 2015. “The General Intelligence Service,... The post Syria arrests Islamic St",
+          "link": "https://www.fdd.org/analysis/syria-arrests-islamic-state-commander-linked-to-killing-americans-jordanian-pilot/",
+          "publishedAt": "2026-12-15T21:58:47.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -65,7 +147,7 @@
           "link": "https://www.syria.tv/%D8%B4%D9%83%D9%88%D9%89-%D8%AE%D8%B1%D9%8A%D8%AC%D8%A9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D8%AF%D8%B9%D9%8A-%D8%AA%D8%AF%D8%AE%D9%91%D9%84-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D8%B5%D8%A9%D8%9F",
           "publishedAt": "2026-12-15T19:17:45.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -77,20 +159,8 @@
           "link": "https://www.syria.tv/%D8%B5%D9%88%D8%B1-%D8%A3%D9%82%D9%85%D8%A7%D8%B1-%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%AD%D8%AC%D9%85-%D8%AA%D8%AC%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%84%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D9%81%D9%8A-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
           "publishedAt": "2026-12-15T16:28:36.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "Al-Monitor",
-          "sourceId": "al-monitor",
-          "circle": "الإعلام المتخصص",
-          "title": "Russia ships first crude to Syria since summer: What we know",
-          "excerpt": "Syria had stopped taking Russia’s oil in August after agreeing to drastically reduce Russian imports while negotiating with the US to lift remaining sanctions.",
-          "link": "https://www.al-monitor.com/originals/2026/12/russia-ships-first-crude-syria-summer-what-we-know",
-          "publishedAt": "2026-12-15T16:27:24.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": true
         },
         {
           "source": "Atlantic Council — المجلس الأطلسي",
@@ -101,7 +171,7 @@
           "link": "https://www.atlanticcouncil.org/dispatches/hamas-is-winning-in-gaza-eisenkot-and-trump-can-change-that-at-mar-a-lago/",
           "publishedAt": "2026-12-15T15:16:37.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         },
         {
@@ -113,7 +183,7 @@
           "link": "https://www.thenationalnews.com/news/mena/2026/12/15/starlink-coming-to-syria-as-spacex-is-granted-licence/",
           "publishedAt": "2026-12-15T13:41:58.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -125,211 +195,7 @@
           "link": "https://www.syria.tv/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%AE%D9%85%D8%B3%D8%A9-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A-%D8%A8%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF%D8%A7%D8%A1",
           "publishedAt": "2026-12-15T11:21:35.000Z",
           "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "سوريا تكشف مستجدات الملف الكيميائي وتدعو إلى وضع جدول زمني لإنهائه",
-          "excerpt": "دعا مندوب سوريا الدائم لدى الأمم المتحدة، إبراهيم علبي، إلى وضع تصور مشترك مع منظمة حظر الأسلحة الكيميائية، يتضمن جدولاً زمنياً واضحاً لإنهاء ملف الأسلحة",
-          "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D8%B3%D8%AA%D8%AC%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%84%D9%81-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A6%D9%8A-%D9%88%D8%AA%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D9%88%D8%B6%D8%B9-%D8%AC%D8%AF%D9%88%D9%84-%D8%B2%D9%85%D9%86%D9%8A-%D9%84%D8%A5%D9%86%D9%87%D8%A7%D8%A6%D9%87",
-          "publishedAt": "2026-12-15T09:24:59.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "\"التابلاين\" بعد 76 عاماً.. هل يعود النفط السعودي إلى المتوسط عبر سوريا؟",
-          "excerpt": "بعد أكثر من ثلاثة عقود على توقف \"التابلاين\"، تعيد مباحثات دمشق والرياض طرح إمكانية استعادة سوريا دورها ممراً استراتيجياً لنقل نفط الخليج إلى المتوسط.",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D9%84%D8%A7%D9%8A%D9%86-%D8%A8%D8%B9%D8%AF-76-%D8%B9%D8%A7%D9%85%D8%A7%D9%8B-%D9%87%D9%84-%D9%8A%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7-%D8%B9%D8%A8%D8%B1-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7%D8%9F",
-          "publishedAt": "2026-12-15T08:46:14.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "CENTCOM praises Syria for arresting senior ISIS operative",
-          "excerpt": "DAMASCUS, Syria (North Press) – U.S. Central Command (CENTCOM) Commander Adm. Brad Cooper on Monday praised a Syrian security operation that led to the arrest of senior Islamic State (ISIS) operative Sulayman al-Agal, highlighting security ",
-          "link": "https://npasyria.com/en/144644/",
-          "publishedAt": "2026-12-15T07:11:07.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": true
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Iran orders military to strike U.S. ships approaching blockade",
-          "excerpt": "QAMISHLI, Syria (North Press) – Iran has ordered its armed forces to target U.S. naval vessels if they approach within a certain distance, senior security official Mohsen Rezaei said on Monday, as Tehran seeks to break a U.S. naval blockade",
-          "link": "https://npasyria.com/en/144641/",
-          "publishedAt": "2026-12-15T06:40:59.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": true
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Syria finds two more chemical bombs linked to 2017 Khan Shaykhun attack",
-          "excerpt": "DAMASCUS, Syria (North Press) – Syrian authorities discover two additional large chemical bombs of the type used in the 2017 sarin attack on Khan Shaykhun in southern Idlib, the head of the global chemical weapons watchdog told the UN Secur",
-          "link": "https://npasyria.com/en/144638/",
-          "publishedAt": "2026-12-15T06:12:12.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "US Central Command congratulates Syria on anti-ISIS raid",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4480,w_6720/750805' alt='Security personnel stand near armored vehicles on a street in Al-Hasakah, Syria on October 9, 2026. (photo",
-          "link": "https://www.jpost.com/middle-east/article-918204",
-          "publishedAt": "2026-12-14T22:37:39.000Z",
-          "files": [],
           "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "علبي: إغلاق ملف الأسلحة الكيميائية يتطلب بلورة تصور مشترك ‏ضمن إطار زمني واضح",
-          "excerpt": "أكد مندوب سوريا الدائم لدى الأمم المتحدة إبراهيم علبي، أن إنهاء ‏ملف الأسلحة الكيميائية الموروث عن النظام البائد يتطلب بلورة ‏تصور مشترك بين سوريا والأمانة الفنية لمنظمة حظر الأسلحة ‏الكيميائية، يأخذ في الاعتبار خصوصية البرنامج الكيميائي ‏ا",
-          "link": "https://sana.sy/syria-and-the-world/2665274/",
-          "publishedAt": "2026-12-14T22:32:25.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "منظمة حظر الأسلحة الكيميائية تؤكد مواصلة تعاونها مع سوريا لإنهاء إرث الأسد",
-          "excerpt": "منظمة حظر الأسلحة الكيميائية تؤكد أمام مجلس الأمن مواصلة عمل فرقها في سوريا ودعم الحكومة للتخلص من إرث البرنامج الكيميائي لنظام الأسد.",
-          "link": "https://www.syria.tv/%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A6%D9%8A%D8%A9-%D8%AA%D8%A4%D9%83%D8%AF-%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%87%D8%A7-%D9%85%D8%B9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%84%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A5%D8%B1%D8%AB-%D8%A7%D9%84%D8%A3%D8%B3%D8%AF",
-          "publishedAt": "2026-12-14T22:07:33.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "القيادة المركزية الأمريكية ‏تشيد بجهود الأمن السوري بعد القبض على قيادي في داعش",
-          "excerpt": "أشاد قائد القيادة المركزية الأمريكية (سنتكوم) الأدميرال براد كوبر بجهود قوات الأمن الداخلي السورية، عقب إلقائها القبض على القيادي البارز في تنظيم داعش سليمان العكال، مشيراً إلى ارتباط الأخير بشكل مباشر بعدد من الجرائم التي ارتكبها التنظيم.",
-          "link": "https://sana.sy/syria-and-the-world/2665248/",
-          "publishedAt": "2026-12-14T22:03:17.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": true
-        }
-      ]
-    },
-    {
-      "id": "diplomacy",
-      "label": "الحراك الدبلوماسي حول سوريا",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 3,
-      "sources": [
-        "سانا — قسم السياسة",
-        "UN Press — بيانات الأمم المتحدة ومجلس الأمن",
-        "تلفزيون سوريا"
-      ],
-      "circles": [
-        "المصادر الرسمية السورية",
-        "التقارير الرسمية الدورية",
-        "الإعلام السوري المستقل"
-      ],
-      "history": "تطوّر جديد — 5 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 5,
-      "stale": false,
-      "echoed": false,
-      "usItems": 0,
-      "score": 34,
-      "items": [
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "وزير الخارجية الأردني: استقرار سوريا يصب في مصلحة دول المنطقة والعالم",
-          "excerpt": "أكد نائب رئيس الوزراء وزير الخارجية الأردني أيمن الصفدي، اليوم الثلاثاء، أن استقرار سوريا يصب في المصلحة الجماعية لدول المنطقة والعالم، مشدداً على ضرورة انسحاب قوات الاحتلال الإسرائيلي من الأراضي السورية التي توغلت فيها بعد الثامن من كانون ",
-          "link": "https://sana.sy/politics/2666153/",
-          "publishedAt": "2026-12-15T19:42:08.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "UN Press — بيانات الأمم المتحدة ومجلس الأمن",
-          "sourceId": "unpress",
-          "circle": "التقارير الرسمية الدورية",
-          "title": "Efforts to Eliminate Chemical Weapons in Syria Reinvigorated under New Government, Security Council Hears",
-          "excerpt": "Following its 11 December meeting on the political and humanitarian aspects of the situation in Syria, the Security Council was updated today on progress towards eliminating remnants of the chemical-weapons programme developed by the ousted",
-          "link": "https://press.un.org/en/2026/sc16540.doc.htm",
-          "publishedAt": "2026-12-15T16:46:07.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "مباحثات سورية سويدية بدمشق لتعزيز التعاون ودعم أبناء الجالية السورية",
-          "excerpt": "بحثت مديرة إدارة شؤون المغتربين واللاجئين في وزارة الخارجية والمغتربين نهلة ‌‏عثمان مع نائب رئيس البعثة الدبلوماسية السويدية بدمشق ياسبر هاغر، وكارمن لوبيز ‌‏كلافيرو ممثلة الوكالة السويدية للتعاون الإنمائي الدولي (سيدا)، سبل تعزيز التعاون ل",
-          "link": "https://sana.sy/politics/2665771/",
-          "publishedAt": "2026-12-15T15:59:39.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "مباحثات سورية– أوروبية بدمشق لتعزيز التعاون وتطوير مسار اتفاقية الشراكة",
-          "excerpt": "بحث معاون وزير الخارجية والمغتربين لشؤون التعاون الدولي، قتيبة قاديش، مع وفد‏ ‏رفيع المستوى من الاتحاد الأوروبي، برئاسة ماتشي بوبوفسكي، المدير العام للحماية ‌‏المدنية الأوروبية وعمليات المساعدات الإنسانية (‏DG ECHO‏)، سبل تعزيز التعاون ‏الس",
-          "link": "https://sana.sy/politics/2665721/",
-          "publishedAt": "2026-12-15T14:48:22.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "مباحثات سورية يابانية لتعزيز جهود إزالة الألغام وبناء منظومة إنذار مبكر",
-          "excerpt": "بحثت وزارة الطوارئ في دمشق مع وكالة \"جايكا\" اليابانية، سبل تعزيز التعاون في مجالات الإنذار المبكر ومكافحة الألغام.",
-          "link": "https://www.syria.tv/%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AC%D9%87%D9%88%D8%AF-%D8%A5%D8%B2%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D9%84%D8%BA%D8%A7%D9%85-%D9%88%D8%A8%D9%86%D8%A7%D8%A1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D9%86%D8%B0%D8%A7%D8%B1-%D9%85%D8%A8%D9%83%D8%B1",
-          "publishedAt": "2026-12-15T06:43:58.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": false,
           "us": false
         }
       ]
@@ -349,14 +215,57 @@
         "الإعلام السوري المستقل",
         "الملف الإسرائيلي والتركي"
       ],
-      "history": "تطوّر جديد — 4 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 3 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 4,
+      "newItems": 3,
       "stale": false,
       "echoed": false,
       "usItems": 0,
-      "score": 33,
+      "score": 31,
       "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "الصفدي: استقرار سوريا يخدم أمن المنطقة وعلى إسرائيل الانسحاب من أراضيها",
+          "excerpt": "أكد وزير الخارجية الأردني أيمن الصفدي من روما أن استقرار سوريا يخدم أمن المنطقة، مطالباً بانسحاب إسرائيل من الأراضي التي احتلتها بعد 8 كانون الأول 2024",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%B5%D9%81%D8%AF%D9%8A-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%8A%D8%AE%D8%AF%D9%85-%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%B9%D9%84%D9%89-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%85%D9%86-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%D9%87%D8%A7",
+          "publishedAt": "2026-12-16T07:54:25.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Syria expects goodwill steps from Israel&#8217;s new government",
+          "excerpt": "DAMASCUS, Syria (North Press) – Syria expects Israel&#8217;s new government to demonstrate goodwill by partially withdrawing its forces from southern Syria as a preliminary step towards resuming negotiations between the two sides, Israel&#8",
+          "link": "https://npasyria.com/en/144676/",
+          "publishedAt": "2026-12-16T07:01:01.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "سوريا.. من الوحل الإسرائيلي إلى الوحل اللبناني؟",
+          "excerpt": "مع اقتراب رحيل نتنياهو عن السلطة، تتجدد فرص التوصل إلى ترتيب أمني في جنوبي سوريا، وسط مساع أميركية وتمسك دمشق بسيادتها وانسحاب الاحتلال الإسرائيلي.",
+          "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%88%D8%AD%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%AD%D9%84-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%9F",
+          "publishedAt": "2026-12-16T05:11:49.000Z",
+          "files": [
+            "israel",
+            "lebanon"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -368,7 +277,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -382,7 +291,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -396,21 +305,87 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
+          "us": false
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "label": "الحراك الدبلوماسي حول سوريا",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 2,
+      "sources": [
+        "سانا — قسم السياسة",
+        "UN Press — بيانات الأمم المتحدة ومجلس الأمن"
+      ],
+      "circles": [
+        "المصادر الرسمية السورية",
+        "التقارير الرسمية الدورية"
+      ],
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-15 21:57",
+      "isFollowUp": true,
+      "newItems": 0,
+      "stale": true,
+      "echoed": false,
+      "usItems": 0,
+      "score": 5,
+      "items": [
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "وزير الخارجية الأردني: استقرار سوريا يصب في مصلحة دول المنطقة والعالم",
+          "excerpt": "أكد نائب رئيس الوزراء وزير الخارجية الأردني أيمن الصفدي، اليوم الثلاثاء، أن استقرار سوريا يصب في المصلحة الجماعية لدول المنطقة والعالم، مشدداً على ضرورة انسحاب قوات الاحتلال الإسرائيلي من الأراضي السورية التي توغلت فيها بعد الثامن من كانون ",
+          "link": "https://sana.sy/politics/2666153/",
+          "publishedAt": "2026-12-15T19:42:08.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": true,
           "us": false
         },
         {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "تحرك أردني بين سوريا وإسرائيل.. ما فرص التوصل إلى اتفاق أمني؟",
-          "excerpt": "تطرح الاتصالات الأردنية مع دمشق وتل أبيب تساؤلات بشأن فرص التوصل إلى اتفاق أمني، في ظل تمسك سوريا بسيادتها ومطالبتها بالانسحاب الإسرائيلي.",
-          "link": "https://www.syria.tv/%D8%AA%D8%AD%D8%B1%D9%83-%D8%A3%D8%B1%D8%AF%D9%86%D9%8A-%D8%A8%D9%8A%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%85%D8%A7-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%84-%D8%A5%D9%84%D9%89-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A3%D9%85%D9%86%D9%8A%D8%9F",
-          "publishedAt": "2026-12-15T06:48:41.000Z",
+          "source": "UN Press — بيانات الأمم المتحدة ومجلس الأمن",
+          "sourceId": "unpress",
+          "circle": "التقارير الرسمية الدورية",
+          "title": "Efforts to Eliminate Chemical Weapons in Syria Reinvigorated under New Government, Security Council Hears",
+          "excerpt": "Following its 11 December meeting on the political and humanitarian aspects of the situation in Syria, the Security Council was updated today on progress towards eliminating remnants of the chemical-weapons programme developed by the ousted",
+          "link": "https://press.un.org/en/2026/sc16540.doc.htm",
+          "publishedAt": "2026-12-15T16:46:07.000Z",
           "files": [
-            "israel"
+            "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "مباحثات سورية سويدية بدمشق لتعزيز التعاون ودعم أبناء الجالية السورية",
+          "excerpt": "بحثت مديرة إدارة شؤون المغتربين واللاجئين في وزارة الخارجية والمغتربين نهلة ‌‏عثمان مع نائب رئيس البعثة الدبلوماسية السويدية بدمشق ياسبر هاغر، وكارمن لوبيز ‌‏كلافيرو ممثلة الوكالة السويدية للتعاون الإنمائي الدولي (سيدا)، سبل تعزيز التعاون ل",
+          "link": "https://sana.sy/politics/2665771/",
+          "publishedAt": "2026-12-15T15:59:39.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "مباحثات سورية– أوروبية بدمشق لتعزيز التعاون وتطوير مسار اتفاقية الشراكة",
+          "excerpt": "بحث معاون وزير الخارجية والمغتربين لشؤون التعاون الدولي، قتيبة قاديش، مع وفد‏ ‏رفيع المستوى من الاتحاد الأوروبي، برئاسة ماتشي بوبوفسكي، المدير العام للحماية ‌‏المدنية الأوروبية وعمليات المساعدات الإنسانية (‏DG ECHO‏)، سبل تعزيز التعاون ‏الس",
+          "link": "https://sana.sy/politics/2665721/",
+          "publishedAt": "2026-12-15T14:48:22.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": true,
           "us": false
         }
       ]
@@ -427,13 +402,13 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 3 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-15 21:57",
       "isFollowUp": true,
-      "newItems": 3,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 22,
+      "score": 4,
       "items": [
         {
           "source": "تلفزيون سوريا",
@@ -446,7 +421,7 @@
           "files": [
             "turkey"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -460,58 +435,8 @@
           "files": [
             "turkey"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "ماذا تعني حكومة آيزنكوت لتركيا وسوريا؟",
-          "excerpt": "منذ سقوط نظام الأسد المخلوع قبل عامين، شنّ نتنياهو حرباً غير معلنة على سوريا، وانقلبت إسرائيل على اتفاقية فض الاشتباك لعام 1974 بذريعة المخاوف الأمنية.",
-          "link": "https://www.syria.tv/%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B9%D9%86%D9%8A-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%88%D8%B3%D9%88%D8%B1%D9%8A%D8%A7%D8%9F",
-          "publishedAt": "2026-12-15T04:18:35.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": false,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "sanctions",
-      "label": "ملف العقوبات والاعتراف الأمريكي",
-      "verification": "مصدر واحد",
-      "contested": false,
-      "independentSources": 1,
-      "sources": [
-        "تلفزيون سوريا"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل"
-      ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
-      "echoed": false,
-      "usItems": 1,
-      "score": 15,
-      "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "العدل السورية توجّه بتسريع الملاحقات وفرض عقوبات رادعة بقضايا الإساءة للأديان",
-          "excerpt": "أصدرت وزارة العدل السورية تعميماً يقضي بتسريع الملاحقات القضائية في قضايا الإساءة إلى الأديان والمقدسات وإعطائها الأولوية في النظر.",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AA%D9%88%D8%AC%D9%91%D9%87-%D8%A8%D8%AA%D8%B3%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%D9%82%D8%A7%D8%AA-%D9%88%D9%81%D8%B1%D8%B6-%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%B1%D8%A7%D8%AF%D8%B9%D8%A9-%D8%A8%D9%82%D8%B6%D8%A7%D9%8A%D8%A7-%D8%A7%D9%84%D8%A5%D8%B3%D8%A7%D8%A1%D8%A9-%D9%84%D9%84%D8%A3%D8%AF%D9%8A%D8%A7%D9%86",
-          "publishedAt": "2026-12-15T06:41:30.000Z",
-          "files": [
-            "sanctions"
-          ],
-          "seenBefore": false,
-          "us": true
         }
       ]
     },
@@ -527,13 +452,13 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-15 21:57",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 8,
+      "score": -1,
       "items": [
         {
           "source": "تلفزيون سوريا",
@@ -546,7 +471,7 @@
           "files": [
             "economy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         }
       ]
