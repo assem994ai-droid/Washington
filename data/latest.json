@@ -1,34 +1,88 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-17T01:07:18.702Z",
+    "generatedAt": "2026-12-17T07:11:23.234Z",
     "windowHours": 24,
-    "from": "2026-12-16T01:07:18.702Z",
-    "to": "2026-12-17T01:07:18.702Z"
+    "from": "2026-12-16T07:11:23.234Z",
+    "to": "2026-12-17T07:11:23.234Z"
   },
   "counts": {
-    "total": 64,
+    "total": 65,
     "byCircle": {
-      "الإعلام الدولي": 3,
-      "المصادر الرسمية السورية": 23,
-      "التقارير الرسمية الدورية": 1,
       "الإعلام السوري المستقل": 24,
-      "الإعلام المتخصص": 8,
-      "الملف الإسرائيلي والتركي": 5
+      "المصادر الرسمية السورية": 24,
+      "الإعلام المتخصص": 10,
+      "الإعلام الدولي": 2,
+      "التقارير الرسمية الدورية": 1,
+      "الملف الإسرائيلي والتركي": 4
     },
     "bySource": {
-      "Al Jazeera English": 3,
-      "سانا — قسم السياسة": 23,
+      "North Press Agency (English)": 7,
+      "سانا — قسم السياسة": 24,
+      "The National": 3,
+      "Al-Monitor": 5,
+      "Al Jazeera English": 2,
       "UN Press — بيانات الأمم المتحدة ومجلس الأمن": 1,
-      "تلفزيون سوريا": 18,
-      "North Press Agency (English)": 6,
+      "تلفزيون سوريا": 17,
       "Middle East Eye": 2,
-      "Al-Monitor": 4,
-      "Jerusalem Post — الشرق الأوسط": 5,
-      "The National": 2
+      "Jerusalem Post — الشرق الأوسط": 4
     }
   },
   "errors": [],
   "items": [
+    {
+      "source": "North Press Agency (English)",
+      "sourceId": "npasyria-en",
+      "circle": "الإعلام السوري المستقل",
+      "title": "U.S. warns citizens in Middle East of Iranian, Houthi attack threats",
+      "excerpt": "QAMIHSLI, Syria (North Press) – The U.S. State Department on Wednesday urged Americans across the Middle East to exercise heightened vigilance amid growing threats of Iranian missile and drone attacks and hostilities by Iran-backed Houthi f",
+      "link": "https://npasyria.com/en/144712/",
+      "publishedAt": "2026-12-17T07:03:45.000Z"
+    },
+    {
+      "source": "سانا — قسم السياسة",
+      "sourceId": "sana-ar",
+      "circle": "المصادر الرسمية السورية",
+      "title": "رئيس وزراء النيبال يدين استهداف إسرائيل موقعاً للأندوف ويطالب بمحاسبة ‏المسؤولين",
+      "excerpt": "‏ أدان رئيس وزراء النيبال باليندرا شاه، اليوم الخميس، الضربة الإسرائيلية التي ‏استهدفت موقعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك \"أندوف\" قرب جبل الشيخ ‏جنوب سوريا، والتي أسفرت عن مقتل أربعة من جنود حفظ السلام النيباليين وإصابة آخرين من ",
+      "link": "https://sana.sy/politics/2667297/",
+      "publishedAt": "2026-12-17T06:46:21.000Z"
+    },
+    {
+      "source": "North Press Agency (English)",
+      "sourceId": "npasyria-en",
+      "circle": "الإعلام السوري المستقل",
+      "title": "U.S. extends Barrack&#8217;s Syria, Iraq envoy role for 180 days",
+      "excerpt": "QAMISHLI, Syria (North Press) – U.S. President Donald Trump&#8217;s administration on Wednesday extended Ambassador Tom Barrack&#8217;s appointment as Special Presidential Envoy to Syria and Iraq for another 180 days, allowing him to contin",
+      "link": "https://npasyria.com/en/144709/",
+      "publishedAt": "2026-12-17T06:17:38.000Z"
+    },
+    {
+      "source": "North Press Agency (English)",
+      "sourceId": "npasyria-en",
+      "circle": "الإعلام السوري المستقل",
+      "title": "Syria, U.S. officials condemn Israeli strike on UN peacekeepers",
+      "excerpt": "QAMISHLI, Syria (North Press) – Syrian Foreign Minister Asaad al-Shaibani, U.S. Senator Jeanne Shaheen and U.S. Special Presidential Envoy Tom Barrack on Wednesday condemned or expressed concern over an Israeli artillery strike that hit a U",
+      "link": "https://npasyria.com/en/144706/",
+      "publishedAt": "2026-12-17T05:36:45.000Z"
+    },
+    {
+      "source": "The National",
+      "sourceId": "the-national",
+      "circle": "الإعلام المتخصص",
+      "title": "Houthis attack Saudi power plant, Israel strikes UN base in Syria and Fifa delays Dubai awards event",
+      "excerpt": "Today on Trending Middle East, a Houthi attack on a power plant in Saudi Arabia's southern Jazan region has disrupted electricity supplies. No casualties were reported. Four Nepali UN peacekeepers were killed when an Israeli artillery shell",
+      "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/17/houthis-attack-saudi-power-plant-israel-strikes-un-base-in-syria-and-fifa-delays-dubai-awards-event/",
+      "publishedAt": "2026-12-17T05:36:30.000Z"
+    },
+    {
+      "source": "Al-Monitor",
+      "sourceId": "al-monitor",
+      "circle": "الإعلام المتخصص",
+      "title": "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria",
+      "excerpt": "<p>By Gopal Sharma</p><p>KATHMANDU, Dec 17 (Reuters) - Nepal called for an investigation into the deaths of four of its nationals serving as UNpeacekeepers in southern Syria who werekilled when a shell fired by the Israeli military struck a",
+      "link": "https://www.al-monitor.com/originals/2026/12/nepal-calls-investigation-deadly-israeli-strike-un-peacekeepers-syria",
+      "publishedAt": "2026-12-17T04:46:29.000Z"
+    },
     {
       "source": "Al Jazeera English",
       "sourceId": "aljazeera-en",
@@ -210,15 +264,6 @@
       "publishedAt": "2026-12-16T20:09:25.000Z"
     },
     {
-      "source": "Al Jazeera English",
-      "sourceId": "aljazeera-en",
-      "circle": "الإعلام الدولي",
-      "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-      "excerpt": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-      "publishedAt": "2026-12-16T20:08:52.000Z"
-    },
-    {
       "source": "North Press Agency (English)",
       "sourceId": "npasyria-en",
       "circle": "الإعلام السوري المستقل",
@@ -366,9 +411,9 @@
       "source": "Al-Monitor",
       "sourceId": "al-monitor",
       "circle": "الإعلام المتخصص",
-      "title": "Israel kills 4 UN peacekeepers in Syria, voices regret",
-      "excerpt": "<p>Israel killed four UN peacekeepers from Nepal on Wednesday in what it called an accidental strike inside Syria, posing an early challenge for Prime Minister Gadi Eisenkot as he tries to rehabilitate his country's global standing.</p> <p>",
-      "link": "https://www.al-monitor.com/originals/2026/12/israel-kills-4-un-peacekeepers-syria-voices-regret",
+      "title": "Israel voices regret after forces kill 4 UN peacekeepers in Syria",
+      "excerpt": "<p>Israeli forces killed four UN peacekeepers from Nepal on Wednesday in what it called an accidental strike inside Syria, posing an early challenge for Prime Minister Gadi Eisenkot as he tries to rehabilitate his country's global standing.",
+      "link": "https://www.al-monitor.com/originals/2026/12/israel-voices-regret-after-forces-kill-4-un-peacekeepers-syria",
       "publishedAt": "2026-12-16T18:30:23.000Z"
     },
     {
@@ -475,7 +520,7 @@
       "sourceId": "the-national",
       "circle": "الإعلام المتخصص",
       "title": "At least four killed as Israeli shell 'inadvertently' hits UN site in southern Syria",
-      "excerpt": "At least four Nepalese UN peacekeepers were killed and several other people injured when an artillery shell fired by the Israeli army in southern Syria “inadvertently” struck a UN base on Wednesday.Israel apologised for the incident, saying",
+      "excerpt": "At least four Nepalese UN peacekeepers were killed and several other people injured when an artillery shell fired by the Israeli army in southern Syria “inadvertently” struck a UN base.Israel apologised for the incident, saying the shell wa",
       "link": "https://www.thenationalnews.com/news/mena/2026/12/16/israeli-military-says-artillery-shell-accidentally-hits-un-facility-in-southern-syria/",
       "publishedAt": "2026-12-16T14:54:10.000Z"
     },
@@ -543,15 +588,6 @@
       "publishedAt": "2026-12-16T10:26:02.000Z"
     },
     {
-      "source": "North Press Agency (English)",
-      "sourceId": "npasyria-en",
-      "circle": "الإعلام السوري المستقل",
-      "title": "From a Local Dispute to Hate Speech: How Rumours Escalated Tensions in Jdeidet Artouz",
-      "excerpt": "Nayef Al-Bayoush &#8211; Damascus The events in the town of JdeidetArtouz, in the Qatana area of Rural Damascus Governorate, in late August, were not merely a local dispute that developed into confrontations between groups of residents. Whi",
-      "link": "https://npasyria.com/en/144679/",
-      "publishedAt": "2026-12-16T09:12:04.000Z"
-    },
-    {
       "source": "The National",
       "sourceId": "the-national",
       "circle": "الإعلام المتخصص",
@@ -577,33 +613,6 @@
       "excerpt": "أكد وزير الخارجية الأردني أيمن الصفدي من روما أن استقرار سوريا يخدم أمن المنطقة، مطالباً بانسحاب إسرائيل من الأراضي التي احتلتها بعد 8 كانون الأول 2024",
       "link": "https://www.syria.tv/%D8%A7%D9%84%D8%B5%D9%81%D8%AF%D9%8A-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%8A%D8%AE%D8%AF%D9%85-%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%B9%D9%84%D9%89-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%85%D9%86-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%D9%87%D8%A7",
       "publishedAt": "2026-12-16T07:54:25.000Z"
-    },
-    {
-      "source": "North Press Agency (English)",
-      "sourceId": "npasyria-en",
-      "circle": "الإعلام السوري المستقل",
-      "title": "Syria expects goodwill steps from Israel&#8217;s new government",
-      "excerpt": "DAMASCUS, Syria (North Press) – Syria expects Israel&#8217;s new government to demonstrate goodwill by partially withdrawing its forces from southern Syria as a preliminary step towards resuming negotiations between the two sides, Israel&#8",
-      "link": "https://npasyria.com/en/144676/",
-      "publishedAt": "2026-12-16T07:01:01.000Z"
-    },
-    {
-      "source": "Jerusalem Post — الشرق الأوسط",
-      "sourceId": "jpost-me",
-      "circle": "الملف الإسرائيلي والتركي",
-      "title": "Syria expects 'goodwill gestures' from Eisenkot government before initiating negotiations - report",
-      "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751041' alt='People walk past billboards depicting the Syrian flag in the centre of Damascus on December 7, 2026. Syria",
-      "link": "https://www.jpost.com/middle-east/article-918362",
-      "publishedAt": "2026-12-16T06:58:12.000Z"
-    },
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "circle": "الإعلام السوري المستقل",
-      "title": "سوريا.. من الوحل الإسرائيلي إلى الوحل اللبناني؟",
-      "excerpt": "مع اقتراب رحيل نتنياهو عن السلطة، تتجدد فرص التوصل إلى ترتيب أمني في جنوبي سوريا، وسط مساع أميركية وتمسك دمشق بسيادتها وانسحاب الاحتلال الإسرائيلي.",
-      "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%88%D8%AD%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%AD%D9%84-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%9F",
-      "publishedAt": "2026-12-16T05:11:49.000Z"
     }
   ]
 }
