@@ -1,65 +1,258 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-16T19:40:19.559Z",
+    "generatedAt": "2026-12-17T01:07:18.702Z",
     "windowHours": 24,
-    "from": "2026-12-15T19:40:19.559Z",
-    "to": "2026-12-16T19:40:19.559Z"
+    "from": "2026-12-16T01:07:18.702Z",
+    "to": "2026-12-17T01:07:18.702Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 36,
-    "files": 5,
-    "withNew": 5,
-    "stale": 0,
-    "contested": 0,
-    "echoed": 1,
-    "americanItems": 5,
-    "archiveCycles": 1461
+    "items": 64,
+    "files": 6,
+    "withNew": 4,
+    "stale": 2,
+    "contested": 1,
+    "echoed": 2,
+    "americanItems": 7,
+    "archiveCycles": 1462
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
     "الكونغرس والتوازن السياسي الأمريكي",
-    "التقارير الرسمية الدورية",
+    "مراكز الفكر",
     "الملف التركي",
     "الملف الإسرائيلي"
   ],
-  "errors": [
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "message": "fetch failed"
-    }
-  ],
+  "errors": [],
   "files": [
     {
       "id": "israel",
       "label": "الملف الإسرائيلي",
       "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
       "contested": false,
-      "independentSources": 6,
+      "independentSources": 7,
       "sources": [
-        "Middle East Eye",
-        "سانا — قسم السياسة",
-        "Al-Monitor",
         "Al Jazeera English",
+        "سانا — قسم السياسة",
+        "تلفزيون سوريا",
         "North Press Agency (English)",
+        "Middle East Eye",
+        "Al-Monitor",
         "The National"
       ],
       "circles": [
-        "الإعلام المتخصص",
-        "المصادر الرسمية السورية",
         "الإعلام الدولي",
-        "الإعلام السوري المستقل"
+        "المصادر الرسمية السورية",
+        "الإعلام السوري المستقل",
+        "الإعلام المتخصص"
       ],
-      "history": "تطوّر جديد — 19 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 18 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 19,
+      "newItems": 18,
       "stale": false,
       "echoed": true,
       "usItems": 2,
-      "score": 124,
+      "score": 134,
       "items": [
+        {
+          "source": "Al Jazeera English",
+          "sourceId": "aljazeera-en",
+          "circle": "الإعلام الدولي",
+          "title": "Israeli attack on UN troops raises questions over Syria mission",
+          "excerpt": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+          "publishedAt": "2026-12-17T00:24:27.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Al Jazeera English",
+          "sourceId": "aljazeera-en",
+          "circle": "الإعلام الدولي",
+          "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+          "excerpt": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+          "publishedAt": "2026-12-17T00:21:08.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "إستونيا تُعزِّي بضحايا العدوان الإسرائيلي على قوات الأمم المتحدة في سوريا",
+          "excerpt": "أعربت إستونيا عن تعازيها لأسر أفراد قوة الأمم المتحدة لمراقبة فض الاشتباك (UNDOF) الذين قضوا جراء الهجوم الذي استهدف القوة في سوريا، مؤكدة التزامها بجهود الأمم المتحدة لحفظ السلام.",
+          "link": "https://sana.sy/politics/2667214/",
+          "publishedAt": "2026-12-16T23:09:13.000Z",
+          "files": [
+            "israel",
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "من اغتيال برنادوت إلى الأندوف.. سجل إسرائيلي حافل بالاعتداء على المواقع الأممية",
+          "excerpt": "أعاد اعتداء الاحتلال الإسرائيلي اليوم على موقع للأندوف قرب جبل الشيخ جنوب سوريا، وسقوط ‏ضحايا بين حفظة السلام النيباليين، ملف استهداف المواقع الأممية إلى الواجهة، مستحضراً سجل ‏اعتداءات يمتد لعقود.‏",
+          "link": "https://sana.sy/reports/2667195/",
+          "publishedAt": "2026-12-16T22:49:22.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "ليبيا تدين الاستهداف الإسرائيلي لموقع قوة الأندوف في سوريا",
+          "excerpt": "أدانت وزارة الخارجية والتعاون الدولي في حكومة الوحدة الوطنية الليبية استهداف قوات الاحتلال الإسرائيلي موقعاً تابعاً ‏لقوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) بالقرب من جبل الشيخ جنوب سوريا، والذي أسفر عن مقتل وإصابة ‏عدد من جنود قوات ",
+          "link": "https://sana.sy/politics/2667180/",
+          "publishedAt": "2026-12-16T21:39:18.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "علبي: استهداف الأندوف يثبت زيف ادعاءات إسرائيل.. وجلسة لمجلس الأمن غداً",
+          "excerpt": "أكد مندوب سوريا الدائم لدى الأمم المتحدة إبراهيم علبي أن استهداف قوات الاحتلال الإسرائيلي موقعاً لقوة الأمم المتحدة لمراقبة فض ‏الاشتباك (أندوف) قرب جبل الشيخ اليوم يمثل خرقاً لاتفاق فض الاشتباك لعام 1974 ونتيجة لسياسات الحكومة الإسرائيلية ",
+          "link": "https://sana.sy/politics/2667140/",
+          "publishedAt": "2026-12-16T21:11:57.000Z",
+          "files": [
+            "israel",
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "الأردن يجدد رفضه للاعتداءات الإسرائيلية على سوريا ويدعو لحماية قوات الأندوف",
+          "excerpt": "أدان الأردن الاستهداف الإسرائيلي لموقع تابع لقوة الأمم المتحدة لمراقبة فض الاشتباك \"الأندوف\" قرب جبل الشيخ جنوب سوريا، ‏مؤكداً ضرورة وقف الانتهاكات الإسرائيلية للأراضي السورية واحترام سيادتها ووحدة أراضيها.‏",
+          "link": "https://sana.sy/politics/2667131/",
+          "publishedAt": "2026-12-16T21:03:15.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "مسؤول أممي يعزي بضحايا الاستهداف الإسرائيلي لقوات &#8220;أندوف&#8221; في سوريا",
+          "excerpt": "أعرب وكيل الأمين العام للأمم المتحدة لعمليات السلام جان بيير لاكروا عن تعازيه لأسر جنود حفظ السلام النيباليين الذين قتلوا اليوم، إثر استهداف قوات الاحتلال الإسرائيلي موقعاً تابعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) في سوريا.",
+          "link": "https://sana.sy/politics/2667094/",
+          "publishedAt": "2026-12-16T20:54:29.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "باكستان تدين الاستهداف الإسرائيلي لموقع أندوف في سوريا وتطالب بتحقيق شامل",
+          "excerpt": "أدانت باكستان بشدة الاستهداف الإسرائيلي لموقع تابع لقوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) في سوريا، وأسفر عن مقتل وإصابة عدد من قوات حفظ السلام، مطالبة بإجراء تحقيق فوري وشامل وشفاف ونزيه.",
+          "link": "https://sana.sy/politics/2667076/",
+          "publishedAt": "2026-12-16T20:23:47.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "غوتيريش: إسرائيل أقرت بمسؤوليتها عن قصف موقع أممي بسوريا",
+          "excerpt": "قال الأمين العام للأمم المتحدة أنطونيو غوتيريش، إن إسرائيل أقرت بمسؤوليتها عن قصف موقع تابع لقوات حفظ السلام الأممية في جبل الشيخ جنوبي سوريا، معربا عن حزنه",
+          "link": "https://www.syria.tv/%D8%BA%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D8%B4-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A3%D9%82%D8%B1%D8%AA-%D8%A8%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%AA%D9%87%D8%A7-%D8%B9%D9%86-%D9%82%D8%B5%D9%81-%D9%85%D9%88%D9%82%D8%B9-%D8%A3%D9%85%D9%85%D9%8A-%D8%A8%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+          "publishedAt": "2026-12-16T20:20:21.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "إدانات أممية ودولية لاستهداف الاحتلال الإسرائيلي قوات الأندوف جنوب سوريا",
+          "excerpt": "مشاريع طبية سورية جديدة لعام 2027 تشمل تطوير المشافي وحملة علاجية وجراحية بمشاركة أطباء مغتربين",
+          "link": "https://sana.sy/syria-and-the-world/2667066/",
+          "publishedAt": "2026-12-16T20:17:49.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "كوردوني يدين استهداف إسرائيل لقوات الأندوف في سوريا",
+          "excerpt": "أدان نائب المبعوث الخاص للأمين العام للأمم المتحدة إلى سوريا كلاوديو كوردوني، بشدة، استهداف إسرائيل لقوة الأمم المتحدة لمراقبة ‏فض الاشتباك (الأندوف) جنوبي سوريا، ما أسفر عن مقتل وإصابة عدد منهم.‏",
+          "link": "https://sana.sy/politics/2667070/",
+          "publishedAt": "2026-12-16T20:12:26.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Al Jazeera English",
+          "sourceId": "aljazeera-en",
+          "circle": "الإعلام الدولي",
+          "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+          "excerpt": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
+          "link": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+          "publishedAt": "2026-12-16T20:08:52.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Israeli shelling kills four UNDOF personnel in southern Syria",
+          "excerpt": "QAMISHLI, Syria (North Press) – The death toll from Israeli artillery shelling targeting United Nations Disengagement Observer Force (UNDOF) personnel in the Mount Hermon area in southern Syria has risen to four. Israel’s Channel 13 reporte",
+          "link": "https://npasyria.com/en/144701/",
+          "publishedAt": "2026-12-16T19:48:12.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "Middle East Eye",
           "sourceId": "mee",
@@ -68,6 +261,20 @@
           "excerpt": "<article data-history-node-id=\"452463\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/four-dead-israeli-strike-un-facility-syria\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middleeasteye.net/live-b",
           "link": "https://www.middleeasteye.net/live-blog/live-blog-update/four-dead-israeli-strike-un-facility-syria",
           "publishedAt": "2026-12-16T19:01:25.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "نيبال تطالب بتحقيق.. وإدانة لمقتل جنود حفظ سلام بقصف إسرائيلي جنوبي سوريا",
+          "excerpt": "دان وزير خارجية نيبال، الهجوم الذي أودى بحياة جنود نيباليين من قوة حفظ السلام التابعة للأمم المتحدة في سوريا، مطالباً بإجراء تحقيق في الحادثة",
+          "link": "https://www.syria.tv/%D9%86%D9%8A%D8%A8%D8%A7%D9%84-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D9%88%D8%A5%D8%AF%D8%A7%D9%86%D8%A9-%D9%84%D9%85%D9%82%D8%AA%D9%84-%D8%AC%D9%86%D9%88%D8%AF-%D8%AD%D9%81%D8%B8-%D8%B3%D9%84%D8%A7%D9%85-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+          "publishedAt": "2026-12-16T18:47:03.000Z",
           "files": [
             "israel"
           ],
@@ -85,16 +292,16 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
           "source": "Al-Monitor",
           "sourceId": "al-monitor",
           "circle": "الإعلام المتخصص",
-          "title": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says",
-          "excerpt": "<p>By Yomna Ehab and Ahmed Tolba</p><p>Dec 16 (Reuters) - Two Nepalese peacekeepers were killed and 12 were wounded when a shell fired by the Israeli military hit a United Nations facility in southern Syria on Wednesday, the United Nations ",
-          "link": "https://www.al-monitor.com/originals/2026/12/israeli-strike-kills-two-nepalese-peacekeepers-un-facility-syria-un-says",
+          "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
+          "excerpt": "<p>By Yomna Ehab and Ahmed Tolba</p><p>Dec 16 (Reuters) - At least four Nepalese peacekeepers were killed and several were injured when a shell fired by the Israeli military hit a United Nations facility in southern Syria on Wednesday.</p><",
+          "link": "https://www.al-monitor.com/originals/2026/12/israeli-strike-kills-least-four-nepalese-peacekeepers-un-facility-syria",
           "publishedAt": "2026-12-16T18:46:32.000Z",
           "files": [
             "israel"
@@ -114,16 +321,16 @@
             "israel",
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         },
         {
           "source": "Al-Monitor",
           "sourceId": "al-monitor",
           "circle": "الإعلام المتخصص",
-          "title": "Israeli strike in Syria kills 2 Nepalese UN personnel, PM voices regret",
-          "excerpt": "<p>Israel killed two UN personnel from Nepal on Wednesday in what it called an accidental strike, with Prime Minister Gadi Eisenkot voicing regret and Syria condemning a \"blatant attack\".</p> <p>The shelling, which took place in an area of ",
-          "link": "https://www.al-monitor.com/originals/2026/12/israeli-strike-syria-kills-2-nepalese-un-personnel-pm-voices-regret",
+          "title": "Israel kills 4 UN peacekeepers in Syria, voices regret",
+          "excerpt": "<p>Israel killed four UN peacekeepers from Nepal on Wednesday in what it called an accidental strike inside Syria, posing an early challenge for Prime Minister Gadi Eisenkot as he tries to rehabilitate his country's global standing.</p> <p>",
+          "link": "https://www.al-monitor.com/originals/2026/12/israel-kills-4-un-peacekeepers-syria-voices-regret",
           "publishedAt": "2026-12-16T18:30:23.000Z",
           "files": [
             "israel"
@@ -143,7 +350,7 @@
             "israel",
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -157,7 +364,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -171,64 +378,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "Syria’s foreign ministry condemns Israeli attack on UN site",
-          "excerpt": "<article data-history-node-id=\"452455\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/syrias-foreign-ministry-condemns-israeli-attack-un-site\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middleeaste",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/syrias-foreign-ministry-condemns-israeli-attack-un-site",
-          "publishedAt": "2026-12-16T17:36:37.000Z",
-          "files": [
-            "israel",
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "Israeli army preventing Syrian ambulances from reaching UN position",
-          "excerpt": "<article data-history-node-id=\"452454\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-preventing-syrian-ambulances-reaching-un-position\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.midd",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-preventing-syrian-ambulances-reaching-un-position",
-          "publishedAt": "2026-12-16T17:27:09.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "UN peacekeepers being evacuated after two killed in Golan buffer zone",
-          "excerpt": "<article data-history-node-id=\"452451\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/un-peacekeepers-being-evacuated-after-two-killed-golan-buffer-zone\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/un-peacekeepers-being-evacuated-after-two-killed-golan-buffer-zone",
-          "publishedAt": "2026-12-16T16:51:50.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Al Jazeera English",
-          "sourceId": "aljazeera-en",
-          "circle": "الإعلام الدولي",
-          "title": "Live: Israeli shelling of UN position in Syria kills four peacekeepers",
-          "excerpt": "The UN says it is investigating the incident described by Israel as 'inadvertent'.",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-          "publishedAt": "2026-12-16T16:20:50.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -242,7 +392,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -256,59 +406,31 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Al Jazeera English",
-          "sourceId": "aljazeera-en",
-          "circle": "الإعلام الدولي",
-          "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-          "excerpt": "The ⁠Israeli ⁠military says its forces fired an artillery ⁠shell that “inadvertently” struck a UN facility in Syria.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
-          "publishedAt": "2026-12-16T15:42:52.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Al-Monitor",
-          "sourceId": "al-monitor",
-          "circle": "الإعلام المتخصص",
-          "title": "Israeli shelling kills 4 UN peacekeepers in Syria, wounds 10",
-          "excerpt": "The Israeli military apologized to the United Nations, saying it mistakenly struck a UNDOF position in southern Syria and killed two peacekeepers.",
-          "link": "https://www.al-monitor.com/originals/2026/12/israeli-shelling-kills-4-un-peacekeepers-syria-wounds-10",
-          "publishedAt": "2026-12-16T15:17:36.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
           "source": "The National",
           "sourceId": "the-national",
           "circle": "الإعلام المتخصص",
-          "title": "At least two killed as Israeli shell 'inadvertently' hits UN site in southern Syria",
-          "excerpt": "At least two people were killed and 10 injured when an artillery shell fired by the Israeli army in southern Syria “inadvertently” struck a UN site on Wednesday.Israel apologised for the incident, saying the shell was fired during “operatio",
+          "title": "At least four killed as Israeli shell 'inadvertently' hits UN site in southern Syria",
+          "excerpt": "At least four Nepalese UN peacekeepers were killed and several other people injured when an artillery shell fired by the Israeli army in southern Syria “inadvertently” struck a UN base on Wednesday.Israel apologised for the incident, saying",
           "link": "https://www.thenationalnews.com/news/mena/2026/12/16/israeli-military-says-artillery-shell-accidentally-hits-un-facility-in-southern-syria/",
           "publishedAt": "2026-12-16T14:54:10.000Z",
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
-          "source": "Al Jazeera English",
-          "sourceId": "aljazeera-en",
-          "circle": "الإعلام الدولي",
-          "title": "Four peacekeepers killed as Israeli fire hits UN post in Syria",
-          "excerpt": "Israeli military says an artillery shell “inadvertently” struck the UN facility in southern Syria.",
-          "link": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
-          "publishedAt": "2026-12-16T14:53:16.000Z",
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "مواصلاً انتهاكاته.. الاحتلال الإسرائيلي يتوغل في ريف درعا الغربي",
+          "excerpt": "توغلت دورية تابعة للاحتلال الإسرائيلي مؤلفة من 5 آليات عسكرية باتجاه قرية معرية في ريف درعا الغربي",
+          "link": "https://www.syria.tv/%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A7%D9%8B-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA%D9%87-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%AF%D8%B1%D8%B9%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A",
+          "publishedAt": "2026-12-16T10:29:00.000Z",
           "files": [
             "israel"
           ],
@@ -326,8 +448,22 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "الصفدي: استقرار سوريا يخدم أمن المنطقة وعلى إسرائيل الانسحاب من أراضيها",
+          "excerpt": "أكد وزير الخارجية الأردني أيمن الصفدي من روما أن استقرار سوريا يخدم أمن المنطقة، مطالباً بانسحاب إسرائيل من الأراضي التي احتلتها بعد 8 كانون الأول 2024",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%B5%D9%81%D8%AF%D9%8A-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%8A%D8%AE%D8%AF%D9%85-%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%B9%D9%84%D9%89-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%85%D9%86-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%D9%87%D8%A7",
+          "publishedAt": "2026-12-16T07:54:25.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": true,
+          "us": false
         },
         {
           "source": "North Press Agency (English)",
@@ -342,38 +478,112 @@
           ],
           "seenBefore": true,
           "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "سوريا.. من الوحل الإسرائيلي إلى الوحل اللبناني؟",
+          "excerpt": "مع اقتراب رحيل نتنياهو عن السلطة، تتجدد فرص التوصل إلى ترتيب أمني في جنوبي سوريا، وسط مساع أميركية وتمسك دمشق بسيادتها وانسحاب الاحتلال الإسرائيلي.",
+          "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%88%D8%AD%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%AD%D9%84-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%9F",
+          "publishedAt": "2026-12-16T05:11:49.000Z",
+          "files": [
+            "israel",
+            "lebanon"
+          ],
+          "seenBefore": true,
+          "us": false
         }
       ]
     },
     {
       "id": "other",
       "label": "بنود خارج الملفات المعرّفة",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
+      "verification": "متنازع عليه — يحتاج تحققاً",
+      "contested": true,
       "independentSources": 6,
       "sources": [
         "سانا — قسم السياسة",
+        "تلفزيون سوريا",
+        "Al-Monitor",
         "Jerusalem Post — الشرق الأوسط",
-        "Middle East Eye",
         "North Press Agency (English)",
-        "The National",
-        "FDD — مؤسسة الدفاع عن الديمقراطيات"
+        "The National"
       ],
       "circles": [
         "المصادر الرسمية السورية",
-        "الملف الإسرائيلي والتركي",
-        "الإعلام المتخصص",
         "الإعلام السوري المستقل",
-        "مراكز الفكر"
+        "الإعلام المتخصص",
+        "الملف الإسرائيلي والتركي"
       ],
-      "history": "تطوّر جديد — 7 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 11 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 7,
+      "newItems": 11,
       "stale": false,
-      "echoed": false,
-      "usItems": 2,
-      "score": 64,
+      "echoed": true,
+      "usItems": 4,
+      "score": 98,
       "items": [
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "لاتفيا تدين استهداف قوات الأندوف في سوريا",
+          "excerpt": "أدانت بعثة لاتفيا لدى الأمم المتحدة الهجوم الإسرائيلي الذي استهدف قوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) في سوريا، ‏وأسفر عن مقتل وإصابة عدد من جنود حفظ السلام النيباليين.‏",
+          "link": "https://sana.sy/politics/2667153/",
+          "publishedAt": "2026-12-16T21:21:33.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "واشنطن تمدد مهمة توماس باراك مبعوثاً خاصاً إلى سوريا والعراق",
+          "excerpt": "مددت الولايات المتحدة مهمة سفيرها لدى تركيا، توماس باراك، بصفته مبعوثاً رئاسياً خاصاً إلى سوريا والعراق، لمدة 180 يوماً إضافياً.",
+          "link": "https://sana.sy/syria-and-the-world/2667135/",
+          "publishedAt": "2026-12-16T21:09:56.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "إدانات دولية لقصف الاحتلال موقعا لقوات أندوف في سوريا",
+          "excerpt": "توالت الإدانات الدولية لقصف موقع تابع لقوات الأمم المتحدة لحفظ السلام (أندوف) قرب جبل الشيخ جنوبي سوريا، والذي أسفر عن مقتل أربعة جنود نيباليين وإصابة 15 آخرين",
+          "link": "https://www.syria.tv/%D8%A5%D8%AF%D8%A7%D9%86%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%84%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%85%D9%88%D9%82%D8%B9%D8%A7-%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A3%D9%86%D8%AF%D9%88%D9%81-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+          "publishedAt": "2026-12-16T20:09:25.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "البرتغال تدعو لمحاسبة المسؤولين عن استهداف موقع للأندوف في سوريا",
+          "excerpt": "أعربت البرتغال عن أسفها لمقتل جنود نيباليين وإصابة آخرين في قوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) جنوبي سوريا جراء استهداف الاحتلال الإسرائيلي، مؤكدة ضرورة محاسبة المسؤولين عنه.",
+          "link": "https://sana.sy/politics/2667055/",
+          "publishedAt": "2026-12-16T19:46:58.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "14 عاما على \"مجزرة الميغ\".. مخيم اليرموك بين ذاكرة المأساة ومحاولات النهوض",
+          "excerpt": "قبل أربعة عشر عاماً، كان مسجد عبد القادر الحسيني في مخيم اليرموك جنوبي دمشق ملاذاً لعائلات فلسطينية وسورية هربت من القصف بحثاً عن الأمان، قبل أن يتحول في..",
+          "link": "https://www.syria.tv/14-%D8%B9%D8%A7%D9%85%D8%A7-%D8%B9%D9%84%D9%89-%D9%85%D8%AC%D8%B2%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D8%BA-%D9%85%D8%AE%D9%8A%D9%85-%D8%A7%D9%84%D9%8A%D8%B1%D9%85%D9%88%D9%83-%D8%A8%D9%8A%D9%86-%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%A3%D8%B3%D8%A7%D8%A9-%D9%88%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%87%D9%88%D8%B6",
+          "publishedAt": "2026-12-16T19:18:21.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "سانا — قسم السياسة",
           "sourceId": "sana-ar",
@@ -383,7 +593,7 @@
           "link": "https://sana.sy/politics/2667015/",
           "publishedAt": "2026-12-16T19:14:33.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -395,8 +605,68 @@
           "link": "https://sana.sy/politics/2667004/",
           "publishedAt": "2026-12-16T19:02:00.000Z",
           "files": [],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "واشنطن تمدد مهمة باراك مبعوثا إلى سوريا والعراق",
+          "excerpt": "قررت الإدارة الأميركية تمديد تعيين السفير توماس باراك مبعوثاً رئاسياً خاصاً إلى العراق وسوريا لمدة 180 يوماً إضافياً، على أن يستمر في منصبه حتى 12 حزيران 2027.",
+          "link": "https://www.syria.tv/%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D9%85%D8%AF%D8%AF-%D9%85%D9%87%D9%85%D8%A9-%D8%A8%D8%A7%D8%B1%D8%A7%D9%83-%D9%85%D8%A8%D8%B9%D9%88%D8%AB%D8%A7-%D8%A5%D9%84%D9%89-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+          "publishedAt": "2026-12-16T18:53:33.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "جنوبي سوريا.. الاحتلال يمنع طواقم الإسعاف من الوصول لموقع \"أندوف\" بعد قصفه",
+          "excerpt": "منعت قوات الاحتلال الإسرائيلي، اليوم الأربعاء، طواقم الإسعاف وفرق الدفاع المدني السوري من الوصول إلى موقع تابع لقوة الأمم المتحدة",
+          "link": "https://www.syria.tv/%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D9%85%D9%86%D8%B9-%D8%B7%D9%88%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D8%A5%D8%B3%D8%B9%D8%A7%D9%81-%D9%85%D9%86-%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84-%D9%84%D9%85%D9%88%D9%82%D8%B9-%D8%A3%D9%86%D8%AF%D9%88%D9%81-%D8%A8%D8%B9%D8%AF-%D9%82%D8%B5%D9%81%D9%87",
+          "publishedAt": "2026-12-16T18:49:48.000Z",
+          "files": [],
           "seenBefore": false,
           "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "توم باراك يدعو لضبط النفس بعد استهداف موقع أممي جنوبي سوريا ويشيد بموقف دمشق",
+          "excerpt": "اعتبر المبعوث الأميركي الخاص إلى سوريا، توم برّاك أنّ الصبر هو السبيل الأرجح في مثل هذه الحالة، مؤكّدا استمرار جهود خفض التصعيد في المنطقة",
+          "link": "https://www.syria.tv/%D8%AA%D9%88%D9%85-%D8%A8%D8%A7%D8%B1%D8%A7%D9%83-%D9%8A%D8%AF%D8%B9%D9%88-%D9%84%D8%B6%D8%A8%D8%B7-%D8%A7%D9%84%D9%86%D9%81%D8%B3-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D9%88%D9%82%D8%B9-%D8%A3%D9%85%D9%85%D9%8A-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%8A%D8%B4%D9%8A%D8%AF-%D8%A8%D9%85%D9%88%D9%82%D9%81-%D8%AF%D9%85%D8%B4%D9%82",
+          "publishedAt": "2026-12-16T18:43:34.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "من هي قوات \"أندوف\" التي قصفتها قوات الاحتلال في سوريا؟",
+          "excerpt": "تعد قوة الأمم المتحدة لمراقبة فض الاشتباك، المعروفة اختصارا باسم \"أندوف\"، إحدى بعثات حفظ السلام التابعة للأمم المتحدة، وتتمثل مهمتها الأساسية في مراقبة وقف إطلا",
+          "link": "https://www.syria.tv/%D9%85%D9%86-%D9%87%D9%8A-%D9%82%D9%88%D8%A7%D8%AA-%D8%A3%D9%86%D8%AF%D9%88%D9%81-%D8%A7%D9%84%D8%AA%D9%8A-%D9%82%D8%B5%D9%81%D8%AA%D9%87%D8%A7-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7%D8%9F",
+          "publishedAt": "2026-12-16T18:42:30.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Al-Monitor",
+          "sourceId": "al-monitor",
+          "circle": "الإعلام المتخصص",
+          "title": "Iraq signs deals with US oil majors as Zaidi challenges Iran-backed militias",
+          "excerpt": "US presidential envoy for Iraq and Syria Tom Barrack has called the deals a \"first step to a multi-year commitment of billions of dollars of investment by American companies in the future of Iraq and its people.\"",
+          "link": "https://www.al-monitor.com/originals/2026/12/iraq-signs-deals-us-oil-majors-zaidi-challenges-iran-backed-militias",
+          "publishedAt": "2026-12-16T18:34:15.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
         },
         {
           "source": "Jerusalem Post — الشرق الأوسط",
@@ -407,7 +677,7 @@
           "link": "https://www.jpost.com/middle-east/article-918445",
           "publishedAt": "2026-12-16T18:13:10.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -419,19 +689,7 @@
           "link": "https://www.jpost.com/middle-east/article-918444",
           "publishedAt": "2026-12-16T17:51:02.000Z",
           "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "UK seeks to block Hamas challenge against terrorist designation",
-          "excerpt": "<article data-history-node-id=\"452449\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/uk-seeks-block-hamas-challenge-against-terrorist-designation-0\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.midd",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-seeks-block-hamas-challenge-against-terrorist-designation-0",
-          "publishedAt": "2026-12-16T16:25:48.000Z",
-          "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -442,6 +700,18 @@
           "excerpt": "QAMISHLI, Syria (North Press) – The United Nations said on Wednesday it was aware of an incident involving a strike on one of its facilities in southern Syria and was gathering further information. A U.N. spokesperson at the organization’s ",
           "link": "https://npasyria.com/en/144694/",
           "publishedAt": "2026-12-16T16:19:27.000Z",
+          "files": [],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "بعد جدل واسع.. وزارة الإعلام تنفي منع \"جعفر توك\" من دخول سوريا",
+          "excerpt": "وزارة الإعلام تحسم الجدل بشأن ما تردد من أنباء حول حظر الإعلامي في قناة DW، جعفر عبد الكريم من العمل والدخول إلى سوريا",
+          "link": "https://www.syria.tv/%D8%A8%D8%B9%D8%AF-%D8%AC%D8%AF%D9%84-%D9%88%D8%A7%D8%B3%D8%B9-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%AA%D9%86%D9%81%D9%8A-%D9%85%D9%86%D8%B9-%D8%AC%D8%B9%D9%81%D8%B1-%D8%AA%D9%88%D9%83-%D9%85%D9%86-%D8%AF%D8%AE%D9%88%D9%84-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+          "publishedAt": "2026-12-16T15:00:09.000Z",
           "files": [],
           "seenBefore": false,
           "us": false
@@ -455,7 +725,7 @@
           "link": "https://www.jpost.com/middle-east/article-918425",
           "publishedAt": "2026-12-16T14:42:26.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -483,6 +753,18 @@
           "us": false
         },
         {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "بين شروط دمشق وحسابات آيزنكوت.. ما فرص التوصل إلى اتفاق أمني؟",
+          "excerpt": "تتجدد المساعي الأميركية لاستئناف المفاوضات بين سوريا والاحتلال الإسرائيلي، وسط خلافات بشأن الانسحاب والترتيبات الأمنية ومستقبل الجنوب السوري.",
+          "link": "https://www.syria.tv/%D8%A8%D9%8A%D9%86-%D8%B4%D8%B1%D9%88%D8%B7-%D8%AF%D9%85%D8%B4%D9%82-%D9%88%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D8%A7-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%84-%D8%A5%D9%84%D9%89-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A3%D9%85%D9%86%D9%8A%D8%9F",
+          "publishedAt": "2026-12-16T07:56:15.000Z",
+          "files": [],
+          "seenBefore": true,
+          "us": false
+        },
+        {
           "source": "Jerusalem Post — الشرق الأوسط",
           "sourceId": "jpost-me",
           "circle": "الملف الإسرائيلي والتركي",
@@ -493,30 +775,200 @@
           "files": [],
           "seenBefore": true,
           "us": false
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "label": "الحراك الدبلوماسي حول سوريا",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 3,
+      "sources": [
+        "UN Press — بيانات الأمم المتحدة ومجلس الأمن",
+        "تلفزيون سوريا",
+        "سانا — قسم السياسة"
+      ],
+      "circles": [
+        "التقارير الرسمية الدورية",
+        "الإعلام السوري المستقل",
+        "المصادر الرسمية السورية"
+      ],
+      "history": "تطوّر جديد — 5 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 5,
+      "stale": false,
+      "echoed": false,
+      "usItems": 0,
+      "score": 35,
+      "items": [
+        {
+          "source": "UN Press — بيانات الأمم المتحدة ومجلس الأمن",
+          "sourceId": "unpress",
+          "circle": "التقارير الرسمية الدورية",
+          "title": "Press Conference by Secretary-General António Guterres at United Nations Headquarters",
+          "excerpt": "Before I start, I want to express my profound sorrow and my deep condolences to the families of the two Nepalese peacekeepers who were killed earlier this morning when their position in the Golan was struck by fire from the Israeli Defense ",
+          "link": "https://press.un.org/en/2026/sgsm23415.doc.htm",
+          "publishedAt": "2026-12-16T21:49:15.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
         },
         {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
           "circle": "الإعلام السوري المستقل",
-          "title": "Syria grants Starlink nationwide license to provide satellite internet",
-          "excerpt": "QAMISHLI, Syria (North Press) – Syria&#8217;s telecommunications regulator signed a nationwide licensing agreement with U.S.-based SpaceX on Tuesday authorizing its Starlink satellite internet service to operate across the country by land, ",
-          "link": "https://npasyria.com/en/144670/",
-          "publishedAt": "2026-12-16T05:58:16.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": true
+          "title": "مباحثات سورية عراقية لمتابعة التعاون القضائي",
+          "excerpt": "وزير العدل السوري مظهر الويس، يجرب مباحثات رسمية في العاصمة العراقية بغداد، لبحث التعاون القضائي وأوضاع السجناء السوريين في العراق",
+          "link": "https://www.syria.tv/%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A6%D9%8A",
+          "publishedAt": "2026-12-16T20:49:47.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
         },
         {
-          "source": "FDD — مؤسسة الدفاع عن الديمقراطيات",
-          "sourceId": "fdd",
-          "circle": "مراكز الفكر",
-          "title": "Syria arrests Islamic State commander linked to killing Americans, Jordanian pilot",
-          "excerpt": "On December 14, Syrian security forces said they arrested an Islamic State commander linked to attacks on US forces in 2019 and the murder of a Jordanian pilot in 2015. “The General Intelligence Service,... The post Syria arrests Islamic St",
-          "link": "https://www.fdd.org/analysis/syria-arrests-islamic-state-commander-linked-to-killing-americans-jordanian-pilot/",
-          "publishedAt": "2026-12-15T21:58:47.000Z",
-          "files": [],
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "الخارجية تؤكد تضامنها مع قوات حفظ السلام وحرمة المنشآت الأممية",
+          "excerpt": "أكدت وزارة الخارجية والمغتربين تضامن سوريا الكامل مع قوات حفظ السلام الأممية وتقديرها للجهود التي تبذلها في أداء مهامها، ‏مشددةً على ضرورة احترام حرمة المقار والمنشآت الأممية وضمان أمن وسلامة العاملين فيها، وفقاً لأحكام القانون الدولي وقرار",
+          "link": "https://sana.sy/politics/2667100/",
+          "publishedAt": "2026-12-16T20:45:57.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "باراك: نشعر بالأسى إزاء استهداف قوة الأمم المتحدة قرب جبل الشيخ",
+          "excerpt": "أعرب المبعوث الرئاسي الخاص للولايات المتحدة إلى سوريا والعراق، توماس باراك، اليوم الأربعاء، عن أسفه لاستهداف أفراد من ‏قوات حفظ السلام التابعة للأمم المتحدة، والعاملين ضمن قوة الأمم المتحدة لمراقبة فض الاشتباك (‏UNDOF‏)، قرب جبل الشيخ، من ‏",
+          "link": "https://sana.sy/syria-and-the-world/2666964/",
+          "publishedAt": "2026-12-16T18:42:25.000Z",
+          "files": [
+            "diplomacy"
+          ],
           "seenBefore": true,
-          "us": true
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "الخارجية السورية تدين الاعتداء.. 4 قتلى من \"أندوف\" بقصف للاحتلال جنوبي سوريا",
+          "excerpt": "قتل 3 عناصر \"نيباليين\" من قوات الأمم المتحدة لحفظ السلام \"أندوف\"، وأصيب 15 آخرون في حصيلة غير نهائية، الأربعاء، جراء سقوط قذيفة أطلقها جيش الاحتلال الإسرائيلي",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-4-%D9%82%D8%AA%D9%84%D9%89-%D9%85%D9%86-%D8%A3%D9%86%D8%AF%D9%88%D9%81-%D8%A8%D9%82%D8%B5%D9%81-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+          "publishedAt": "2026-12-16T16:14:36.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "مباحثات سورية فرنسية لتوسيع التعاون التنموي وتمكين القطاع الخاص",
+          "excerpt": "بحث وزير الاقتصاد والتجارة الخارجية رواد رمضان مع وفد من الوكالة الفرنسية للتنمية (AFD) سبل توسيع التعاون الاقتصادي وتمكين القطاع الخاص",
+          "link": "https://www.syria.tv/%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9-%D9%84%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%88%D9%8A-%D9%88%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5",
+          "publishedAt": "2026-12-16T13:42:54.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        }
+      ]
+    },
+    {
+      "id": "turkey",
+      "label": "الملف التركي",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 2,
+      "sources": [
+        "سانا — قسم السياسة",
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "المصادر الرسمية السورية",
+        "الإعلام السوري المستقل"
+      ],
+      "history": "تطوّر جديد — 4 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 4,
+      "stale": false,
+      "echoed": false,
+      "usItems": 0,
+      "score": 30,
+      "items": [
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "تركيا تدين استهداف إسرائيل موقع قوات الأندوف قرب جبل الشيخ",
+          "excerpt": "أدانت وزارة الخارجية التركية استهداف إسرائيل موقعاً تابعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك (‏UNDOF‏) قرب جبل الشيخ في ‏جنوب سوريا، معتبرة أنه يشكل مثالاً جديداً على انتهاك إسرائيل القانون الدولي.‏",
+          "link": "https://sana.sy/politics/2667236/",
+          "publishedAt": "2026-12-16T23:38:20.000Z",
+          "files": [
+            "turkey",
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "السفير التركي بدمشق يدين استهداف إسرائيل قوة الأمم المتحدة لمراقبة فض الاشتباك",
+          "excerpt": "أدان السفير التركي لدى سوريا، نوح يلماز، اليوم الأربعاء، استهداف الاحتلال الإسرائيلي قوة الأمم المتحدة لمراقبة فض الاشتباك (UNDOF)، معرباً عن حزنه لوفاة جنود أمميين وإصابة آخرين في الهجوم.",
+          "link": "https://sana.sy/politics/2667092/",
+          "publishedAt": "2026-12-16T20:36:21.000Z",
+          "files": [
+            "turkey",
+            "israel",
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "من تركيا والسعودية إلى روسيا وأوروبا.. أبرز مسارات تدريب الجيش السوري الجديد",
+          "excerpt": "تتوسع مسارات التعاون العسكري التي تعمل دمشق على تطويرها مع عدد من الدول منذ سقوط نظام الأسد، في إطار جهود إعادة بناء الجيش السوري الجديد وتأهيل..",
+          "link": "https://www.syria.tv/%D9%85%D9%86-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%85%D8%B3%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF",
+          "publishedAt": "2026-12-16T13:20:12.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "تجمع صناعي تركي يضم 3 آلاف شركة يبحث فرص الاستثمار في سوريا",
+          "excerpt": "بحثت وزارة الصناعة السورية مع جمعية تركية تضم أكثر من 3 آلاف شركة ومنشأة اقتصادية فرص إقامة مشاريع مشتركة وتطوير المنشآت الصناعية واستقطاب الاستثمارات",
+          "link": "https://www.syria.tv/%D8%AA%D8%AC%D9%85%D8%B9-%D8%B5%D9%86%D8%A7%D8%B9%D9%8A-%D8%AA%D8%B1%D9%83%D9%8A-%D9%8A%D8%B6%D9%85-3-%D8%A2%D9%84%D8%A7%D9%81-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8A%D8%A8%D8%AD%D8%AB-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+          "publishedAt": "2026-12-16T10:37:55.000Z",
+          "files": [
+            "turkey",
+            "economy"
+          ],
+          "seenBefore": false,
+          "us": false
         }
       ]
     },
@@ -532,13 +984,13 @@
       "circles": [
         "المصادر الرسمية السورية"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-16 19:40",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 1,
-      "score": 15,
+      "score": 6,
       "items": [
         {
           "source": "سانا — قسم السياسة",
@@ -551,58 +1003,8 @@
           "files": [
             "sanctions"
           ],
-          "seenBefore": false,
-          "us": true
-        }
-      ]
-    },
-    {
-      "id": "diplomacy",
-      "label": "الحراك الدبلوماسي حول سوريا",
-      "verification": "مصدر واحد",
-      "contested": false,
-      "independentSources": 1,
-      "sources": [
-        "سانا — قسم السياسة"
-      ],
-      "circles": [
-        "المصادر الرسمية السورية"
-      ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
-      "echoed": false,
-      "usItems": 0,
-      "score": 9,
-      "items": [
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "باراك: نشعر بالأسى إزاء استهداف قوة الأمم المتحدة قرب جبل الشيخ",
-          "excerpt": "أعرب المبعوث الرئاسي الخاص للولايات المتحدة إلى سوريا والعراق، توماس باراك، اليوم الأربعاء، عن أسفه لاستهداف أفراد من ‏قوات حفظ السلام التابعة للأمم المتحدة، والعاملين ضمن قوة الأمم المتحدة لمراقبة فض الاشتباك (‏UNDOF‏)، قرب جبل الشيخ، من ‏",
-          "link": "https://sana.sy/syria-and-the-world/2666964/",
-          "publishedAt": "2026-12-16T18:42:25.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "وزير الخارجية الأردني: استقرار سوريا يصب في مصلحة دول المنطقة والعالم",
-          "excerpt": "أكد نائب رئيس الوزراء وزير الخارجية الأردني أيمن الصفدي، اليوم الثلاثاء، أن استقرار سوريا يصب في المصلحة الجماعية لدول المنطقة والعالم، مشدداً على ضرورة انسحاب قوات الاحتلال الإسرائيلي من الأراضي السورية التي توغلت فيها بعد الثامن من كانون ",
-          "link": "https://sana.sy/politics/2666153/",
-          "publishedAt": "2026-12-15T19:42:08.000Z",
-          "files": [
-            "diplomacy"
-          ],
           "seenBefore": true,
-          "us": false
+          "us": true
         }
       ]
     },
@@ -618,13 +1020,13 @@
       "circles": [
         "الملف الإسرائيلي والتركي"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-16 19:40",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 8,
+      "score": -1,
       "items": [
         {
           "source": "Jerusalem Post — الشرق الأوسط",
@@ -637,7 +1039,7 @@
           "files": [
             "lebanon"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         }
       ]
