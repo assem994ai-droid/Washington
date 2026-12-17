@@ -1,127 +1,95 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-17T19:11:04.548Z",
+    "generatedAt": "2026-12-17T22:50:56.075Z",
     "windowHours": 24,
-    "from": "2026-12-16T19:11:04.548Z",
-    "to": "2026-12-17T19:11:04.548Z"
+    "from": "2026-12-16T22:50:56.075Z",
+    "to": "2026-12-17T22:50:56.075Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 72,
-    "files": 6,
-    "withNew": 5,
+    "items": 17,
+    "files": 5,
+    "withNew": 4,
     "stale": 1,
-    "contested": 1,
-    "echoed": 1,
-    "americanItems": 6,
-    "archiveCycles": 1465
+    "contested": 0,
+    "echoed": 2,
+    "americanItems": 4,
+    "archiveCycles": 1466
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
     "الكونغرس والتوازن السياسي الأمريكي",
     "مراكز الفكر",
+    "الإعلام الدولي",
+    "المصادر الرسمية السورية",
     "الملف التركي",
     "الملف الإسرائيلي"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "Atlantic Council — المجلس الأطلسي",
+      "sourceId": "atlantic-council",
+      "message": "fetch failed"
+    },
+    {
+      "source": "Al Jazeera English",
+      "sourceId": "aljazeera-en",
+      "message": "fetch failed"
+    },
+    {
+      "source": "سانا — قسم السياسة",
+      "sourceId": "sana-ar",
+      "message": "fetch failed"
+    },
+    {
+      "source": "Middle East Eye",
+      "sourceId": "mee",
+      "message": "fetch failed"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "message": "fetch failed"
+    }
+  ],
   "files": [
     {
       "id": "israel",
       "label": "الملف الإسرائيلي",
       "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
       "contested": false,
-      "independentSources": 6,
+      "independentSources": 4,
       "sources": [
-        "سانا — قسم السياسة",
-        "Al Jazeera English",
+        "UN Press — بيانات الأمم المتحدة ومجلس الأمن",
         "North Press Agency (English)",
-        "تلفزيون سوريا",
         "The National",
         "Jerusalem Post — الشرق الأوسط"
       ],
       "circles": [
-        "المصادر الرسمية السورية",
-        "الإعلام الدولي",
+        "التقارير الرسمية الدورية",
         "الإعلام السوري المستقل",
         "الإعلام المتخصص",
         "الملف الإسرائيلي والتركي"
       ],
-      "history": "تطوّر جديد — 12 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 12,
+      "newItems": 1,
       "stale": false,
       "echoed": true,
-      "usItems": 2,
-      "score": 112,
+      "usItems": 1,
+      "score": 30,
       "items": [
         {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "روسيا تدين القصف الإسرائيلي لموقع الأندوف وتؤكد دعم سيادة سوريا",
-          "excerpt": "أدانت روسيا الاتحادية، اليوم الخميس، القصف الذي نفذته قوات الاحتلال الإسرائيلي واستهدف ‏موقعاً تابعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك (الأندوف) قرب جبل ‏الشيخ، مجددة موقفها ‏الداعم لسيادة سوريا ووحدة أراضيها.‏",
-          "link": "https://sana.sy/politics/2667961/",
-          "publishedAt": "2026-12-17T18:47:40.000Z",
+          "source": "UN Press — بيانات الأمم المتحدة ومجلس الأمن",
+          "sourceId": "unpress",
+          "circle": "التقارير الرسمية الدورية",
+          "title": "Secretary-General Strongly Condemns Incident in Golan Killing Four Nepali Peacekeepers",
+          "excerpt": "The following statement was issued today by the Spokesman for UN Secretary-General António Guterres:",
+          "link": "https://press.un.org/en/2026/sgsm23417.doc.htm",
+          "publishedAt": "2026-12-17T20:02:26.000Z",
           "files": [
             "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "غوتيريش يدين بشدة مقتل أربعة من قوات الأندوف باعتداء إسرائيلي في سوريا",
-          "excerpt": "أدان الأمين العام للأمم المتحدة أنطونيو غوتيريش بشدة، اليوم الخميس، مقتل أربعة من أفراد الكتيبة النيبالية العاملة ضمن قوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) جراء اعتداء إسرائيلي على موقع تابع لها قرب جبل الشيخ في سوريا.",
-          "link": "https://sana.sy/politics/2667914/",
-          "publishedAt": "2026-12-17T18:22:56.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Al Jazeera English",
-          "sourceId": "aljazeera-en",
-          "circle": "الإعلام الدولي",
-          "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-          "excerpt": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-          "publishedAt": "2026-12-17T17:37:09.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "علبي: الاعتداءات الإسرائيلية على سوريا سياسة ممنهجة تهدد قوات حفظ السلام",
-          "excerpt": "أكد مندوب سوريا الدائم لدى الأمم المتحدة إبراهيم علبي، أن الاعتداءات والتوغلات الإسرائيلية المتكررة التي أسفرت عن مقتل أربعة من جنود حفظ السلام النيباليين، تمثل سياسة ممنهجة وليست مجرد أخطاء عابرة، محذّراً من أن استمرار هذا المسار الخطير يم",
-          "link": "https://sana.sy/politics/2667854/",
-          "publishedAt": "2026-12-17T17:35:46.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "وقفة دبلوماسية أمام مجلس الأمن تنديداً بالهجوم الإسرائيلي على قوة (الأندوف) في سوريا",
-          "excerpt": "شارك ممثلو عدد كبير من الدول مع مندوب سوريا الدائم لدى الأمم المتحدة إبراهيم علبي في وقفة دبلوماسية أمام مجلس الأمن، اليوم الخميس للتنديد بالهجوم الإسرائيلي الذي استهدف قوة الأمم المتحدة لمراقبة فض الاشتباك (الأندوف) في منطقة جبل الشيخ جنوب",
-          "link": "https://sana.sy/syria-and-the-world/2667763/",
-          "publishedAt": "2026-12-17T17:18:12.000Z",
-          "files": [
-            "israel",
-            "diplomacy"
           ],
           "seenBefore": false,
           "us": false
@@ -138,22 +106,7 @@
             "israel",
             "diplomacy"
           ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الشيباني يدين خلال اتصال مع نظيره النيبالي الاعتداء الإسرائيلي على موقع أممي",
-          "excerpt": "الشيباني يدين في اتصال هاتفي مع نظيره النيبالي الاعتداء الإسرائيلي على موقع قوات «أندوف» جنوبي جبل الشيخ، ويعزّي بضحاياه مؤكداً تضامن سوريا الكامل مع نيبال.",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%B4%D9%8A%D8%A8%D8%A7%D9%86%D9%8A-%D9%8A%D8%AF%D9%8A%D9%86-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%85%D8%B9-%D9%86%D8%B8%D9%8A%D8%B1%D9%87-%D8%A7%D9%84%D9%86%D9%8A%D8%A8%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D9%82%D8%B9-%D8%A3%D9%85%D9%85%D9%8A",
-          "publishedAt": "2026-12-17T16:30:05.000Z",
-          "files": [
-            "israel",
-            "diplomacy"
-          ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -168,104 +121,6 @@
             "israel",
             "diplomacy"
           ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الاحتلال يطلق النار على مزارعين ويمنعهم من الوصول إلى أراضيهم بريف القنيطرة",
-          "excerpt": "منعت قوات الاحتلال الإسرائيلي، الخميس، مزارعين من قريتي العشة والأصبح في ريف القنيطرة الجنوبي من الوصول إلى أراضيهم الزراعية القريبة من الشريط الفاصل مع الجولان",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D9%85%D8%B2%D8%A7%D8%B1%D8%B9%D9%8A%D9%86-%D9%88%D9%8A%D9%85%D9%86%D8%B9%D9%87%D9%85-%D9%85%D9%86-%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84-%D8%A5%D9%84%D9%89-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%D9%87%D9%85-%D8%A8%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9",
-          "publishedAt": "2026-12-17T15:45:12.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الاتحاد الأوروبي يدعو الاحتلال الإسرائيلي للالتزام باتفاقية فض الاشتباك مع سوريا",
-          "excerpt": "جدّد الاتحاد الأوروبي دعوته للاحتلال الإسرائيلي بالالتزام باتفاقية فض الاشتباك مع سوريا، معربا في الوقت ذاته عن أسفه لمقتل وإصابة جنود \"أندوف\"",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%84%D9%84%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85-%D8%A8%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9-%D9%81%D8%B6-%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83-%D9%85%D8%B9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-17T15:30:42.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "الجامعة العربية تدين الاعتداء الإسرائيلي على موقع للأندوف جنوبي سوريا",
-          "excerpt": "أدانت جامعة الدول العربية بأشد العبارات استهداف قوات الاحتلال الإسرائيلي، أمس الأربعاء، موقعاً تابعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك (الأندوف) قرب جبل الشيخ جنوبي سوريا، داعيةً المجتمع الدولي إلى الاضطلاع بمسؤولياته في وقف الاعتداءا",
-          "link": "https://sana.sy/politics/2667623/",
-          "publishedAt": "2026-12-17T13:39:59.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "الاتحاد الأوروبي يجدد مطالبته إسرائيل باحترام المنطقة العازلة في جنوب سوريا",
-          "excerpt": "طالب الاتحاد الأوروبي إسرائيل باحترام المنطقة العازلة منزوعة السلاح في جنوب ‌‏سوريا، والالتزام بشروط اتفاقية فض الاشتباك لعام 1974.‏",
-          "link": "https://sana.sy/politics/2667559/",
-          "publishedAt": "2026-12-17T12:51:01.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "من اغتيال برنادوت إلى الأندوف.. سجل إسرائيلي حافل بالاعتداء على المواقع الأممية",
-          "excerpt": "أعاد اعتداء الاحتلال الإسرائيلي اليوم على موقع للأندوف قرب جبل الشيخ جنوب سوريا، وسقوط ‏ضحايا بين حفظة السلام النيباليين، ملف استهداف المواقع الأممية إلى الواجهة، مستحضراً سجل ‏اعتداءات يمتد لعقود.‏",
-          "link": "https://sana.sy/reports/2667195/",
-          "publishedAt": "2026-12-17T12:00:00.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "منظمة التعاون الإسلامي تدين استهداف الاحتلال الإسرائيلي موقعاً أممياً جنوب سوريا",
-          "excerpt": "أدانت منظمة التعاون الإسلامي، اليوم الخميس، بأشد العبارات استهداف قوات الاحتلال ‏الإسرائيلي موقعاً تابعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك \"أوندوف” قرب جبل ‏الشيخ جنوب سوريا.‏",
-          "link": "https://sana.sy/syria-and-the-world/2667532/",
-          "publishedAt": "2026-12-17T11:50:57.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "الكويت تدين القصف الإسرائيلي لموقع &#8220;الأندوف&#8221; وتؤكد دعم سيادة سوريا",
-          "excerpt": "أدانت دولة الكويت القصف الإسرائيلي الذي استهدف موقعاً تابعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك (الأندوف) جنوبي سوريا، وأسفر عن مقتل وإصابة عدد من عناصر قوات حفظ السلام الأممية.",
-          "link": "https://sana.sy/politics/2667525/",
-          "publishedAt": "2026-12-17T11:46:52.000Z",
-          "files": [
-            "israel"
-          ],
           "seenBefore": true,
           "us": false
         },
@@ -277,104 +132,6 @@
           "excerpt": "Children rush out of a school on the main street of Khan Arnabeh, on the edge of a buffer zone near the Israeli-occupied Golan Heights.Except for traffic from parents picking up their children, the town is quiet. Simple shops cater for farm",
           "link": "https://www.thenationalnews.com/news/mena/2026/12/17/syria-golan-un/",
           "publishedAt": "2026-12-17T10:55:42.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "مصر تدين قصف إسرائيل موقعاً للأندوف جنوب سوريا وتطالب باحترام اتفاق فض ‏الاشتباك",
-          "excerpt": "أدانت مصر القصف الإسرائيلي الذي استهدف موقعاً تابعاً لقوة الأمم المتحدة لمراقبة ‏فض الاشتباك \"الأندوف\" جنوب سوريا، والذي أسفر عن مقتل أربعة جنود نيباليين، ‏وإصابة آخرين ‏من أفراد القوة الأممية،‏ مؤكدة ضرورة الالتزام بأحكام القانون الدولي، ‏",
-          "link": "https://sana.sy/politics/2667426/",
-          "publishedAt": "2026-12-17T09:33:26.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "قطر تطالب بمحاسبة الاحتلال الإسرائيلي بعد استهداف موقع أممي في سوريا",
-          "excerpt": "الدوحة تطالب المجتمع الدولي بمحاسبة إسرائيل وإلزامها بوقف انتهاكاتها المتكررة للأراضي السورية",
-          "link": "https://www.syria.tv/%D9%82%D8%B7%D8%B1-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D9%88%D9%82%D8%B9-%D8%A3%D9%85%D9%85%D9%8A-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-17T09:15:15.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "الإمارات تؤكد دعمها سيادة سوريا واستقرارها وترفض الاعتداءات الإسرائيلية على ‏أراضيها",
-          "excerpt": "أدانت دولة الإمارات العربية المتحدة بشدة استهداف إسرائيل موقعاً تابعاً لقوة الأمم ‏المتحدة لمراقبة فض الاشتباك",
-          "link": "https://sana.sy/syria-and-the-world/2667389/",
-          "publishedAt": "2026-12-17T09:11:59.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "براك: واشنطن تسعى لاستئناف مفاوضات السلام بين سوريا وإسرائيل",
-          "excerpt": "واشنطن تعمل على خفض التوتر بين دمشق وتل أبيب تمهيدا لعودة الطرفين إلى طاولة المفاوضات",
-          "link": "https://www.syria.tv/%D8%A8%D8%B1%D8%A7%D9%83-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%B3%D8%B9%D9%89-%D9%84%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%A8%D9%8A%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
-          "publishedAt": "2026-12-17T09:06:32.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": true
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "قطر تطالب بمحاسبة الاحتلال الإسرائيلي على انتهاكاته المتكررة للأراضي السورية",
-          "excerpt": "أدانت قطر استهداف قوات الاحتلال الإسرائيلي موقعاً تابعاً لقوة الأمم المتحدة لمراقبة ‏فض الاشتباك \"أندوف\" جنوبي سوريا، والذي أسفر عن قتلى ومصابين، مؤكدةً أنه ‏اعتداء سافر على سيادة سوريا وانتهاك فاضح لقواعد القانون الدولي.‏",
-          "link": "https://sana.sy/politics/2667344/",
-          "publishedAt": "2026-12-17T07:53:00.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "السعودية ترفض الانتهاكات الإسرائيلية في سوريا وتدعو لحماية البعثات الأممية",
-          "excerpt": "أدانت السعودية استمرار التوغلات والانتهاكات الإسرائيلية في الأراضي السورية، ‌‏وآخرها استهداف موقع لقوة الأمم المتحدة لمراقبة فض الاشتباك \"أندوف\" قرب جبل ‌‏الشيخ، مؤكدة رفضها القاطع لهذه الانتهاكات التي تمس سيادة سوريا وسلامة ‌‏أراضيها.‏",
-          "link": "https://sana.sy/politics/2667325/",
-          "publishedAt": "2026-12-17T07:16:57.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "رئيس وزراء النيبال يدين استهداف إسرائيل موقعاً للأندوف ويطالب بمحاسبة ‏المسؤولين",
-          "excerpt": "‏ أدان رئيس وزراء النيبال باليندرا شاه، اليوم الخميس، الضربة الإسرائيلية التي ‏استهدفت موقعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك \"أندوف\" قرب جبل الشيخ ‏جنوب سوريا، والتي أسفرت عن مقتل أربعة من جنود حفظ السلام النيباليين وإصابة آخرين من ",
-          "link": "https://sana.sy/politics/2667297/",
-          "publishedAt": "2026-12-17T06:46:21.000Z",
           "files": [
             "israel"
           ],
@@ -422,213 +179,44 @@
           ],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "إستونيا تُعزِّي بضحايا العدوان الإسرائيلي على قوات الأمم المتحدة في سوريا",
-          "excerpt": "أعربت إستونيا عن تعازيها لأسر أفراد قوة الأمم المتحدة لمراقبة فض الاشتباك (UNDOF) الذين قضوا جراء الهجوم الذي استهدف القوة في سوريا، مؤكدة التزامها بجهود الأمم المتحدة لحفظ السلام.",
-          "link": "https://sana.sy/politics/2667214/",
-          "publishedAt": "2026-12-16T23:09:13.000Z",
-          "files": [
-            "israel",
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "ليبيا تدين الاستهداف الإسرائيلي لموقع قوة الأندوف في سوريا",
-          "excerpt": "أدانت وزارة الخارجية والتعاون الدولي في حكومة الوحدة الوطنية الليبية استهداف قوات الاحتلال الإسرائيلي موقعاً تابعاً ‏لقوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) بالقرب من جبل الشيخ جنوب سوريا، والذي أسفر عن مقتل وإصابة ‏عدد من جنود قوات ",
-          "link": "https://sana.sy/politics/2667180/",
-          "publishedAt": "2026-12-16T21:39:18.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "علبي: استهداف الأندوف يثبت زيف ادعاءات إسرائيل.. وجلسة لمجلس الأمن غداً",
-          "excerpt": "أكد مندوب سوريا الدائم لدى الأمم المتحدة إبراهيم علبي أن استهداف قوات الاحتلال الإسرائيلي موقعاً لقوة الأمم المتحدة لمراقبة فض ‏الاشتباك (أندوف) قرب جبل الشيخ اليوم يمثل خرقاً لاتفاق فض الاشتباك لعام 1974 ونتيجة لسياسات الحكومة الإسرائيلية ",
-          "link": "https://sana.sy/politics/2667140/",
-          "publishedAt": "2026-12-16T21:11:57.000Z",
-          "files": [
-            "israel",
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "الأردن يجدد رفضه للاعتداءات الإسرائيلية على سوريا ويدعو لحماية قوات الأندوف",
-          "excerpt": "أدان الأردن الاستهداف الإسرائيلي لموقع تابع لقوة الأمم المتحدة لمراقبة فض الاشتباك \"الأندوف\" قرب جبل الشيخ جنوب سوريا، ‏مؤكداً ضرورة وقف الانتهاكات الإسرائيلية للأراضي السورية واحترام سيادتها ووحدة أراضيها.‏",
-          "link": "https://sana.sy/politics/2667131/",
-          "publishedAt": "2026-12-16T21:03:15.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "مسؤول أممي يعزي بضحايا الاستهداف الإسرائيلي لقوات &#8220;أندوف&#8221; في سوريا",
-          "excerpt": "أعرب وكيل الأمين العام للأمم المتحدة لعمليات السلام جان بيير لاكروا عن تعازيه لأسر جنود حفظ السلام النيباليين الذين قتلوا اليوم، إثر استهداف قوات الاحتلال الإسرائيلي موقعاً تابعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) في سوريا.",
-          "link": "https://sana.sy/politics/2667094/",
-          "publishedAt": "2026-12-16T20:54:29.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "باكستان تدين الاستهداف الإسرائيلي لموقع أندوف في سوريا وتطالب بتحقيق شامل",
-          "excerpt": "أدانت باكستان بشدة الاستهداف الإسرائيلي لموقع تابع لقوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) في سوريا، وأسفر عن مقتل وإصابة عدد من قوات حفظ السلام، مطالبة بإجراء تحقيق فوري وشامل وشفاف ونزيه.",
-          "link": "https://sana.sy/politics/2667076/",
-          "publishedAt": "2026-12-16T20:23:47.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "غوتيريش: إسرائيل أقرت بمسؤوليتها عن قصف موقع أممي بسوريا",
-          "excerpt": "قال الأمين العام للأمم المتحدة أنطونيو غوتيريش، إن إسرائيل أقرت بمسؤوليتها عن قصف موقع تابع لقوات حفظ السلام الأممية في جبل الشيخ جنوبي سوريا، معربا عن حزنه",
-          "link": "https://www.syria.tv/%D8%BA%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D8%B4-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A3%D9%82%D8%B1%D8%AA-%D8%A8%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%AA%D9%87%D8%A7-%D8%B9%D9%86-%D9%82%D8%B5%D9%81-%D9%85%D9%88%D9%82%D8%B9-%D8%A3%D9%85%D9%85%D9%8A-%D8%A8%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-16T20:20:21.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "إدانات أممية ودولية لاستهداف الاحتلال الإسرائيلي قوات الأندوف جنوب سوريا",
-          "excerpt": "مشاريع طبية سورية جديدة لعام 2027 تشمل تطوير المشافي وحملة علاجية وجراحية بمشاركة أطباء مغتربين",
-          "link": "https://sana.sy/syria-and-the-world/2667066/",
-          "publishedAt": "2026-12-16T20:17:49.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "كوردوني يدين استهداف إسرائيل لقوات الأندوف في سوريا",
-          "excerpt": "أدان نائب المبعوث الخاص للأمين العام للأمم المتحدة إلى سوريا كلاوديو كوردوني، بشدة، استهداف إسرائيل لقوة الأمم المتحدة لمراقبة ‏فض الاشتباك (الأندوف) جنوبي سوريا، ما أسفر عن مقتل وإصابة عدد منهم.‏",
-          "link": "https://sana.sy/politics/2667070/",
-          "publishedAt": "2026-12-16T20:12:26.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Israeli shelling kills four UNDOF personnel in southern Syria",
-          "excerpt": "QAMISHLI, Syria (North Press) – The death toll from Israeli artillery shelling targeting United Nations Disengagement Observer Force (UNDOF) personnel in the Mount Hermon area in southern Syria has risen to four. Israel’s Channel 13 reporte",
-          "link": "https://npasyria.com/en/144701/",
-          "publishedAt": "2026-12-16T19:48:12.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
         }
       ]
     },
     {
       "id": "other",
       "label": "بنود خارج الملفات المعرّفة",
-      "verification": "متنازع عليه — يحتاج تحققاً",
-      "contested": true,
-      "independentSources": 5,
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 3,
       "sources": [
         "Al-Monitor",
-        "سانا — قسم السياسة",
-        "تلفزيون سوريا",
         "Jerusalem Post — الشرق الأوسط",
         "North Press Agency (English)"
       ],
       "circles": [
         "الإعلام المتخصص",
-        "المصادر الرسمية السورية",
-        "الإعلام السوري المستقل",
-        "الملف الإسرائيلي والتركي"
+        "الملف الإسرائيلي والتركي",
+        "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 9 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 9,
+      "newItems": 1,
       "stale": false,
       "echoed": false,
-      "usItems": 4,
-      "score": 84,
+      "usItems": 3,
+      "score": 27,
       "items": [
         {
           "source": "Al-Monitor",
           "sourceId": "al-monitor",
           "circle": "الإعلام المتخصص",
-          "title": "Trump's Board of Peace signs agreement with Egypt to train new Gaza police force",
-          "excerpt": "<p>Dec 17 (Reuters) - US President Donald Trump's Board of Peace and the US-backed National Committee for the Administration of Gaza have signed an agreement with Egypt to train recruits for a new civilian police force in the Palestinian en",
-          "link": "https://www.al-monitor.com/originals/2026/12/trumps-board-peace-signs-agreement-egypt-train-new-gaza-police-force",
+          "title": "Trump's Board of Peace signs Egypt deal to train new Gaza police force",
+          "excerpt": "<p>By Nidal al-Mughrabi</p><p>Dec 17 (Reuters) - US President Donald Trump's Board of Peace and a US-backed Palestinian administration have signed an agreement with Egypt to train a new civilian police force for Gaza, the board said on Thur",
+          "link": "https://www.al-monitor.com/originals/2026/12/trumps-board-peace-signs-egypt-deal-train-new-gaza-police-force",
           "publishedAt": "2026-12-17T18:46:30.000Z",
           "files": [],
           "seenBefore": false,
           "us": true
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "فرنسا تدعو إلى احترام سيادة سوريا وتطالب بكشف ملابسات استهداف الأندوف",
-          "excerpt": "دعت فرنسا، اليوم الخميس، إلى احترام سيادة سوريا ووحدة أراضيها وفقاً لمبادئ ميثاق الأمم المتحدة، مؤكدة أن أي وجود عسكري في المنطقة الفاصلة بين القوات السورية والإسرائيلية، باستثناء قوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) يشكل انتهاكاً ",
-          "link": "https://sana.sy/politics/2667894/",
-          "publishedAt": "2026-12-17T17:55:19.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "متحدثاً باسم 75 دولة ومنظمة.. العلبي يطالب بتنفيذ اتفاق فض الاشتباك",
-          "excerpt": "استبق مندوب سوريا لدى الأمم المتحدة، إبراهيم العلبي جلسة لمجلس الأمن بشأن قوة \"أندوف\"، ببيان نيابة عن 75 دولة ومنظمة دولية",
-          "link": "https://www.syria.tv/%D9%85%D8%AA%D8%AD%D8%AF%D8%AB%D8%A7%D9%8B-%D8%A8%D8%A7%D8%B3%D9%85-75-%D8%AF%D9%88%D9%84%D8%A9-%D9%88%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D8%A8%D9%8A-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D9%81%D8%B6-%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83",
-          "publishedAt": "2026-12-17T17:31:29.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
         },
         {
           "source": "Al-Monitor",
@@ -639,7 +227,7 @@
           "link": "https://www.al-monitor.com/originals/2026/12/un-chief-strongly-condemns-killing-peacekeepers-syria",
           "publishedAt": "2026-12-17T16:30:23.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -651,67 +239,7 @@
           "link": "https://www.jpost.com/middle-east/article-918578",
           "publishedAt": "2026-12-17T15:49:13.000Z",
           "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "كندا تؤكد تضامنها مع سوريا ودعمها لقوة &#8220;الأندوف&#8221;",
-          "excerpt": "أكدت كندا، اليوم الخميس، تضامنها مع سوريا ودعمها لقوة الأمم المتحدة لمراقبة فض الاشتباك (الأندوف)، معربة عن أسفها لمقتل أربعة من أفراد الكتيبة النيبالية العاملة ضمن القوة وإصابة آخرين، جراء اعتداء إسرائيلي على موقع تابع لها قرب جبل الشيخ.",
-          "link": "https://sana.sy/syria-and-the-world/2667670/",
-          "publishedAt": "2026-12-17T14:28:08.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "سيناتور أميركية تدعو الاحتلال للانسحاب إلى حدود 1974 مع سوريا",
-          "excerpt": "دعت السيناتور الأميركية الديمقراطية جين شاهين الحكومة الإسرائيلية إلى إعطاء الأولوية للتوصل إلى اتفاق أمني مع سوريا، والانسحاب إلى حدود عام 1974، وذلك عقب",
-          "link": "https://www.syria.tv/%D8%B3%D9%8A%D9%86%D8%A7%D8%AA%D9%88%D8%B1-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%84%D9%84%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D8%A5%D9%84%D9%89-%D8%AD%D8%AF%D9%88%D8%AF-1974-%D9%85%D8%B9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-17T14:01:24.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "البرلمان العربي يدين استهداف الاحتلال موقعاً للأندوف جنوب سوريا",
-          "excerpt": "أدان البرلمان العربي استهداف قوات الاحتلال الإسرائيلي موقعاً تابعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك (الأندوف)، قرب جبل الشيخ جنوب سوريا، مؤكداً أن الاعتداء يشكل انتهاكاً لسيادة سوريا وتهديداً لأمن المنطقة واستقرارها.",
-          "link": "https://sana.sy/politics/2667546/",
-          "publishedAt": "2026-12-17T12:04:20.000Z",
-          "files": [],
           "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "القصة الكاملة: قصف قوة الأندوف في سوريا.. ماذا وراء رواية الاحتلال عن \"الخطأ\"؟",
-          "excerpt": "قتل جيش الاحتلال الإسرائيلي أربعة من عناصر \"الأندوف\" قرب جبل الشيخ، في اعتداء جديد تزامن مع استعداد مجلس الأمن للتصويت على تجديد ولاية القوة في سوريا.",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D9%82%D8%B5%D8%A9-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%82%D8%B5%D9%81-%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%88%D9%81-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%85%D8%A7%D8%B0%D8%A7-%D9%88%D8%B1%D8%A7%D8%A1-%D8%B1%D9%88%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%B9%D9%86-%D8%A7%D9%84%D8%AE%D8%B7%D8%A3%D8%9F",
-          "publishedAt": "2026-12-17T11:29:55.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "14 دولة تدين قصف قوات \"أندوف\" وتحرك سوري لمحاسبة الاحتلال دوليا",
-          "excerpt": "إدانات عربية ودولية متزايدة لقصف الاحتلال موقعاً لقوات \"أندوف\" جنوبي سوريا، ومطالبات بالتحقيق ومحاسبة المسؤولين ووقف الاعتداءات الإسرائيلية.",
-          "link": "https://www.syria.tv/14-%D8%AF%D9%88%D9%84%D8%A9-%D8%AA%D8%AF%D9%8A%D9%86-%D9%82%D8%B5%D9%81-%D9%82%D9%88%D8%A7%D8%AA-%D8%A3%D9%86%D8%AF%D9%88%D9%81-%D9%88%D8%AA%D8%AD%D8%B1%D9%83-%D8%B3%D9%88%D8%B1%D9%8A-%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%AF%D9%88%D9%84%D9%8A%D8%A7",
-          "publishedAt": "2026-12-17T11:08:06.000Z",
-          "files": [],
-          "seenBefore": false,
           "us": false
         },
         {
@@ -737,106 +265,45 @@
           "files": [],
           "seenBefore": true,
           "us": true
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "لاتفيا تدين استهداف قوات الأندوف في سوريا",
-          "excerpt": "أدانت بعثة لاتفيا لدى الأمم المتحدة الهجوم الإسرائيلي الذي استهدف قوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) في سوريا، ‏وأسفر عن مقتل وإصابة عدد من جنود حفظ السلام النيباليين.‏",
-          "link": "https://sana.sy/politics/2667153/",
-          "publishedAt": "2026-12-16T21:21:33.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "واشنطن تمدد مهمة توماس باراك مبعوثاً خاصاً إلى سوريا والعراق",
-          "excerpt": "مددت الولايات المتحدة مهمة سفيرها لدى تركيا، توماس باراك، بصفته مبعوثاً رئاسياً خاصاً إلى سوريا والعراق، لمدة 180 يوماً إضافياً.",
-          "link": "https://sana.sy/syria-and-the-world/2667135/",
-          "publishedAt": "2026-12-16T21:09:56.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": true
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "إدانات دولية لقصف الاحتلال موقعا لقوات أندوف في سوريا",
-          "excerpt": "توالت الإدانات الدولية لقصف موقع تابع لقوات الأمم المتحدة لحفظ السلام (أندوف) قرب جبل الشيخ جنوبي سوريا، والذي أسفر عن مقتل أربعة جنود نيباليين وإصابة 15 آخرين",
-          "link": "https://www.syria.tv/%D8%A5%D8%AF%D8%A7%D9%86%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%84%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%85%D9%88%D9%82%D8%B9%D8%A7-%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A3%D9%86%D8%AF%D9%88%D9%81-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-16T20:09:25.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "البرتغال تدعو لمحاسبة المسؤولين عن استهداف موقع للأندوف في سوريا",
-          "excerpt": "أعربت البرتغال عن أسفها لمقتل جنود نيباليين وإصابة آخرين في قوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) جنوبي سوريا جراء استهداف الاحتلال الإسرائيلي، مؤكدة ضرورة محاسبة المسؤولين عنه.",
-          "link": "https://sana.sy/politics/2667055/",
-          "publishedAt": "2026-12-16T19:46:58.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "14 عاما على \"مجزرة الميغ\".. مخيم اليرموك بين ذاكرة المأساة ومحاولات النهوض",
-          "excerpt": "قبل أربعة عشر عاماً، كان مسجد عبد القادر الحسيني في مخيم اليرموك جنوبي دمشق ملاذاً لعائلات فلسطينية وسورية هربت من القصف بحثاً عن الأمان، قبل أن يتحول في..",
-          "link": "https://www.syria.tv/14-%D8%B9%D8%A7%D9%85%D8%A7-%D8%B9%D9%84%D9%89-%D9%85%D8%AC%D8%B2%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D8%BA-%D9%85%D8%AE%D9%8A%D9%85-%D8%A7%D9%84%D9%8A%D8%B1%D9%85%D9%88%D9%83-%D8%A8%D9%8A%D9%86-%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%A3%D8%B3%D8%A7%D8%A9-%D9%88%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%87%D9%88%D8%B6",
-          "publishedAt": "2026-12-16T19:18:21.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "الممثل البريطاني إلى سوريا: يجب حماية قوات &#8220;أندوف&#8221; ونؤكد دعمنا لها",
-          "excerpt": "أعرب الممثل الخاص للمملكة المتحدة إلى سوريا، باري بيتش، عن حزنه إزاء التقارير التي أفادت بمقتل وإصابة أفراد من قوات حفظ ‏السلام التابعة للأمم المتحدة، إثر سقوط قذيفة إسرائيلية على موقع أممي في جنوب سوريا مساء اليوم الأربعاء.‏",
-          "link": "https://sana.sy/politics/2667015/",
-          "publishedAt": "2026-12-16T19:14:33.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
         }
       ]
     },
     {
       "id": "diplomacy",
       "label": "الحراك الدبلوماسي حول سوريا",
-      "verification": "مصدران مستقلان فأكثر",
+      "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
       "contested": false,
-      "independentSources": 4,
+      "independentSources": 2,
       "sources": [
-        "North Press Agency (English)",
-        "تلفزيون سوريا",
-        "سانا — قسم السياسة",
-        "UN Press — بيانات الأمم المتحدة ومجلس الأمن"
+        "UN Press — بيانات الأمم المتحدة ومجلس الأمن",
+        "North Press Agency (English)"
       ],
       "circles": [
-        "الإعلام السوري المستقل",
-        "المصادر الرسمية السورية",
-        "التقارير الرسمية الدورية"
+        "التقارير الرسمية الدورية",
+        "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 6 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 6,
+      "newItems": 1,
       "stale": false,
-      "echoed": false,
+      "echoed": true,
       "usItems": 0,
-      "score": 47,
+      "score": 13,
       "items": [
+        {
+          "source": "UN Press — بيانات الأمم المتحدة ومجلس الأمن",
+          "sourceId": "unpress",
+          "circle": "التقارير الرسمية الدورية",
+          "title": "Security Council Renews United Nations Disengagement Observer Force Mandate as Delegates Demand Accountability for Deaths of Four Nepali Peacekeepers",
+          "excerpt": "The Security Council today unanimously renewed the mandate of the United Nations Disengagement Observer Force (UNDOF) for six months amid condemnation of a 16 December Israeli artillery strike that killed four Nepali peacekeepers and injure",
+          "link": "https://press.un.org/en/2026/sc16545.doc.htm",
+          "publishedAt": "2026-12-17T19:25:54.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "North Press Agency (English)",
           "sourceId": "npasyria-en",
@@ -848,35 +315,7 @@
           "files": [
             "diplomacy"
           ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "ممثلو دول يشاركون سوريا وقفة في مجلس الأمن تنديداً بقصف \"أندوف\" | صور",
-          "excerpt": "شارك ممثلو عدد كبير من الدول، الخميس، مندوب سوريا الدائم لدى الأمم المتحدة، إبراهيم علبي، في وقفة دبلوماسية أمام قاعة مجلس الأمن الدولي في نيويورك..",
-          "link": "https://www.syria.tv/%D9%85%D9%85%D8%AB%D9%84%D9%88-%D8%AF%D9%88%D9%84-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83%D9%88%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%82%D9%81%D8%A9-%D9%81%D9%8A-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%AA%D9%86%D8%AF%D9%8A%D8%AF%D8%A7%D9%8B-%D8%A8%D9%82%D8%B5%D9%81-%D8%A3%D9%86%D8%AF%D9%88%D9%81-%D8%B5%D9%88%D8%B1",
-          "publishedAt": "2026-12-17T17:27:04.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "مجلس الأمن يمدد مهمة قوة (الأندوف) في سوريا لمدة 6 أشهر",
-          "excerpt": "اعتمد مجلس الأمن الدولي بالإجماع، اليوم الخميس، القرار 2842 القاضي بتجديد مهمة قوة الأمم المتحدة لمراقبة فض الاشتباك (الأندوف) في سوريا لمدة 6 أشهر حتى 30 حزيران 2027.",
-          "link": "https://sana.sy/politics/2667777/",
-          "publishedAt": "2026-12-17T17:04:56.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -888,202 +327,6 @@
           "link": "https://npasyria.com/en/144716/",
           "publishedAt": "2026-12-17T16:40:11.000Z",
           "files": [
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الشيباني يحصي انتهاكات الاحتلال.. ويحذّر من ارتداداتها على العالم",
-          "excerpt": "كشف وزير الخارجية والمغتربين، أسعد حسن الشيباني، أن سوريا وثّقت 5142 انتهاكاً إسرائيلياً داخل أراضيها منذ سقوط النظام المخلوع، بمعدل 7 انتهاكات يومياً.",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%B4%D9%8A%D8%A8%D8%A7%D9%86%D9%8A-%D9%8A%D8%AD%D8%B5%D9%8A-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D9%8A%D8%AD%D8%B0%D9%91%D8%B1-%D9%85%D9%86-%D8%A7%D8%B1%D8%AA%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA%D9%87%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85",
-          "publishedAt": "2026-12-17T16:13:58.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "بإجماع أعضائه.. مجلس الأمن يمدد تفويض قوات \"أندوف\" في سوريا",
-          "excerpt": "اعتمد مجلس الأمن الدولي، اليوم الخميس، بالإجماع مشروع قرار يقضي بتجديد ولاية قوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) في سوريا لمدة ستة أشهر إضافية..",
-          "link": "https://www.syria.tv/%D8%A8%D8%A5%D8%AC%D9%85%D8%A7%D8%B9-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A6%D9%87-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%8A%D9%85%D8%AF%D8%AF-%D8%AA%D9%81%D9%88%D9%8A%D8%B6-%D9%82%D9%88%D8%A7%D8%AA-%D8%A3%D9%86%D8%AF%D9%88%D9%81-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-17T15:41:34.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "الشيباني يبحث هاتفياً مع نظيره النيبالي تداعيات الاعتداء على موقع للأمن الأممي ‏جنوب سوريا",
-          "excerpt": "أجرى وزير الخارجية والمغتربين أسعد حسن الشيباني اليوم الخميس، اتصالاً هاتفياً مع ‏وزير خارجية جمهورية نيبال الديمقراطية الاتحادية شيشير خانال، وبحث معه ‏تداعيات الاعتداء الإسرائيلي الذي استهدف موقعاً لقوة الأمم المتحدة لمراقبة فض ‏الاشتباك ",
-          "link": "https://sana.sy/politics/2667615/",
-          "publishedAt": "2026-12-17T13:22:18.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "الشيباني وماينل ريزينغر يؤكدان تعزيز التعاون ودعم إعادة إعمار سوريا واحترام ‏سيادتها",
-          "excerpt": "أكد وزير الخارجية والمغتربين أسعد حسن الشيباني ووزيرة الخارجية والشؤون الأوروبية ‏النمساوية بياتي ماينل ريزينغر، أهمية تعزيز التعاون الثنائي ودعم إعادة الإعمار، كما ‏أدانا الاعتداءات الإسرائيلية على الأراضي السورية، مشددين على ضرورة احترام ",
-          "link": "https://sana.sy/politics/2667473/",
-          "publishedAt": "2026-12-17T10:41:20.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "UN Press — بيانات الأمم المتحدة ومجلس الأمن",
-          "sourceId": "unpress",
-          "circle": "التقارير الرسمية الدورية",
-          "title": "Press Conference by Secretary-General António Guterres at United Nations Headquarters",
-          "excerpt": "Before I start, I want to express my profound sorrow and my deep condolences to the families of the two Nepalese peacekeepers who were killed earlier this morning when their position in the Golan was struck by fire from the Israeli Defense ",
-          "link": "https://press.un.org/en/2026/sgsm23415.doc.htm",
-          "publishedAt": "2026-12-16T21:49:15.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "مباحثات سورية عراقية لمتابعة التعاون القضائي",
-          "excerpt": "وزير العدل السوري مظهر الويس، يجرب مباحثات رسمية في العاصمة العراقية بغداد، لبحث التعاون القضائي وأوضاع السجناء السوريين في العراق",
-          "link": "https://www.syria.tv/%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A6%D9%8A",
-          "publishedAt": "2026-12-16T20:49:47.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "الخارجية تؤكد تضامنها مع قوات حفظ السلام وحرمة المنشآت الأممية",
-          "excerpt": "أكدت وزارة الخارجية والمغتربين تضامن سوريا الكامل مع قوات حفظ السلام الأممية وتقديرها للجهود التي تبذلها في أداء مهامها، ‏مشددةً على ضرورة احترام حرمة المقار والمنشآت الأممية وضمان أمن وسلامة العاملين فيها، وفقاً لأحكام القانون الدولي وقرار",
-          "link": "https://sana.sy/politics/2667100/",
-          "publishedAt": "2026-12-16T20:45:57.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "turkey",
-      "label": "الملف التركي",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 2,
-      "sources": [
-        "تلفزيون سوريا",
-        "سانا — قسم السياسة"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل",
-        "المصادر الرسمية السورية"
-      ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 2,
-      "stale": false,
-      "echoed": false,
-      "usItems": 0,
-      "score": 23,
-      "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "كهرباء ريف دمشق تحدد مهلة 10 أيام لتركيب العدادات وإزالة التوصيلات العشوائية",
-          "excerpt": "أكد المكتب الإعلامي في مديرية كهرباء ريف دمشق صحة الوثيقة المتداولة، والمتعلقة بمطالبة المواطنين بتسوية أوضاع عدادات الكهرباء وتركيبها، وإزالة التوصيلات والكابل",
-          "link": "https://www.syria.tv/%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%B1%D9%8A%D9%81-%D8%AF%D9%85%D8%B4%D9%82-%D8%AA%D8%AD%D8%AF%D8%AF-%D9%85%D9%87%D9%84%D8%A9-10-%D8%A3%D9%8A%D8%A7%D9%85-%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%88%D8%A5%D8%B2%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B4%D9%88%D8%A7%D8%A6%D9%8A%D8%A9",
-          "publishedAt": "2026-12-17T16:29:28.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "بمشاركة 22 جامعة.. انطلاق المنتدى الأول للجامعات التركية والسورية في غازي عنتاب",
-          "excerpt": "انطلقت في غازي عنتاب أعمال المنتدى الأول للجامعات التركية والسورية، بتنظيم مشترك بين مجلس التعليم العالي التركي ووزارة التعليم العالي والبحث العلمي السورية",
-          "link": "https://www.syria.tv/%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-22-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%84%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%BA%D8%A7%D8%B2%D9%8A-%D8%B9%D9%86%D8%AA%D8%A7%D8%A8",
-          "publishedAt": "2026-12-17T14:02:59.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "تركيا: استهداف إسرائيل قوات &#8220;الأندوف&#8221; في سوريا أمراً بالغ الخطورة‏",
-          "excerpt": "أكد رئيس دائرة الاتصال بالرئاسة التركية، برهان الدين دوران، أن استهداف إسرائيل مقراً تابعاً ‏لقوة الأمم المتحدة لمراقبة فض الاشتباك",
-          "link": "https://sana.sy/syria-and-the-world/2667428/",
-          "publishedAt": "2026-12-17T09:36:28.000Z",
-          "files": [
-            "turkey",
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "تركيا تدين استهداف إسرائيل موقع قوات الأندوف قرب جبل الشيخ",
-          "excerpt": "أدانت وزارة الخارجية التركية استهداف إسرائيل موقعاً تابعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك (‏UNDOF‏) قرب جبل الشيخ في ‏جنوب سوريا، معتبرة أنه يشكل مثالاً جديداً على انتهاك إسرائيل القانون الدولي.‏",
-          "link": "https://sana.sy/politics/2667236/",
-          "publishedAt": "2026-12-16T23:38:20.000Z",
-          "files": [
-            "turkey",
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "السفير التركي بدمشق يدين استهداف إسرائيل قوة الأمم المتحدة لمراقبة فض الاشتباك",
-          "excerpt": "أدان السفير التركي لدى سوريا، نوح يلماز، اليوم الأربعاء، استهداف الاحتلال الإسرائيلي قوة الأمم المتحدة لمراقبة فض الاشتباك (UNDOF)، معرباً عن حزنه لوفاة جنود أمميين وإصابة آخرين في الهجوم.",
-          "link": "https://sana.sy/politics/2667092/",
-          "publishedAt": "2026-12-16T20:36:21.000Z",
-          "files": [
-            "turkey",
-            "israel",
             "diplomacy"
           ],
           "seenBefore": true,
@@ -1098,10 +341,10 @@
       "contested": false,
       "independentSources": 1,
       "sources": [
-        "تلفزيون سوريا"
+        "Jerusalem Post — الشرق الأوسط"
       ],
       "circles": [
-        "الإعلام السوري المستقل"
+        "الملف الإسرائيلي والتركي"
       ],
       "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
@@ -1112,13 +355,13 @@
       "score": 8,
       "items": [
         {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "جيش الاحتلال يوقف القصف المدفعي على سوريا ولبنان بعد استهداف موقع أممي",
-          "excerpt": "الاحتلال الإسرائيلي يعلق القصف المدفعي على الجبهتين السورية واللبنانية عقب مقتل جنود أمميين بقصف جنوبي سوريا",
-          "link": "https://www.syria.tv/%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D9%85%D8%AF%D9%81%D8%B9%D9%8A-%D8%B9%D9%84%D9%89-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D9%88%D9%82%D8%B9-%D8%A3%D9%85%D9%85%D9%8A",
-          "publishedAt": "2026-12-17T10:41:45.000Z",
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "France submits UN draft resolution seeking four-month extension of UNIFIL presence in Lebanon",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751372' alt=' A member of the United Nations Interim Force in Lebanon (UNIFIL) stands guard in Shebaa, southern Lebanon",
+          "link": "https://www.jpost.com/middle-east/article-918611",
+          "publishedAt": "2026-12-17T22:20:17.000Z",
           "files": [
             "lebanon"
           ],
@@ -1139,7 +382,7 @@
       "circles": [
         "الملف الإسرائيلي والتركي"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-17 14:25",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-17 19:11",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
