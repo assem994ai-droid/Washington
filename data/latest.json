@@ -1,39 +1,75 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-18T19:08:25.208Z",
+    "generatedAt": "2026-12-18T22:43:27.749Z",
     "windowHours": 24,
-    "from": "2026-12-17T19:08:25.208Z",
-    "to": "2026-12-18T19:08:25.208Z"
+    "from": "2026-12-17T22:43:27.749Z",
+    "to": "2026-12-18T22:43:27.749Z"
   },
   "counts": {
-    "total": 46,
+    "total": 40,
     "byCircle": {
-      "المصادر الرسمية السورية": 11,
-      "الإعلام الدولي": 3,
-      "الكونغرس والتوازن السياسي الأمريكي": 1,
-      "التقارير الرسمية الدورية": 2,
-      "الإعلام السوري المستقل": 23,
-      "الملف التركي": 1,
       "الإعلام المتخصص": 2,
       "الملف الإسرائيلي والتركي": 2,
+      "الإعلام الدولي": 3,
+      "الإعلام السوري المستقل": 23,
+      "المصادر الرسمية السورية": 6,
+      "الكونغرس والتوازن السياسي الأمريكي": 1,
+      "التقارير الرسمية الدورية": 1,
+      "الملف التركي": 1,
       "الملف الإسرائيلي": 1
     },
     "bySource": {
-      "سانا — قسم السياسة": 11,
+      "Al-Monitor": 1,
+      "Jerusalem Post — الشرق الأوسط": 2,
       "Al Jazeera English": 3,
-      "The Hill — الكونغرس والسياسة الأمريكية": 1,
-      "UN Press — بيانات الأمم المتحدة ومجلس الأمن": 2,
       "تلفزيون سوريا": 18,
+      "سانا — قسم السياسة": 6,
+      "The Hill — الكونغرس والسياسة الأمريكية": 1,
+      "UN Press — بيانات الأمم المتحدة ومجلس الأمن": 1,
       "Turkish Minute": 1,
       "North Press Agency (English)": 5,
-      "Al-Monitor": 1,
       "The National": 1,
-      "Jerusalem Post — الشرق الأوسط": 2,
       "Ynet News (English)": 1
     }
   },
   "errors": [],
   "items": [
+    {
+      "source": "Al-Monitor",
+      "sourceId": "al-monitor",
+      "circle": "الإعلام المتخصص",
+      "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+      "excerpt": "<p>Israeli troops will not withdraw from Gaza for a \"very long time\" as more than three years of war, in which thousands have died, have yet to defeat Hamas, new Prime Minister Gadi Eisenkot said Friday.</p> <p>Eisenkot, a former military c",
+      "link": "https://www.al-monitor.com/originals/2026/12/eisenkot-says-israel-wont-leave-gaza-foreseeable-future",
+      "publishedAt": "2026-12-18T21:30:25.000Z"
+    },
+    {
+      "source": "Jerusalem Post — الشرق الأوسط",
+      "sourceId": "jpost-me",
+      "circle": "الملف الإسرائيلي والتركي",
+      "title": "Inside the Israeli-backed militias working with Israel to rid Gaza of Hamas",
+      "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/748638' alt='A screenshot from a video showing an alleged new militia operating in the Gaza Strip. (photo credit: SECTION",
+      "link": "https://www.jpost.com/middle-east/article-918666",
+      "publishedAt": "2026-12-18T20:17:38.000Z"
+    },
+    {
+      "source": "Al Jazeera English",
+      "sourceId": "aljazeera-en",
+      "circle": "الإعلام الدولي",
+      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+      "excerpt": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+      "publishedAt": "2026-12-18T20:06:49.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "عقب مقتل 4 جنود أمميين في سوريا.. إسرائيل تفرض قيودا على القصف المدفعي",
+      "excerpt": "أصدر رئيس أركان جيش الاحتلال الإسرائيلي، إيال زامير، قراراً بوقف استخدام المدفعية وقذائف الهاون في القصف الذي لا يستهدف أهدافاً عملياتية ضد \"عدو مؤكد\"، على جميع",
+      "link": "https://www.syria.tv/%D8%B9%D9%82%D8%A8-%D9%85%D9%82%D8%AA%D9%84-4-%D8%AC%D9%86%D9%88%D8%AF-%D8%A3%D9%85%D9%85%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D9%81%D8%B1%D8%B6-%D9%82%D9%8A%D9%88%D8%AF%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D9%85%D8%AF%D9%81%D8%B9%D9%8A",
+      "publishedAt": "2026-12-18T19:51:07.000Z"
+    },
     {
       "source": "سانا — قسم السياسة",
       "sourceId": "sana-ar",
@@ -161,15 +197,6 @@
       "publishedAt": "2026-12-18T14:37:45.000Z"
     },
     {
-      "source": "Al Jazeera English",
-      "sourceId": "aljazeera-en",
-      "circle": "الإعلام الدولي",
-      "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
-      "excerpt": "Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions.",
-      "link": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
-      "publishedAt": "2026-12-18T13:45:57.000Z"
-    },
-    {
       "source": "North Press Agency (English)",
       "sourceId": "npasyria-en",
       "circle": "الإعلام السوري المستقل",
@@ -278,15 +305,6 @@
       "publishedAt": "2026-12-18T07:06:25.000Z"
     },
     {
-      "source": "Al-Monitor",
-      "sourceId": "al-monitor",
-      "circle": "الإعلام المتخصص",
-      "title": "Nepal minister to visit Syria, Israel amid protests over peacekeeper deaths",
-      "excerpt": "<p>By Gopal Sharma</p><p>KATHMANDU, Dec 18 (Reuters) - Nepal said on Friday its foreign minister would visit Syria and Israel for talks, as dozens protested outside the Israeli embassy in Kathmandu after an Israeli artillery strike killed f",
-      "link": "https://www.al-monitor.com/originals/2026/12/nepal-minister-visit-syria-israel-amid-protests-over-peacekeeper-deaths",
-      "publishedAt": "2026-12-18T06:46:30.000Z"
-    },
-    {
       "source": "The National",
       "sourceId": "the-national",
       "circle": "الإعلام المتخصص",
@@ -375,78 +393,6 @@
       "excerpt": "انطلقت أمس الخميس، أعمال المنتدى الأول للجامعات السورية والتركية في ولاية غازي عنتاب التركية، بمشاركة ممثلين عن 22 جامعة، منها 13 جامعة تركية و9 جامعات سورية، ب",
       "link": "https://www.syria.tv/%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A%D9%86",
       "publishedAt": "2026-12-17T22:57:02.000Z"
-    },
-    {
-      "source": "Jerusalem Post — الشرق الأوسط",
-      "sourceId": "jpost-me",
-      "circle": "الملف الإسرائيلي والتركي",
-      "title": "France submits UN draft resolution seeking four-month extension of UNIFIL presence in Lebanon",
-      "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751372' alt=' A member of the United Nations Interim Force in Lebanon (UNIFIL) stands guard in Shebaa, southern Lebanon",
-      "link": "https://www.jpost.com/middle-east/article-918611",
-      "publishedAt": "2026-12-17T22:20:17.000Z"
-    },
-    {
-      "source": "سانا — قسم السياسة",
-      "sourceId": "sana-ar",
-      "circle": "المصادر الرسمية السورية",
-      "title": "سويسرا تعزي بضحايا استهداف &#8220;الأندوف&#8221; وتؤكد ضرورة حماية قوات حفظ السلام",
-      "excerpt": "أكدت سويسرا ضرورة حماية قوات حفظ السلام التابعة للأمم المتحدة وعدم استهدافها تحت أي ‏ظرف، معربة عن تعازيها لعائلات الجنود الذين قُتلوا في استهداف موقع تابع لقوة الأمم المتحدة ‏لمراقبة فض الاشتباك \"الأندوف\" في سوريا.‏",
-      "link": "https://sana.sy/politics/2668111/",
-      "publishedAt": "2026-12-17T20:24:37.000Z"
-    },
-    {
-      "source": "سانا — قسم السياسة",
-      "sourceId": "sana-ar",
-      "circle": "المصادر الرسمية السورية",
-      "title": "رابطة العالم الإسلامي تدين الاستهداف الإسرائيلي لموقع &#8220;الأندوف&#8221; جنوب سوريا",
-      "excerpt": "أدانَت رابطة العالم الإسلامي بشدة، اليوم الخميس، استهداف قوات الاحتلال ‏الإسرائيلي موقعاً ‏تابعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك \"الأندوف\" قرب جبل ‏الشيخ جنوب سوريا.‏",
-      "link": "https://sana.sy/politics/2668107/",
-      "publishedAt": "2026-12-17T20:16:31.000Z"
-    },
-    {
-      "source": "سانا — قسم السياسة",
-      "sourceId": "sana-ar",
-      "circle": "المصادر الرسمية السورية",
-      "title": "الشيباني يشكر الدول التي أدانت الاعتداء الإسرائيلي على قوات الأندوف",
-      "excerpt": "أعرب وزير الخارجية والمغتربين أسعد حسن الشيباني عن شكره وتقديره للدول التي أدانت الاعتداء الإسرائيلي الأخير على موقع تابع لقوة الأمم المتحدة لمراقبة فض الاشتباك (الأندوف) جنوبي سوريا، مثمناً مواقفها الداعمة لسلامة القوات الأممية واحترام الق",
-      "link": "https://sana.sy/politics/2668088/",
-      "publishedAt": "2026-12-17T20:07:06.000Z"
-    },
-    {
-      "source": "UN Press — بيانات الأمم المتحدة ومجلس الأمن",
-      "sourceId": "unpress",
-      "circle": "التقارير الرسمية الدورية",
-      "title": "Secretary-General Strongly Condemns Incident in Golan Killing Four Nepali Peacekeepers",
-      "excerpt": "The following statement was issued today by the Spokesman for UN Secretary-General António Guterres:",
-      "link": "https://press.un.org/en/2026/sgsm23417.doc.htm",
-      "publishedAt": "2026-12-17T20:02:26.000Z"
-    },
-    {
-      "source": "سانا — قسم السياسة",
-      "sourceId": "sana-ar",
-      "circle": "المصادر الرسمية السورية",
-      "title": "اليمن يدين الاستهداف الإسرائيلي لموقع &#8220;الأندوف&#8221; ويؤكد تضامنه مع سوريا",
-      "excerpt": "أدان اليمن استهداف قوات الاحتلال الإسرائيلي لموقع تابع لقوة الأمم المتحدة لمراقبة فض ‏الاشتباك \"الأندوف\" قرب جبل الشيخ جنوب سوريا، مؤكداً تضامنه مع سوريا ودعمه لسيادتها ‏ووحدة أراضيها.‏",
-      "link": "https://sana.sy/politics/2668029/",
-      "publishedAt": "2026-12-17T19:23:21.000Z"
-    },
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "circle": "الإعلام السوري المستقل",
-      "title": "المركز العربي: سياسة آيزنكوت تجاه سوريا بين استمرارية الاحتلال وفرص التسوية",
-      "excerpt": "ورقة للمركز العربي لدراسات سورية المعاصرة تناقش سياسة حكومة آيزنكوت تجاه سوريا وخلاف مرجعية 1974، وترجّح إدارة النزاع وتكريس الوضع القائم على المدى القريب",
-      "link": "https://www.syria.tv/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D8%AC%D8%A7%D9%87-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A8%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D8%A9",
-      "publishedAt": "2026-12-17T19:17:38.000Z"
-    },
-    {
-      "source": "سانا — قسم السياسة",
-      "sourceId": "sana-ar",
-      "circle": "المصادر الرسمية السورية",
-      "title": "إيطاليا تؤكد دعمها لعمل قوة «الأندوف» ودورها في حفظ الاستقرار بالمنطقة",
-      "excerpt": "أكدت إيطاليا دعمها القوي للدور المحوري الذي تؤديه قوة الأمم المتحدة لمراقبة فض الاشتباك «الأندوف» في الحفاظ على الاستقرار في المنطقة، مشددة على أهمية استمرار عملها وضمان سلامة أفرادها، وذلك عقب الاستهداف الإسرائيلي لموقع تابع لها قرب جبل ال",
-      "link": "https://sana.sy/politics/2668009/",
-      "publishedAt": "2026-12-17T19:11:40.000Z"
     }
   ]
 }
