@@ -1,28 +1,28 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-18T01:54:21.650Z",
+    "generatedAt": "2026-12-18T07:39:52.105Z",
     "windowHours": 24,
-    "from": "2026-12-17T01:54:21.650Z",
-    "to": "2026-12-18T01:54:21.650Z"
+    "from": "2026-12-17T07:39:52.105Z",
+    "to": "2026-12-18T07:39:52.105Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 65,
+    "items": 71,
     "files": 7,
-    "withNew": 4,
-    "stale": 3,
+    "withNew": 2,
+    "stale": 5,
     "contested": 2,
-    "echoed": 2,
+    "echoed": 1,
     "americanItems": 5,
-    "archiveCycles": 1467
+    "archiveCycles": 1468
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
     "الكونغرس والتوازن السياسي الأمريكي",
     "مراكز الفكر",
-    "الملف التركي",
-    "الملف الإسرائيلي"
+    "الإعلام الدولي",
+    "الملف التركي"
   ],
   "errors": [],
   "files": [
@@ -33,31 +33,87 @@
       "contested": true,
       "independentSources": 8,
       "sources": [
-        "تلفزيون سوريا",
-        "Al Jazeera English",
+        "Al-Monitor",
+        "The National",
         "سانا — قسم السياسة",
+        "تلفزيون سوريا",
+        "Ynet News (English)",
         "UN Press — بيانات الأمم المتحدة ومجلس الأمن",
         "Middle East Eye",
-        "North Press Agency (English)",
-        "The National",
-        "Jerusalem Post — الشرق الأوسط"
+        "North Press Agency (English)"
       ],
       "circles": [
-        "الإعلام السوري المستقل",
-        "الإعلام الدولي",
-        "المصادر الرسمية السورية",
-        "التقارير الرسمية الدورية",
         "الإعلام المتخصص",
-        "الملف الإسرائيلي والتركي"
+        "المصادر الرسمية السورية",
+        "الإعلام السوري المستقل",
+        "الملف الإسرائيلي",
+        "التقارير الرسمية الدورية"
       ],
-      "history": "تطوّر جديد — 6 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 9 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 6,
+      "newItems": 9,
       "stale": false,
-      "echoed": true,
-      "usItems": 2,
-      "score": 93,
+      "echoed": false,
+      "usItems": 4,
+      "score": 114,
       "items": [
+        {
+          "source": "Al-Monitor",
+          "sourceId": "al-monitor",
+          "circle": "الإعلام المتخصص",
+          "title": "Nepalis protest at Israeli embassy against strike that killed peacekeepers",
+          "excerpt": "<p>By Gopal Sharma</p><p>KATHMANDU, Dec 18 (Reuters) - Dozens of Nepalis protested outside the embassy of Israel in Kathmandu on Friday, two days after an Israeli artillery strike killed four nationals of the Himalayan nation who were worki",
+          "link": "https://www.al-monitor.com/originals/2026/12/nepalis-protest-israeli-embassy-against-strike-killed-peacekeepers",
+          "publishedAt": "2026-12-18T06:46:30.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "The National",
+          "sourceId": "the-national",
+          "circle": "الإعلام المتخصص",
+          "title": "Iraqi forces take Jurf Al Sakhar, Israel's Lapid visits Abu Dhabi and peacekeeping extended in Golan Heights",
+          "excerpt": "In today's episode of Trending Middle East, Iraqi government forces have taken control of Jurf Al Sakhar, ending more than a decade of control by the Iran-backed militia Kataib Hezbollah.Sheikh Abdullah bin Zayed, Deputy Prime Minister and ",
+          "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/18/iraqi-forces-take-jurf-al-sakhar-israels-lapid-visits-abu-dhabi-and-peacekeeping-extended-in-golan-heights/",
+          "publishedAt": "2026-12-18T05:34:14.000Z",
+          "files": [
+            "israel",
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "إندونيسيا تدين القصف الإسرائيلي لموقع &#8220;الأندوف&#8221; وتدعو لاحترام سيادة سوريا",
+          "excerpt": "أدانت الحكومة الإندونيسية قصف قوات الاحتلال الإسرائيلي موقعاً تابعاً لقوة الأمم المتحدة ‏لمراقبة فض الاشتباك \"الأندوف\" قرب جبل الشيخ جنوب سوريا، داعيةً إلى احترام سيادة سوريا ‏وسلامة أراضيها والتنفيذ الكامل لاتفاقية فض الاشتباك لعام 1974.‏",
+          "link": "https://sana.sy/politics/2668296/",
+          "publishedAt": "2026-12-18T05:02:40.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "انهيار السياسة والدعاية الإسرائيلية جنوبي سوريا الجديدة",
+          "excerpt": "رغم الفشل العملياتي وعلامات الاستفهام التي رافقته، إلا أن المحاولة الأخيرة لتنفيذ عملية ضد جيش الاحتلال في حوض اليرموك بريف درعا الغربي، على تخوم الجولان المحتل",
+          "link": "https://www.syria.tv/%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+          "publishedAt": "2026-12-18T03:41:16.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -69,19 +125,20 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
-          "source": "Al Jazeera English",
-          "sourceId": "aljazeera-en",
-          "circle": "الإعلام الدولي",
-          "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-          "excerpt": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
-          "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-          "publishedAt": "2026-12-17T20:39:15.000Z",
+          "source": "Ynet News (English)",
+          "sourceId": "ynet-en",
+          "circle": "الملف الإسرائيلي",
+          "title": "Nepal’s foreign minister to visit Israel as anger mounts over killing of UN peacekeepers",
+          "excerpt": "Kathmandu demands an independent investigation after four Nepalese UN peacekeepers were killed by Israeli artillery fire in Syria; protesters rally against Israel as Russia and France call for an Israeli withdrawal from the buffer zone",
+          "link": "https://www.ynetnews.com/article/bjk9fefbme",
+          "publishedAt": "2026-12-17T23:52:43.000Z",
           "files": [
-            "israel"
+            "israel",
+            "diplomacy"
           ],
           "seenBefore": false,
           "us": false
@@ -97,7 +154,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -112,7 +169,7 @@
             "israel",
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -140,7 +197,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -154,7 +211,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -245,6 +302,20 @@
           "us": false
         },
         {
+          "source": "Ynet News (English)",
+          "sourceId": "ynet-en",
+          "circle": "الملف الإسرائيلي",
+          "title": "Syria condemns Israel over deaths of four UN peacekeepers, warns of global repercussions",
+          "excerpt": "Syrian foreign minister holds Israel fully responsible for the deaths of four Nepalese peacekeepers and accuses its forces of blocking rescue efforts; US envoy Tom Barrack praises Damascus’ restraint and urges continued de-escalation",
+          "link": "https://www.ynetnews.com/article/b1ldwy11117l",
+          "publishedAt": "2026-12-17T16:27:50.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": true
+        },
+        {
           "source": "The National",
           "sourceId": "the-national",
           "circle": "الإعلام المتخصص",
@@ -257,6 +328,21 @@
             "diplomacy"
           ],
           "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "Ynet News (English)",
+          "sourceId": "ynet-en",
+          "circle": "الملف الإسرائيلي",
+          "title": "Israel exposes massive Hamas terror network in West Bank directed from Israeli prisons",
+          "excerpt": "The investigation led to 25 arrests and 20 indictments, including that of Salama Qitawi, a Hamas leader freed in the 2025 hostage deal who allegedly maintained contact with Yahya Sinwar and Saleh al-Arouri as the group prepared for a major ",
+          "link": "https://www.ynetnews.com/article/b1pt8fwbqe",
+          "publishedAt": "2026-12-17T16:01:05.000Z",
+          "files": [
+            "israel",
+            "economy"
+          ],
+          "seenBefore": false,
           "us": false
         },
         {
@@ -286,6 +372,20 @@
           ],
           "seenBefore": true,
           "us": false
+        },
+        {
+          "source": "Ynet News (English)",
+          "sourceId": "ynet-en",
+          "circle": "الملف الإسرائيلي",
+          "title": "Trump's Gaza plan moves forward as Israel clears hundreds of Palestinian police recruits for training",
+          "excerpt": "The recruits will undergo a 10-week course in Egypt, with thousands more expected to follow; Eisenkot's government also seeks to accelerate the deployment of an international stabilization force tasked in part with disarming Hamas",
+          "link": "https://www.ynetnews.com/article/rkoj0v11w7g",
+          "publishedAt": "2026-12-17T14:23:52.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": true
         },
         {
           "source": "سانا — قسم السياسة",
@@ -356,6 +456,20 @@
           ],
           "seenBefore": true,
           "us": false
+        },
+        {
+          "source": "Ynet News (English)",
+          "sourceId": "ynet-en",
+          "circle": "الملف الإسرائيلي",
+          "title": "Netanyahu condemns protest violence as Arab leaders accuse him of fueling attacks",
+          "excerpt": "Opposition leader condemns violence without explicitly mentioning Arab victims and urges supporters to continue protesting; Arab lawmakers accuse him of incitement, while Public Security Minister Yair Golan vows zero tolerance for racist vi",
+          "link": "https://www.ynetnews.com/article/b1sqmr11wml",
+          "publishedAt": "2026-12-17T11:25:46.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": true
         },
         {
           "source": "The National",
@@ -440,76 +554,6 @@
           ],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "السعودية ترفض الانتهاكات الإسرائيلية في سوريا وتدعو لحماية البعثات الأممية",
-          "excerpt": "أدانت السعودية استمرار التوغلات والانتهاكات الإسرائيلية في الأراضي السورية، ‌‏وآخرها استهداف موقع لقوة الأمم المتحدة لمراقبة فض الاشتباك \"أندوف\" قرب جبل ‌‏الشيخ، مؤكدة رفضها القاطع لهذه الانتهاكات التي تمس سيادة سوريا وسلامة ‌‏أراضيها.‏",
-          "link": "https://sana.sy/politics/2667325/",
-          "publishedAt": "2026-12-17T07:16:57.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "رئيس وزراء النيبال يدين استهداف إسرائيل موقعاً للأندوف ويطالب بمحاسبة ‏المسؤولين",
-          "excerpt": "‏ أدان رئيس وزراء النيبال باليندرا شاه، اليوم الخميس، الضربة الإسرائيلية التي ‏استهدفت موقعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك \"أندوف\" قرب جبل الشيخ ‏جنوب سوريا، والتي أسفرت عن مقتل أربعة من جنود حفظ السلام النيباليين وإصابة آخرين من ",
-          "link": "https://sana.sy/politics/2667297/",
-          "publishedAt": "2026-12-17T06:46:21.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Syria, U.S. officials condemn Israeli strike on UN peacekeepers",
-          "excerpt": "QAMISHLI, Syria (North Press) – Syrian Foreign Minister Asaad al-Shaibani, U.S. Senator Jeanne Shaheen and U.S. Special Presidential Envoy Tom Barrack on Wednesday condemned or expressed concern over an Israeli artillery strike that hit a U",
-          "link": "https://npasyria.com/en/144706/",
-          "publishedAt": "2026-12-17T05:36:45.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": true
-        },
-        {
-          "source": "The National",
-          "sourceId": "the-national",
-          "circle": "الإعلام المتخصص",
-          "title": "Houthis attack Saudi power plant, Israel strikes UN base in Syria and Fifa delays Dubai awards event",
-          "excerpt": "Today on Trending Middle East, a Houthi attack on a power plant in Saudi Arabia's southern Jazan region has disrupted electricity supplies. No casualties were reported. Four Nepali UN peacekeepers were killed when an Israeli artillery shell",
-          "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/17/houthis-attack-saudi-power-plant-israel-strikes-un-base-in-syria-and-fifa-delays-dubai-awards-event/",
-          "publishedAt": "2026-12-17T05:36:30.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "Deadly accidental Israeli strike on UN peacekeepers in Syria prompts mounting calls for probe",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5442,w_8163/751208' alt='Nepal's Foreign Minister Shisir Khanal speaks during an interview with Reuters at the Embassy of Nepal in ",
-          "link": "https://www.jpost.com/middle-east/article-918480",
-          "publishedAt": "2026-12-17T05:23:11.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
         }
       ]
     },
@@ -518,28 +562,66 @@
       "label": "بنود خارج الملفات المعرّفة",
       "verification": "متنازع عليه — يحتاج تحققاً",
       "contested": true,
-      "independentSources": 5,
+      "independentSources": 6,
       "sources": [
-        "سانا — قسم السياسة",
+        "North Press Agency (English)",
         "تلفزيون سوريا",
+        "سانا — قسم السياسة",
+        "Ynet News (English)",
         "Al-Monitor",
-        "Jerusalem Post — الشرق الأوسط",
-        "North Press Agency (English)"
+        "Jerusalem Post — الشرق الأوسط"
       ],
       "circles": [
-        "المصادر الرسمية السورية",
         "الإعلام السوري المستقل",
+        "المصادر الرسمية السورية",
+        "الملف الإسرائيلي",
         "الإعلام المتخصص",
         "الملف الإسرائيلي والتركي"
       ],
-      "history": "تطوّر جديد — 3 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 5 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 3,
+      "newItems": 5,
       "stale": false,
       "echoed": false,
-      "usItems": 3,
-      "score": 54,
+      "usItems": 1,
+      "score": 62,
       "items": [
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Germany reviews asylum status of single Arab-Sunni Syrian men",
+          "excerpt": "QAMISHLI, Syria (North Press) – Germany began reviewing the protection status of young, single Syrian Arab men who are able to work and support themselves, raising concerns over the future of thousands of Syrians who fled the country&#8217;",
+          "link": "https://npasyria.com/en/144728/",
+          "publishedAt": "2026-12-18T07:06:25.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "ديون إيران على سوريا.. التزامات سيادية أم \"ديون بغيضة\"؟",
+          "excerpt": "في عيد التحرير الثاني من كانون الأول 2026م، اختار الرئيس السوري أحمد الشرع جامع خالد بن الوليد في مدينة حمص ليؤم المصلين من هناك..",
+          "link": "https://www.syria.tv/%D8%AF%D9%8A%D9%88%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A3%D9%85-%D8%AF%D9%8A%D9%88%D9%86-%D8%A8%D8%BA%D9%8A%D8%B6%D8%A9%D8%9F",
+          "publishedAt": "2026-12-18T03:40:49.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "ترشيح محمد كتوب لجائزة &#8220;شخصية العام 2026&#8221; لجهوده في ملف الأسلحة الكيميائية بسوريا",
+          "excerpt": "رشحت جمعية \"الحد من التسلح\"، مندوب سوريا الدائم لدى منظمة حظر الأسلحة الكيميائية، ‏محمد كتوب، ضمن قائمة المرشحين لجائزة “شخصية العام في مجال الحد من التسلح 2026”، ‏تقديراً لجهوده في الكشف عن بقايا برنامج الأسلحة الكيميائية التابع للنظام الب",
+          "link": "https://sana.sy/syria-and-the-world/2668270/",
+          "publishedAt": "2026-12-18T03:19:53.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "سانا — قسم السياسة",
           "sourceId": "sana-ar",
@@ -549,7 +631,7 @@
           "link": "https://sana.sy/politics/2668111/",
           "publishedAt": "2026-12-17T20:24:37.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -561,7 +643,7 @@
           "link": "https://www.syria.tv/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D8%AC%D8%A7%D9%87-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A8%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D8%A9",
           "publishedAt": "2026-12-17T19:17:38.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -572,6 +654,18 @@
           "excerpt": "أكدت إيطاليا دعمها القوي للدور المحوري الذي تؤديه قوة الأمم المتحدة لمراقبة فض الاشتباك «الأندوف» في الحفاظ على الاستقرار في المنطقة، مشددة على أهمية استمرار عملها وضمان سلامة أفرادها، وذلك عقب الاستهداف الإسرائيلي لموقع تابع لها قرب جبل ال",
           "link": "https://sana.sy/politics/2668009/",
           "publishedAt": "2026-12-17T19:11:40.000Z",
+          "files": [],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "Ynet News (English)",
+          "sourceId": "ynet-en",
+          "circle": "الملف الإسرائيلي",
+          "title": "‘Something big is about to happen’: Hamas probe reveals cryptic warning weeks before October 7",
+          "excerpt": "New findings reveal correspondence between Hamas leaders and Salama Qitawi, a terrorist freed in the 2025 hostage deal; a previously undisclosed letter from Yahya Sinwar highlights the role he envisioned for Palestinian prisoners in escalat",
+          "link": "https://www.ynetnews.com/article/hkpgk2bzqe",
+          "publishedAt": "2026-12-17T18:56:36.000Z",
           "files": [],
           "seenBefore": false,
           "us": false
@@ -587,6 +681,18 @@
           "files": [],
           "seenBefore": true,
           "us": true
+        },
+        {
+          "source": "Ynet News (English)",
+          "sourceId": "ynet-en",
+          "circle": "الملف الإسرائيلي",
+          "title": "Firing miscalculations led to deadly strike on UN peacekeepers in Syria, IDF probe finds",
+          "excerpt": "A preliminary military investigation attributes the fatal strike to a combination of technical, environmental and human errors; four Nepalese peacekeepers were killed and eight wounded, with the IDF acknowledging an operational failure",
+          "link": "https://www.ynetnews.com/article/sk3sbsww7l",
+          "publishedAt": "2026-12-17T17:56:24.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
         },
         {
           "source": "سانا — قسم السياسة",
@@ -695,125 +801,6 @@
           "files": [],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "U.S. warns citizens in Middle East of Iranian, Houthi attack threats",
-          "excerpt": "QAMIHSLI, Syria (North Press) – The U.S. State Department on Wednesday urged Americans across the Middle East to exercise heightened vigilance amid growing threats of Iranian missile and drone attacks and hostilities by Iran-backed Houthi f",
-          "link": "https://npasyria.com/en/144712/",
-          "publishedAt": "2026-12-17T07:03:45.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": true
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "U.S. extends Barrack&#8217;s Syria, Iraq envoy role for 180 days",
-          "excerpt": "QAMISHLI, Syria (North Press) – U.S. President Donald Trump&#8217;s administration on Wednesday extended Ambassador Tom Barrack&#8217;s appointment as Special Presidential Envoy to Syria and Iraq for another 180 days, allowing him to contin",
-          "link": "https://npasyria.com/en/144709/",
-          "publishedAt": "2026-12-17T06:17:38.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": true
-        }
-      ]
-    },
-    {
-      "id": "turkey",
-      "label": "الملف التركي",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 2,
-      "sources": [
-        "تلفزيون سوريا",
-        "سانا — قسم السياسة"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل",
-        "المصادر الرسمية السورية"
-      ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 2,
-      "stale": false,
-      "echoed": false,
-      "usItems": 0,
-      "score": 23,
-      "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الدفاع السورية تعلن مشاركة طلاب ضباط بتدريبات عسكرية في قطر وتركيا وروسيا",
-          "excerpt": "تستعد وزارة الدفاع السورية لإيفاد مجموعة من الطلاب الضباط إلى تركيا وروسيا وقطر للمشاركة في دورات عسكرية، ضمن مساعيها لتطوير كفاءات الجيش وإعادة بناء مؤسساته، ب",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%B7%D9%84%D8%A7%D8%A8-%D8%B6%D8%A8%D8%A7%D8%B7-%D8%A8%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%82%D8%B7%D8%B1-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%88%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
-          "publishedAt": "2026-12-17T23:43:14.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "منتدى الجامعات السورية والتركية يبحث تعزيز التعاون الأكاديمي بين البلدين",
-          "excerpt": "انطلقت أمس الخميس، أعمال المنتدى الأول للجامعات السورية والتركية في ولاية غازي عنتاب التركية، بمشاركة ممثلين عن 22 جامعة، منها 13 جامعة تركية و9 جامعات سورية، ب",
-          "link": "https://www.syria.tv/%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A%D9%86",
-          "publishedAt": "2026-12-17T22:57:02.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "كهرباء ريف دمشق تحدد مهلة 10 أيام لتركيب العدادات وإزالة التوصيلات العشوائية",
-          "excerpt": "أكد المكتب الإعلامي في مديرية كهرباء ريف دمشق صحة الوثيقة المتداولة، والمتعلقة بمطالبة المواطنين بتسوية أوضاع عدادات الكهرباء وتركيبها، وإزالة التوصيلات والكابل",
-          "link": "https://www.syria.tv/%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%B1%D9%8A%D9%81-%D8%AF%D9%85%D8%B4%D9%82-%D8%AA%D8%AD%D8%AF%D8%AF-%D9%85%D9%87%D9%84%D8%A9-10-%D8%A3%D9%8A%D8%A7%D9%85-%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%88%D8%A5%D8%B2%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B4%D9%88%D8%A7%D8%A6%D9%8A%D8%A9",
-          "publishedAt": "2026-12-17T16:29:28.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "بمشاركة 22 جامعة.. انطلاق المنتدى الأول للجامعات التركية والسورية في غازي عنتاب",
-          "excerpt": "انطلقت في غازي عنتاب أعمال المنتدى الأول للجامعات التركية والسورية، بتنظيم مشترك بين مجلس التعليم العالي التركي ووزارة التعليم العالي والبحث العلمي السورية",
-          "link": "https://www.syria.tv/%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-22-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%84%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%BA%D8%A7%D8%B2%D9%8A-%D8%B9%D9%86%D8%AA%D8%A7%D8%A8",
-          "publishedAt": "2026-12-17T14:02:59.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "تركيا: استهداف إسرائيل قوات &#8220;الأندوف&#8221; في سوريا أمر بالغ الخطورة‏",
-          "excerpt": "أكد رئيس دائرة الاتصال بالرئاسة التركية، برهان الدين دوران، أن استهداف إسرائيل مقراً تابعاً ‏لقوة الأمم المتحدة لمراقبة فض الاشتباك",
-          "link": "https://sana.sy/syria-and-the-world/2667428/",
-          "publishedAt": "2026-12-17T09:36:28.000Z",
-          "files": [
-            "turkey",
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
         }
       ]
     },
@@ -834,7 +821,7 @@
         "الإعلام السوري المستقل",
         "المصادر الرسمية السورية"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-17 22:50",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-18 01:54",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
@@ -971,37 +958,96 @@
       ]
     },
     {
-      "id": "economy",
-      "label": "ملف الاقتصاد وإعادة الإعمار",
-      "verification": "مصدر واحد",
+      "id": "turkey",
+      "label": "الملف التركي",
+      "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 1,
+      "independentSources": 2,
       "sources": [
-        "Jerusalem Post — الشرق الأوسط"
+        "تلفزيون سوريا",
+        "سانا — قسم السياسة"
       ],
       "circles": [
-        "الملف الإسرائيلي والتركي"
+        "الإعلام السوري المستقل",
+        "المصادر الرسمية السورية"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-18 01:54",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 8,
+      "score": 10,
       "items": [
         {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "Alleged Hamas West Bank chief indicted for running terror network from prison, contact with Sinwar",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_538,w_960/751381' alt='Weapons, magazines, and ammunition seized during the investigation into Hamas's terrorist network in the Wes",
-          "link": "https://www.jpost.com/middle-east/article-918617",
-          "publishedAt": "2026-12-18T01:50:18.000Z",
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "الدفاع السورية تعلن مشاركة طلاب ضباط بتدريبات عسكرية في قطر وتركيا وروسيا",
+          "excerpt": "تستعد وزارة الدفاع السورية لإيفاد مجموعة من الطلاب الضباط إلى تركيا وروسيا وقطر للمشاركة في دورات عسكرية، ضمن مساعيها لتطوير كفاءات الجيش وإعادة بناء مؤسساته، ب",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%B7%D9%84%D8%A7%D8%A8-%D8%B6%D8%A8%D8%A7%D8%B7-%D8%A8%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%82%D8%B7%D8%B1-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%88%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
+          "publishedAt": "2026-12-17T23:43:14.000Z",
           "files": [
-            "economy"
+            "turkey"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "منتدى الجامعات السورية والتركية يبحث تعزيز التعاون الأكاديمي بين البلدين",
+          "excerpt": "انطلقت أمس الخميس، أعمال المنتدى الأول للجامعات السورية والتركية في ولاية غازي عنتاب التركية، بمشاركة ممثلين عن 22 جامعة، منها 13 جامعة تركية و9 جامعات سورية، ب",
+          "link": "https://www.syria.tv/%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A%D9%86",
+          "publishedAt": "2026-12-17T22:57:02.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "كهرباء ريف دمشق تحدد مهلة 10 أيام لتركيب العدادات وإزالة التوصيلات العشوائية",
+          "excerpt": "أكد المكتب الإعلامي في مديرية كهرباء ريف دمشق صحة الوثيقة المتداولة، والمتعلقة بمطالبة المواطنين بتسوية أوضاع عدادات الكهرباء وتركيبها، وإزالة التوصيلات والكابل",
+          "link": "https://www.syria.tv/%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%B1%D9%8A%D9%81-%D8%AF%D9%85%D8%B4%D9%82-%D8%AA%D8%AD%D8%AF%D8%AF-%D9%85%D9%87%D9%84%D8%A9-10-%D8%A3%D9%8A%D8%A7%D9%85-%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%88%D8%A5%D8%B2%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B4%D9%88%D8%A7%D8%A6%D9%8A%D8%A9",
+          "publishedAt": "2026-12-17T16:29:28.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "بمشاركة 22 جامعة.. انطلاق المنتدى الأول للجامعات التركية والسورية في غازي عنتاب",
+          "excerpt": "انطلقت في غازي عنتاب أعمال المنتدى الأول للجامعات التركية والسورية، بتنظيم مشترك بين مجلس التعليم العالي التركي ووزارة التعليم العالي والبحث العلمي السورية",
+          "link": "https://www.syria.tv/%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-22-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%84%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%BA%D8%A7%D8%B2%D9%8A-%D8%B9%D9%86%D8%AA%D8%A7%D8%A8",
+          "publishedAt": "2026-12-17T14:02:59.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "تركيا: استهداف إسرائيل قوات &#8220;الأندوف&#8221; في سوريا أمر بالغ الخطورة‏",
+          "excerpt": "أكد رئيس دائرة الاتصال بالرئاسة التركية، برهان الدين دوران، أن استهداف إسرائيل مقراً تابعاً ‏لقوة الأمم المتحدة لمراقبة فض الاشتباك",
+          "link": "https://sana.sy/syria-and-the-world/2667428/",
+          "publishedAt": "2026-12-17T09:36:28.000Z",
+          "files": [
+            "turkey",
+            "israel"
+          ],
+          "seenBefore": true,
           "us": false
         }
       ]
@@ -1020,7 +1066,7 @@
         "الملف الإسرائيلي والتركي",
         "الإعلام السوري المستقل"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-17 22:50",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-18 01:54",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
@@ -1070,7 +1116,7 @@
       "circles": [
         "الملف الإسرائيلي والتركي"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-17 22:50",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-18 01:54",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
@@ -1088,6 +1134,42 @@
           "publishedAt": "2026-12-17T11:20:16.000Z",
           "files": [
             "congress",
+            "economy"
+          ],
+          "seenBefore": true,
+          "us": false
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "label": "ملف الاقتصاد وإعادة الإعمار",
+      "verification": "مصدر واحد",
+      "contested": false,
+      "independentSources": 1,
+      "sources": [
+        "Jerusalem Post — الشرق الأوسط"
+      ],
+      "circles": [
+        "الملف الإسرائيلي والتركي"
+      ],
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-18 01:54",
+      "isFollowUp": true,
+      "newItems": 0,
+      "stale": true,
+      "echoed": false,
+      "usItems": 0,
+      "score": -1,
+      "items": [
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Alleged Hamas West Bank chief indicted for running terror network from prison, contact with Sinwar",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_538,w_960/751381' alt='Weapons, magazines, and ammunition seized during the investigation into Hamas's terrorist network in the Wes",
+          "link": "https://www.jpost.com/middle-east/article-918617",
+          "publishedAt": "2026-12-18T01:50:18.000Z",
+          "files": [
             "economy"
           ],
           "seenBefore": true,
