@@ -1,27 +1,27 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-20T14:06:40.534Z",
+    "generatedAt": "2026-12-20T18:16:25.526Z",
     "windowHours": 24,
-    "from": "2026-12-19T14:06:40.534Z",
-    "to": "2026-12-20T14:06:40.534Z"
+    "from": "2026-12-19T18:16:25.526Z",
+    "to": "2026-12-20T18:16:25.526Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 23,
+    "items": 16,
     "files": 4,
-    "withNew": 3,
-    "stale": 1,
+    "withNew": 1,
+    "stale": 3,
     "contested": 1,
     "echoed": 1,
     "americanItems": 1,
-    "archiveCycles": 1480
+    "archiveCycles": 1481
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
     "الكونغرس والتوازن السياسي الأمريكي",
     "مراكز الفكر",
-    "الإعلام الدولي",
+    "الإعلام المتخصص",
     "التقارير الرسمية الدورية",
     "الملف التركي",
     "الملف الإسرائيلي"
@@ -35,24 +35,38 @@
       "contested": false,
       "independentSources": 4,
       "sources": [
+        "Al Jazeera English",
         "تلفزيون سوريا",
         "North Press Agency (English)",
-        "Jerusalem Post — الشرق الأوسط",
-        "The National"
+        "Jerusalem Post — الشرق الأوسط"
       ],
       "circles": [
+        "الإعلام الدولي",
         "الإعلام السوري المستقل",
-        "الملف الإسرائيلي والتركي",
-        "الإعلام المتخصص"
+        "الملف الإسرائيلي والتركي"
       ],
-      "history": "تطوّر جديد — 5 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 5,
+      "newItems": 1,
       "stale": false,
       "echoed": false,
       "usItems": 1,
-      "score": 51,
+      "score": 32,
       "items": [
+        {
+          "source": "Al Jazeera English",
+          "sourceId": "aljazeera-en",
+          "circle": "الإعلام الدولي",
+          "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+          "excerpt": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+          "publishedAt": "2026-12-20T15:57:23.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -64,7 +78,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -79,7 +93,7 @@
             "israel",
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -94,7 +108,7 @@
             "israel",
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -108,7 +122,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         },
         {
@@ -123,7 +137,7 @@
             "israel",
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -168,133 +182,6 @@
           ],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Syria, Nepal call for UN probe into killing of peacekeepers by Israeli fire",
-          "excerpt": "QAMISHLI, Syria (North Press) – Syria and Nepal on Saturday called for an independent United Nations-led investigation into the killing of four Nepalese peacekeepers in Israeli artillery fire in southern Syria, as pressure mounts on Israel ",
-          "link": "https://npasyria.com/en/144784/",
-          "publishedAt": "2026-12-19T18:07:04.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "خاص| الأندوف تكشف تفاصيل جديدة حول القصف الإسرائيلي لموقعها جنوبي سوريا",
-          "excerpt": "كشفت أندوف لتلفزيون سوريا تفاصيل قصف موقع أممي في جبل الشيخ، الذي أسفر عن مقتل 4 من حفظة السلام النيباليين وإصابة 11 آخرين",
-          "link": "https://www.syria.tv/%D8%AE%D8%A7%D8%B5-%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%88%D9%81-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%84%D9%85%D9%88%D9%82%D8%B9%D9%87%D8%A7-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-19T16:36:50.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "المساعدات العسكرية والملف السوري.. ضغوط أميركية متزايدة على إسرائيل",
-          "excerpt": "تواجه إسرائيل مسارات متزامنة من الضغوط السياسية والدبلوماسية، في وقت تتكثف فيه الجهود الأميركية والإقليمية لدفعها نحو تفاهمات أمنية مع سوريا، بالتوازي مع تصاعد",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%84%D9%81-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D8%B6%D8%BA%D9%88%D8%B7-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%85%D8%AA%D8%B2%D8%A7%D9%8A%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
-          "publishedAt": "2026-12-19T15:36:27.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "The National",
-          "sourceId": "the-national",
-          "circle": "الإعلام المتخصص",
-          "title": "Syria offers to help Nepal seek justice for peacekeepers killed in Golan Heights",
-          "excerpt": "Syria will help Nepal to pursue justice for four peacekeepers killed in the Israel-occupied Golan Heights, Foreign Minister Asaad Al Shibani said after meeting his Nepalese counterpart in Damascus on Saturday.Syrian authorities “are ready t",
-          "link": "https://www.thenationalnews.com/news/mena/2026/12/19/syria-nepal-golan/",
-          "publishedAt": "2026-12-19T14:13:36.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "other",
-      "label": "بنود خارج الملفات المعرّفة",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 2,
-      "sources": [
-        "North Press Agency (English)",
-        "تلفزيون سوريا"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل"
-      ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
-      "echoed": false,
-      "usItems": 0,
-      "score": 14,
-      "items": [
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Poland reopens embassy in Damascus, eyes long-term partnership with Syria",
-          "excerpt": "DAMASCUS, Syria (North Press) – Poland officially reopened its embassy in Damascus on Sunday, marking a new step in diplomatic relations between the two countries, as Syria seeks stronger European partnerships following the second anniversa",
-          "link": "https://npasyria.com/en/144796/",
-          "publishedAt": "2026-12-20T11:47:33.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "بـ11 ميدالية.. سوريا تحرز المركز الثاني في التحدي العالمي العسكري للكيك بوكسينغ",
-          "excerpt": "منتخب الجيش السوري للكيك بوكسينغ يحصد 11 ميدالية في بطولة CISM بأنطاليا التركية ويحتل المركز الثاني",
-          "link": "https://www.syria.tv/%D8%A8%D9%8011-%D9%85%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B1%D8%B2-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%84%D9%84%D9%83%D9%8A%D9%83-%D8%A8%D9%88%D9%83%D8%B3%D9%8A%D9%86%D8%BA",
-          "publishedAt": "2026-12-19T19:11:57.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "One killed in explosion near checkpoint in Syria’s Daraa",
-          "excerpt": "QAMISHLI, Syria (North Press) – One person was killed in a motorcycle explosion near al-Allan checkpoint in western Daraa countryside on Saturday evening, on the road between Sahm al-Jawlan and al-Shajara towns. Preliminary information indi",
-          "link": "https://npasyria.com/en/144781/",
-          "publishedAt": "2026-12-19T16:36:35.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "مقتل شخص بانفجار دراجة نارية قرب حاجز العلان غربي درعا",
-          "excerpt": "قُتل شخص من جراء انفجار دراجة نارية يُرجّح أنها ملغمة قرب حاجز العلان، على الطريق الواصل بين سحم الجولان والشجرة بريف درعا الغربي",
-          "link": "https://www.syria.tv/%D9%85%D9%82%D8%AA%D9%84-%D8%B4%D8%AE%D8%B5-%D8%A8%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A7%D8%AC%D8%A9-%D9%86%D8%A7%D8%B1%D9%8A%D8%A9-%D9%82%D8%B1%D8%A8-%D8%AD%D8%A7%D8%AC%D8%B2-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%AF%D8%B1%D8%B9%D8%A7",
-          "publishedAt": "2026-12-19T14:12:23.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
         }
       ]
     },
@@ -312,13 +199,13 @@
         "الإعلام السوري المستقل",
         "المصادر الرسمية السورية"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-20 07:57",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-20 14:06",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
       "echoed": true,
       "usItems": 0,
-      "score": 14,
+      "score": 12,
       "items": [
         {
           "source": "تلفزيون سوريا",
@@ -375,32 +262,51 @@
           ],
           "seenBefore": true,
           "us": false
-        },
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "label": "بنود خارج الملفات المعرّفة",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 2,
+      "sources": [
+        "North Press Agency (English)",
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "الإعلام السوري المستقل"
+      ],
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-20 14:06",
+      "isFollowUp": true,
+      "newItems": 0,
+      "stale": true,
+      "echoed": false,
+      "usItems": 0,
+      "score": 3,
+      "items": [
         {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "سوريا وتركيا تبحثان تعزيز التعاون في مجال إدارة الكوارث والطوارئ",
-          "excerpt": "بحث القائم بأعمال السفارة السورية في أنقرة فادي القاسم مع رئيس إدارة الكوارث والطوارئ التركية (آفاد) أوندر بوزكورت، سبل تعزيز التعاون بين البلدين في مجال إدارة الكوارث، وتطوير قدرات الاستجابة لحالات الطوارئ.",
-          "link": "https://sana.sy/politics/2669562/",
-          "publishedAt": "2026-12-19T17:21:45.000Z",
-          "files": [
-            "turkey"
-          ],
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Poland reopens embassy in Damascus, eyes long-term partnership with Syria",
+          "excerpt": "DAMASCUS, Syria (North Press) – Poland officially reopened its embassy in Damascus on Sunday, marking a new step in diplomatic relations between the two countries, as Syria seeks stronger European partnerships following the second anniversa",
+          "link": "https://npasyria.com/en/144796/",
+          "publishedAt": "2026-12-20T11:47:33.000Z",
+          "files": [],
           "seenBefore": true,
           "us": false
         },
         {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "وفد من الداخلية السورية يزور تركيا لتعزيز التعاون الأمني بين البلدين",
-          "excerpt": "أجرى وفد من وزارة الداخلية السورية زيارةً رسميةً إلى المديرية العامة للأمن التابعة لوزارة الداخلية التركية في العاصمة أنقرة، وذلك في إطار تعزيز التعاون الأمني وتبادل الخبرات بين وزارتي الداخلية في البلدين.",
-          "link": "https://sana.sy/syria-and-the-world/2669441/",
-          "publishedAt": "2026-12-19T14:52:49.000Z",
-          "files": [
-            "turkey"
-          ],
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "بـ11 ميدالية.. سوريا تحرز المركز الثاني في التحدي العالمي العسكري للكيك بوكسينغ",
+          "excerpt": "منتخب الجيش السوري للكيك بوكسينغ يحصد 11 ميدالية في بطولة CISM بأنطاليا التركية ويحتل المركز الثاني",
+          "link": "https://www.syria.tv/%D8%A8%D9%8011-%D9%85%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B1%D8%B2-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%84%D9%84%D9%83%D9%8A%D9%83-%D8%A8%D9%88%D9%83%D8%B3%D9%8A%D9%86%D8%BA",
+          "publishedAt": "2026-12-19T19:11:57.000Z",
+          "files": [],
           "seenBefore": true,
           "us": false
         }
@@ -418,13 +324,13 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-20 14:06",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 8,
+      "score": -1,
       "items": [
         {
           "source": "تلفزيون سوريا",
@@ -437,7 +343,7 @@
           "files": [
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         }
       ]
