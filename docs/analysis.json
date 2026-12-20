@@ -1,20 +1,20 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-20T07:57:24.750Z",
+    "generatedAt": "2026-12-20T14:06:40.534Z",
     "windowHours": 24,
-    "from": "2026-12-19T07:57:24.750Z",
-    "to": "2026-12-20T07:57:24.750Z"
+    "from": "2026-12-19T14:06:40.534Z",
+    "to": "2026-12-20T14:06:40.534Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 33,
-    "files": 6,
-    "withNew": 2,
-    "stale": 4,
+    "items": 23,
+    "files": 4,
+    "withNew": 3,
+    "stale": 1,
     "contested": 1,
-    "echoed": 2,
-    "americanItems": 5,
-    "archiveCycles": 1479
+    "echoed": 1,
+    "americanItems": 1,
+    "archiveCycles": 1480
   },
   "emptyCircles": [
     "الكونغرس",
@@ -31,36 +31,93 @@
     {
       "id": "israel",
       "label": "الملف الإسرائيلي",
-      "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
+      "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 5,
+      "independentSources": 4,
       "sources": [
         "تلفزيون سوريا",
-        "Jerusalem Post — الشرق الأوسط",
         "North Press Agency (English)",
-        "The National",
-        "Al-Monitor"
+        "Jerusalem Post — الشرق الأوسط",
+        "The National"
       ],
       "circles": [
         "الإعلام السوري المستقل",
         "الملف الإسرائيلي والتركي",
         "الإعلام المتخصص"
       ],
-      "history": "تطوّر جديد — 4 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 5 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 4,
+      "newItems": 5,
       "stale": false,
-      "echoed": true,
+      "echoed": false,
       "usItems": 1,
-      "score": 52,
+      "score": 51,
       "items": [
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
           "circle": "الإعلام السوري المستقل",
-          "title": "عقب اعتداء الاحتلال.. وفد نيبالي يتوجّه إلى القنيطرة لزيارة مقر \"الأندوف\"",
+          "title": "توغلات جديدة للاحتلال الإسرائيلي وتحركات متزامنة في القنيطرة ودرعا",
+          "excerpt": "توغلت قوات الاحتلال الإسرائيلي، اليوم الأحد، في قرية أوفانيا بريف القنيطرة بعربات عسكرية وعناصر مشاة، بالتزامن مع توغل آخر في ريف درعا الغربي",
+          "link": "https://www.syria.tv/%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%88%D8%AA%D8%AD%D8%B1%D9%83%D8%A7%D8%AA-%D9%85%D8%AA%D8%B2%D8%A7%D9%85%D9%86%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%88%D8%AF%D8%B1%D8%B9%D8%A7",
+          "publishedAt": "2026-12-20T10:52:34.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Nepalese FM visits UNDOF facility after deadly Israeli strike in Syria&#8217;s Quneitra",
+          "excerpt": "QUNEITRA, Syria (North Press) – Nepalese Foreign Minister Shishir Khanal on Sunday arrived at the United Nations facility in Quneitra&#8217;s northern countryside, southern Syria, to visit those injured in an Israeli strike on a position be",
+          "link": "https://npasyria.com/en/144793/",
+          "publishedAt": "2026-12-20T09:29:46.000Z",
+          "files": [
+            "israel",
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Nepalese delegation heads to Syria&#8217;s Quneitra to visit UNDOF headquarters",
+          "excerpt": "The post Nepalese delegation heads to Syria&#8217;s Quneitra to visit UNDOF headquarters appeared first on North press agency.",
+          "link": "https://npasyria.com/en/144788/",
+          "publishedAt": "2026-12-20T08:49:24.000Z",
+          "files": [
+            "israel",
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "واشنطن تتحدث عن فرصة لاتفاق سلام بين إسرائيل وسوريا قبيل لقاء ترمب وآيزنكوت",
+          "excerpt": "تحدثت الولايات المتحدة عن وجود فرصة للتوصل إلى اتفاق سلام بين إسرائيل وسوريا، إلى جانب مساعٍ لتثبيت سلام دائم بين إسرائيل ولبنان، وذلك قبيل اللقاء المرتقب بين ا",
+          "link": "https://www.syria.tv/%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D9%81%D8%B1%D8%B5%D8%A9-%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%B3%D9%84%D8%A7%D9%85-%D8%A8%D9%8A%D9%86-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%82%D8%A8%D9%8A%D9%84-%D9%84%D9%82%D8%A7%D8%A1-%D8%AA%D8%B1%D9%85%D8%A8-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
+          "publishedAt": "2026-12-20T08:19:07.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "عقب عدوان الاحتلال.. وفد نيبالي يتوجّه إلى القنيطرة لزيارة مقر \"الأندوف\"",
           "excerpt": "أفاد مراسل تلفزيون سوريا بتوجه وفد نيبالي إلى القنيطرة لزيارة مقر قوات الأندوف عقب استهدافها بقصف مدفعي من قوات الاحتلال الإسرائيلي قرب جبل الشيخ",
-          "link": "https://www.syria.tv/%D8%B9%D9%82%D8%A8-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D9%81%D8%AF-%D9%86%D9%8A%D8%A8%D8%A7%D9%84%D9%8A-%D9%8A%D8%AA%D9%88%D8%AC%D9%91%D9%87-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%85%D9%82%D8%B1-%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%88%D9%81",
+          "link": "https://www.syria.tv/%D8%B9%D9%82%D8%A8-%D8%B9%D8%AF%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D9%81%D8%AF-%D9%86%D9%8A%D8%A8%D8%A7%D9%84%D9%8A-%D9%8A%D8%AA%D9%88%D8%AC%D9%91%D9%87-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%85%D9%82%D8%B1-%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%88%D9%81",
           "publishedAt": "2026-12-20T07:32:57.000Z",
           "files": [
             "israel",
@@ -80,7 +137,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -94,7 +151,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -167,32 +224,39 @@
           ],
           "seenBefore": true,
           "us": false
-        },
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "label": "بنود خارج الملفات المعرّفة",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 2,
+      "sources": [
+        "North Press Agency (English)",
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "الإعلام السوري المستقل"
+      ],
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 1,
+      "stale": false,
+      "echoed": false,
+      "usItems": 0,
+      "score": 14,
+      "items": [
         {
-          "source": "Al-Monitor",
-          "sourceId": "al-monitor",
-          "circle": "الإعلام المتخصص",
-          "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
-          "excerpt": "<p>By Mahmoud Hasano</p><p>DAMASCUS, Dec 19 (Reuters) - Syria and Nepal on Saturday called for an independent, United Nations-led probe into the killing of four Nepalese peacekeepers</p><p>in Israeli artillery fire on Wednesday in the buffe",
-          "link": "https://www.al-monitor.com/originals/2026/12/syria-nepal-push-independent-un-probe-israeli-fire-killed-four-peacekeepers",
-          "publishedAt": "2026-12-19T13:46:29.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "Al-Monitor",
-          "sourceId": "al-monitor",
-          "circle": "الإعلام المتخصص",
-          "title": "Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
-          "excerpt": "<p>Israeli forces killed 11 people in Gaza on Saturday, according to Palestinian authorities, while a senior Hamas official accused Israel's new Prime Minister Gadi Eisenkot of disregarding their ceasefire by signalling an ongoing military ",
-          "link": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire",
-          "publishedAt": "2026-12-19T13:30:25.000Z",
-          "files": [
-            "israel"
-          ],
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Poland reopens embassy in Damascus, eyes long-term partnership with Syria",
+          "excerpt": "DAMASCUS, Syria (North Press) – Poland officially reopened its embassy in Damascus on Sunday, marking a new step in diplomatic relations between the two countries, as Syria seeks stronger European partnerships following the second anniversa",
+          "link": "https://npasyria.com/en/144796/",
+          "publishedAt": "2026-12-20T11:47:33.000Z",
+          "files": [],
           "seenBefore": false,
           "us": false
         },
@@ -200,13 +264,23 @@
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
           "circle": "الإعلام السوري المستقل",
-          "title": "سوريا ونيبال تطالبان بتحقيق أممي ومحاسبة الاحتلال الإسرائيلي على استهداف \"أندوف\"",
-          "excerpt": "من دمشق، موقف سوري نيبالي مشترك إزاء استهداف قوات حفظ السلام جنوبي سوريا.. فما الانتهاكات الأربعة التي تحدث عنها الشيباني؟ وما مطالب البلدين بشأن التحقيق الدولي",
-          "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%86%D9%8A%D8%A8%D8%A7%D9%84-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D9%86-%D8%A8%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%A3%D9%85%D9%85%D9%8A-%D9%88%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A3%D9%86%D8%AF%D9%88%D9%81",
-          "publishedAt": "2026-12-19T13:02:00.000Z",
-          "files": [
-            "israel"
-          ],
+          "title": "بـ11 ميدالية.. سوريا تحرز المركز الثاني في التحدي العالمي العسكري للكيك بوكسينغ",
+          "excerpt": "منتخب الجيش السوري للكيك بوكسينغ يحصد 11 ميدالية في بطولة CISM بأنطاليا التركية ويحتل المركز الثاني",
+          "link": "https://www.syria.tv/%D8%A8%D9%8011-%D9%85%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B1%D8%B2-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%84%D9%84%D9%83%D9%8A%D9%83-%D8%A8%D9%88%D9%83%D8%B3%D9%8A%D9%86%D8%BA",
+          "publishedAt": "2026-12-19T19:11:57.000Z",
+          "files": [],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "One killed in explosion near checkpoint in Syria’s Daraa",
+          "excerpt": "QAMISHLI, Syria (North Press) – One person was killed in a motorcycle explosion near al-Allan checkpoint in western Daraa countryside on Saturday evening, on the road between Sahm al-Jawlan and al-Shajara towns. Preliminary information indi",
+          "link": "https://npasyria.com/en/144781/",
+          "publishedAt": "2026-12-19T16:36:35.000Z",
+          "files": [],
           "seenBefore": true,
           "us": false
         },
@@ -214,44 +288,13 @@
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
           "circle": "الإعلام السوري المستقل",
-          "title": "سد المنطرة وتل كروم.. الاحتلال يتوغل في ريف القنيطرة الأوسط",
-          "excerpt": "توغّلت قوات الاحتلال الإسرائيلي، السبت، في مناطق بريف القنيطرة الأوسط، ضمن تحركات عسكرية شملت تل كروم ومحيط سد المنطرة.",
-          "link": "https://www.syria.tv/%D8%B3%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D8%B1%D8%A9-%D9%88%D8%AA%D9%84-%D9%83%D8%B1%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
-          "publishedAt": "2026-12-19T12:15:47.000Z",
-          "files": [
-            "israel"
-          ],
+          "title": "مقتل شخص بانفجار دراجة نارية قرب حاجز العلان غربي درعا",
+          "excerpt": "قُتل شخص من جراء انفجار دراجة نارية يُرجّح أنها ملغمة قرب حاجز العلان، على الطريق الواصل بين سحم الجولان والشجرة بريف درعا الغربي",
+          "link": "https://www.syria.tv/%D9%85%D9%82%D8%AA%D9%84-%D8%B4%D8%AE%D8%B5-%D8%A8%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A7%D8%AC%D8%A9-%D9%86%D8%A7%D8%B1%D9%8A%D8%A9-%D9%82%D8%B1%D8%A8-%D8%AD%D8%A7%D8%AC%D8%B2-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%AF%D8%B1%D8%B9%D8%A7",
+          "publishedAt": "2026-12-19T14:12:23.000Z",
+          "files": [],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "The National",
-          "sourceId": "the-national",
-          "circle": "الإعلام المتخصص",
-          "title": "Gaza faces new assault if Hamas does not disarm in four months, say Israeli media",
-          "excerpt": "The Israeli military will launch another assault on Gaza if Hamas does not surrender its weapons, with Prime Minister Gadi Eisenkot’s government willing to give the militant group four months to implement the Board of Peace’s disarmament pl",
-          "link": "https://www.thenationalnews.com/news/mena/2026/12/19/gaza-faces-new-assault-if-hamas-does-not-disarm-in-four-months-say-israeli-media/",
-          "publishedAt": "2026-12-19T12:14:48.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "مجلس الأمن الدولي يدين مقتل جنود أمميين بقصف إسرائيلي جنوبي سوريا",
-          "excerpt": "دان مجلس الأمن الدولي في بيان اقترحته الولايات المتحدة وروسيا، مقتل وإصابة جنود نيباليين بقصف للاحتلال الإسرائيلي أصاب موقعا أمميا جنوبي سوريا",
-          "link": "https://www.syria.tv/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%8A%D8%AF%D9%8A%D9%86-%D9%85%D9%82%D8%AA%D9%84-%D8%AC%D9%86%D9%88%D8%AF-%D8%A3%D9%85%D9%85%D9%8A%D9%8A%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-19T08:21:12.000Z",
-          "files": [
-            "israel",
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": true
         }
       ]
     },
@@ -269,13 +312,13 @@
         "الإعلام السوري المستقل",
         "المصادر الرسمية السورية"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-20 07:57",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": true,
       "usItems": 0,
-      "score": 24,
+      "score": 14,
       "items": [
         {
           "source": "تلفزيون سوريا",
@@ -288,7 +331,7 @@
           "files": [
             "turkey"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -360,275 +403,41 @@
           ],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "رغم رضا 70% عن أدائهم.. عقبات إدارية تحول دون التوظيف الرسمي للسوريين في تركيا",
-          "excerpt": "أقل من نصف الشركات التركية تعلم بشروط أذونات العمل للسوريين (دراسة)",
-          "link": "https://www.syria.tv/%D8%B1%D8%BA%D9%85-%D8%B1%D8%B6%D8%A7-70-%D8%B9%D9%86-%D8%A3%D8%AF%D8%A7%D8%A6%D9%87%D9%85-%D8%B9%D9%82%D8%A8%D8%A7%D8%AA-%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AD%D9%88%D9%84-%D8%AF%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%84%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7",
-          "publishedAt": "2026-12-19T10:33:08.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "sanctions",
-      "label": "ملف العقوبات والاعتراف الأمريكي",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 2,
-      "sources": [
-        "North Press Agency (English)",
-        "تلفزيون سوريا"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل"
-      ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-20 02:05",
-      "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
-      "echoed": false,
-      "usItems": 3,
-      "score": 17,
-      "items": [
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "300 individuals, entities remain on U.S. Syria sanctions list",
-          "excerpt": "QAMISHLI, Syria (North Press) – Around 300 individuals and entities remain subject to U.S. sanctions related to Syria, despite Washington&#8217;s decision to lift broad economic restrictions following the fall of Bashar al-Assad, the U.S. S",
-          "link": "https://npasyria.com/en/144760/",
-          "publishedAt": "2026-12-19T09:58:24.000Z",
-          "files": [
-            "sanctions"
-          ],
-          "seenBefore": true,
-          "us": true
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "عقوبات أُلغيت وأخرى مستمرة.. دليل تفاعلي للعقوبات الأميركية على سوريا",
-          "excerpt": "بعد إلغاء قانون قيصر، تتجدد المطالبات بإنهاء عقوبات قانون محاسبة سوريا. تقرير تفاعلي يستعرض مراحل رفع العقوبات الأميركية والقيود التي لا تزال قائمة.",
-          "link": "https://www.syria.tv/%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%A3%D9%8F%D9%84%D8%BA%D9%8A%D8%AA-%D9%88%D8%A3%D8%AE%D8%B1%D9%89-%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9-%D8%AF%D9%84%D9%8A%D9%84-%D8%AA%D9%81%D8%A7%D8%B9%D9%84%D9%8A-%D9%84%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-19T09:06:06.000Z",
-          "files": [
-            "sanctions"
-          ],
-          "seenBefore": true,
-          "us": true
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "U.S. lawmakers urge Trump to end remaining Syria sanctions",
-          "excerpt": "QAMISHLI, Syria (North Press) – Two U.S. lawmakers from opposing parties on Friday urged President Donald Trump to terminate one of the remaining U.S. sanctions laws against Syria, arguing that it creates uncertainty for American businesses",
-          "link": "https://npasyria.com/en/144754/",
-          "publishedAt": "2026-12-19T08:48:15.000Z",
-          "files": [
-            "sanctions"
-          ],
-          "seenBefore": true,
-          "us": true
-        }
-      ]
-    },
-    {
-      "id": "other",
-      "label": "بنود خارج الملفات المعرّفة",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 3,
-      "sources": [
-        "تلفزيون سوريا",
-        "North Press Agency (English)",
-        "سانا — قسم السياسة"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل",
-        "المصادر الرسمية السورية"
-      ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-20 02:05",
-      "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
-      "echoed": false,
-      "usItems": 1,
-      "score": 12,
-      "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "بـ11 ميدالية.. سوريا تحرز المركز الثاني في التحدي العالمي العسكري للكيك بوكسينغ",
-          "excerpt": "منتخب الجيش السوري للكيك بوكسينغ يحصد 11 ميدالية في بطولة CISM بأنطاليا التركية ويحتل المركز الثاني",
-          "link": "https://www.syria.tv/%D8%A8%D9%8011-%D9%85%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B1%D8%B2-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%84%D9%84%D9%83%D9%8A%D9%83-%D8%A8%D9%88%D9%83%D8%B3%D9%8A%D9%86%D8%BA",
-          "publishedAt": "2026-12-19T19:11:57.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "One killed in explosion near checkpoint in Syria’s Daraa",
-          "excerpt": "QAMISHLI, Syria (North Press) – One person was killed in a motorcycle explosion near al-Allan checkpoint in western Daraa countryside on Saturday evening, on the road between Sahm al-Jawlan and al-Shajara towns. Preliminary information indi",
-          "link": "https://npasyria.com/en/144781/",
-          "publishedAt": "2026-12-19T16:36:35.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "مقتل شخص بانفجار دراجة نارية قرب حاجز العلان غربي درعا",
-          "excerpt": "قُتل شخص من جراء انفجار دراجة نارية يُرجّح أنها ملغمة قرب حاجز العلان، على الطريق الواصل بين سحم الجولان والشجرة بريف درعا الغربي",
-          "link": "https://www.syria.tv/%D9%85%D9%82%D8%AA%D9%84-%D8%B4%D8%AE%D8%B5-%D8%A8%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A7%D8%AC%D8%A9-%D9%86%D8%A7%D8%B1%D9%8A%D8%A9-%D9%82%D8%B1%D8%A8-%D8%AD%D8%A7%D8%AC%D8%B2-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%AF%D8%B1%D8%B9%D8%A7",
-          "publishedAt": "2026-12-19T14:12:23.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "سوريا ونيبال تطالبان بتحقيق أممي في الهجوم على قوات &#8220;أندوف&#8221; وتؤكدان تعزيز التعاون",
-          "excerpt": "جددت سوريا ونيبال مطالبتهما بإجراء تحقيق دولي مستقل ونزيه تقوده الأمم المتحدة في الاستهداف الإسرائيلي الأخير لموقع تابع لقوات الأمم المتحدة لمراقبة فض الاشتباك \"أندوف\" في جنوبي سوريا.",
-          "link": "https://sana.sy/politics/2669348/",
-          "publishedAt": "2026-12-19T13:00:52.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "استراتيجية أميركية جديدة في سوريا.. ماذا يكشف تقرير عملية \"العزم الصلب\"؟",
-          "excerpt": "تتوجه الولايات المتحدة نحو بناء شراكة أمنية وعسكرية مع سوريا ودعم قواتها بالتوازي مع توسيع المشاركة الأميركية في إعادة الإعمار",
-          "link": "https://www.syria.tv/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%B2%D9%85-%D8%A7%D9%84%D8%B5%D9%84%D8%A8%D8%9F",
-          "publishedAt": "2026-12-19T10:08:44.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": true
-        }
-      ]
-    },
-    {
-      "id": "lebanon",
-      "label": "المسار اللبناني الموازي",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 2,
-      "sources": [
-        "تلفزيون سوريا",
-        "North Press Agency (English)"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل"
-      ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-20 02:05",
-      "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
-      "echoed": false,
-      "usItems": 0,
-      "score": 3,
-      "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "مباحثات سورية لبنانية لتعزيز الشراكة التجارية والاستثمارية",
-          "excerpt": "بحث وزير الاقتصاد السوري رواد رمضان مع نظيره اللبناني عامر البساط تعزيز التعاون الاقتصادي والاستثماري، وتوسيع الشراكة التجارية بين البلدين",
-          "link": "https://www.syria.tv/%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A%D8%A9",
-          "publishedAt": "2026-12-19T13:34:40.000Z",
-          "files": [
-            "lebanon",
-            "economy",
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "UN Security Council approves UNIFIL withdrawal plan from Lebanon",
-          "excerpt": "QAMISHLI, Syria (North Press) – The United Nations Security Council adopted a resolution outlining the final tasks of the UN Interim Force in Lebanon (UNIFIL) as it prepares to end its mandate and withdraw from southern Lebanon during 2027,",
-          "link": "https://npasyria.com/en/144763/",
-          "publishedAt": "2026-12-19T10:23:42.000Z",
-          "files": [
-            "lebanon",
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
         }
       ]
     },
     {
       "id": "diplomacy",
       "label": "الحراك الدبلوماسي حول سوريا",
-      "verification": "مصدران مستقلان فأكثر",
+      "verification": "مصدر واحد",
       "contested": false,
-      "independentSources": 2,
+      "independentSources": 1,
       "sources": [
-        "North Press Agency (English)",
-        "سانا — قسم السياسة"
+        "تلفزيون سوريا"
       ],
       "circles": [
-        "الإعلام السوري المستقل",
-        "المصادر الرسمية السورية"
+        "الإعلام السوري المستقل"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-20 02:05",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
+      "newItems": 1,
+      "stale": false,
       "echoed": false,
       "usItems": 0,
-      "score": 3,
+      "score": 8,
       "items": [
         {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
           "circle": "الإعلام السوري المستقل",
-          "title": "Abdi discusses Kurdish rights, integration with Syria&#8217;s al-Sharaa",
-          "excerpt": "QAMISHLI, Syria (North Press) – Syrian Presidential Adviser Mazloum Abdi said on Saturday he met with President Ahmad al-Sharaa to discuss the integration of Kurdish-led institutions into state structures and ways to strengthen Kurdish repr",
-          "link": "https://npasyria.com/en/144766/",
-          "publishedAt": "2026-12-19T11:57:35.000Z",
+          "title": "بالتزامن مع زيارة وفد نيبالي للقنيطرة.. ذوو مختطفين يطالبون بكشف مصير أبنائهم",
+          "excerpt": "نظّم ذوو مختطفين لدى الاحتلال الإسرائيلي، الأحد، وقفة احتجاجية أمام مقر قوات الأمم المتحدة لمراقبة فض الاشتباك (أندوف) في منطقة نبع الفوار بريف القنيطرة الشمالي",
+          "link": "https://www.syria.tv/%D8%A8%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D9%86-%D9%85%D8%B9-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%88%D9%81%D8%AF-%D9%86%D9%8A%D8%A8%D8%A7%D9%84%D9%8A-%D9%84%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%B0%D9%88%D9%88-%D9%85%D8%AE%D8%AA%D8%B7%D9%81%D9%8A%D9%86-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8%D9%88%D9%86-%D8%A8%D9%83%D8%B4%D9%81-%D9%85%D8%B5%D9%8A%D8%B1-%D8%A3%D8%A8%D9%86%D8%A7%D8%A6%D9%87%D9%85",
+          "publishedAt": "2026-12-20T14:04:26.000Z",
           "files": [
             "diplomacy"
           ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "سوريا ترحب بإدانة مجلس الأمن الاعتداء على قوة الأندوف قرب جبل الشيخ",
-          "excerpt": "رحبت الجمهورية العربية السورية بالبيان الصحفي الصادر عن مجلس الأمن الدولي ‏الذي أدان فيه الاعتداء على موقع تابع لقوة الأمم المتحدة لمراقبة فض الاشتباك ‌‏(الأندوف) قرب جبل الشيخ في جنوب سوريا، وأسفر عن مقتل أربعة جنود نيباليين، ‏ودعا إلى الإ",
-          "link": "https://sana.sy/syria-and-the-world/2669215/",
-          "publishedAt": "2026-12-19T11:09:58.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": true,
+          "seenBefore": false,
           "us": false
         }
       ]
