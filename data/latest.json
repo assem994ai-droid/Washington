@@ -1,18 +1,20 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-19T23:20:49.116Z",
+    "generatedAt": "2026-12-20T02:05:34.238Z",
     "windowHours": 24,
-    "from": "2026-12-18T23:20:49.116Z",
-    "to": "2026-12-19T23:20:49.116Z"
+    "from": "2026-12-19T02:05:34.238Z",
+    "to": "2026-12-20T02:05:34.238Z"
   },
   "counts": {
-    "total": 35,
+    "total": 36,
     "byCircle": {
+      "الإعلام الدولي": 1,
       "الإعلام السوري المستقل": 23,
       "المصادر الرسمية السورية": 6,
       "الإعلام المتخصص": 6
     },
     "bySource": {
+      "Al Jazeera English": 1,
       "تلفزيون سوريا": 17,
       "سانا — قسم السياسة": 6,
       "North Press Agency (English)": 6,
@@ -23,6 +25,15 @@
   },
   "errors": [],
   "items": [
+    {
+      "source": "Al Jazeera English",
+      "sourceId": "aljazeera-en",
+      "circle": "الإعلام الدولي",
+      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "excerpt": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "publishedAt": "2026-12-20T00:00:26.000Z"
+    },
     {
       "source": "تلفزيون سوريا",
       "sourceId": "syriatv-ar",
