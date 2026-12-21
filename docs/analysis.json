@@ -1,20 +1,20 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-21T15:56:32.758Z",
+    "generatedAt": "2026-12-21T22:50:06.263Z",
     "windowHours": 24,
-    "from": "2026-12-20T15:56:32.758Z",
-    "to": "2026-12-21T15:56:32.758Z"
+    "from": "2026-12-20T22:50:06.263Z",
+    "to": "2026-12-21T22:50:06.263Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 12,
-    "files": 5,
-    "withNew": 4,
-    "stale": 1,
+    "items": 14,
+    "files": 4,
+    "withNew": 2,
+    "stale": 2,
     "contested": 0,
     "echoed": 0,
     "americanItems": 2,
-    "archiveCycles": 1484
+    "archiveCycles": 1485
   },
   "emptyCircles": [
     "الكونغرس",
@@ -37,20 +37,81 @@
       "sources": [
         "تلفزيون سوريا",
         "Jerusalem Post — الشرق الأوسط",
-        "North Press Agency (English)"
+        "Middle East Eye"
       ],
       "circles": [
         "الإعلام السوري المستقل",
-        "الملف الإسرائيلي والتركي"
+        "الملف الإسرائيلي والتركي",
+        "الإعلام المتخصص"
       ],
-      "history": "تطوّر جديد — 4 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 5 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 4,
+      "newItems": 5,
       "stale": false,
       "echoed": false,
       "usItems": 1,
-      "score": 34,
+      "score": 41,
       "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "الهجري يجدد دعوته للانفصال ويطالب بفتح ممرات دولية إلى السويداء",
+          "excerpt": "طالب الهجري بفتح ممرات دولية إلى السويداء، وجدد دعوته إلى تأسيس دولة مستقلة، موجهاً الشكر لإسرائيل على تدخلها العسكري خلال أحداث تموز.",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D9%8A-%D9%8A%D8%AC%D8%AF%D8%AF-%D8%AF%D8%B9%D9%88%D8%AA%D9%87-%D9%84%D9%84%D8%A7%D9%86%D9%81%D8%B5%D8%A7%D9%84-%D9%88%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D9%81%D8%AA%D8%AD-%D9%85%D9%85%D8%B1%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF%D8%A7%D8%A1",
+          "publishedAt": "2026-12-21T20:24:59.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Syrian Druze leader renews call for independent state, credits IDF with saving his community",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1800,w_2480/751744' alt='A statement dated Dec. 21, 2026, bearing the signature of Syrian Druze spiritual leader Sheikh Hikmat al-H",
+          "link": "https://www.jpost.com/middle-east/article-918925",
+          "publishedAt": "2026-12-21T20:15:32.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Middle East Eye",
+          "sourceId": "mee",
+          "circle": "الإعلام المتخصص",
+          "title": "Hamas calls on mediators to act as ceasefire violations increase under Eisenkot",
+          "excerpt": "<article data-history-node-id=\"452645\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/hamas-calls-mediators-act-ceasefire-violations-increase-under-eisenkot\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-calls-mediators-act-ceasefire-violations-increase-under-eisenkot",
+          "publishedAt": "2026-12-21T20:09:30.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "بعد 16 عاماً.. سوريا والكويت تبحثان إعادة تفعيل اللجنة المشتركة",
+          "excerpt": "مباحثات سورية كويتية لإعادة تفعيل اللجنة الاقتصادية المشتركة، وملتقى استثماري بمشاركة أكثر من 140 شركة، والشرع يتابع المشاريع التنموية في الساحل.",
+          "link": "https://www.syria.tv/%D8%A8%D8%B9%D8%AF-16-%D8%B9%D8%A7%D9%85%D8%A7%D9%8B-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D9%81%D8%B9%D9%8A%D9%84-%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9",
+          "publishedAt": "2026-12-21T19:54:26.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "مكتب آيزنكوت: نرصد فرصا ومخاطر في سوريا ولا التزامات بالانسحاب",
+          "excerpt": "قال مكتب رئيس وزراء الاحتلال الإسرائيلي، غادي آيزنكوت، إن الحكومة الجديدة ترصد فرصاً ومخاطر على الجبهة السورية، وإنها مستعدة لدراسة الفرص المتاحة..",
+          "link": "https://www.syria.tv/%D9%85%D9%83%D8%AA%D8%A8-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%86%D8%B1%D8%B5%D8%AF-%D9%81%D8%B1%D8%B5%D8%A7-%D9%88%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%84%D8%A7-%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8",
+          "publishedAt": "2026-12-21T19:44:25.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -60,7 +121,7 @@
           "link": "https://www.syria.tv/%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%B9%D9%86%D9%8A-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8-%D8%A8%D8%B5%D9%81%D8%AA%D9%87-%D9%82%D8%A7%D9%86%D9%88%D9%86%D8%A7-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A7%D8%9F",
           "publishedAt": "2026-12-21T15:22:43.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -72,7 +133,7 @@
           "link": "https://www.syria.tv/%D8%A8%D8%B9%D8%AF-%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AF-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8",
           "publishedAt": "2026-12-21T13:14:19.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -84,7 +145,7 @@
           "link": "https://www.jpost.com/middle-east/article-918855",
           "publishedAt": "2026-12-21T10:12:26.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -96,30 +157,59 @@
           "link": "https://www.syria.tv/%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D9%81%D8%B1%D9%86%D8%B3%D9%8A-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A8%D8%B4%D8%A3%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A8%D8%A7%D8%B1%D9%88-%D9%88%D8%A8%D8%A7%D8%B1%D8%A7%D9%83-%D9%8A%D8%AF%D8%B9%D9%88%D8%A7%D9%86-%D8%A5%D9%84%D9%89-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%85-%D8%B3%D9%8A%D8%A7%D8%AF%D8%AA%D9%87%D8%A7",
           "publishedAt": "2026-12-21T06:46:25.000Z",
           "files": [],
-          "seenBefore": false,
-          "us": true
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Syria’s Constitutional Court suspends 2012 anti-terrorism law",
-          "excerpt": "QAMISHLI, Syria (North Press) – Syria’s Supreme Constitutional Court on Sunday suspended the country’s 2012 Anti-Terrorism Law, describing it as an exceptional law, and reinstated provisions of other legislation to prevent a legal vacuum. T",
-          "link": "https://npasyria.com/en/144821/",
-          "publishedAt": "2026-12-20T19:52:55.000Z",
-          "files": [],
           "seenBefore": true,
-          "us": false
-        },
+          "us": true
+        }
+      ]
+    },
+    {
+      "id": "turkey",
+      "label": "الملف التركي",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 2,
+      "sources": [
+        "تلفزيون سوريا",
+        "Jerusalem Post — الشرق الأوسط"
+      ],
+      "circles": [
+        "الإعلام السوري المستقل",
+        "الملف الإسرائيلي والتركي"
+      ],
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 1,
+      "stale": false,
+      "echoed": false,
+      "usItems": 0,
+      "score": 16,
+      "items": [
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
           "circle": "الإعلام السوري المستقل",
-          "title": "المحكمة الدستورية العليا توقف العمل بقانون مكافحة الإرهاب في سوريا",
-          "excerpt": "أصدرت المحكمة الدستورية العليا في سوريا قراراً يقضي بإيقاف العمل بقانون مكافحة الإرهاب رقم 19 لعام 2012، باعتباره قانوناً استثنائياً، وإعادة العمل بالمواد..",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-20T18:25:20.000Z",
-          "files": [],
+          "title": "سيريتل تطلق باقات إنترنت بأسعار مخفضة لمشتركيها في لبنان",
+          "excerpt": "تبدأ شركة سيريتل السورية، اعتباراً من 22 من كانون الأول الجاري، توفير باقات تجوال دولية بأسعار مخفّضة لمشتركيها المسافرين إلى لبنان، بموجب اتفاقية تعاون وقّعتها",
+          "link": "https://www.syria.tv/%D8%B3%D9%8A%D8%B1%D9%8A%D8%AA%D9%84-%D8%AA%D8%B7%D9%84%D9%82-%D8%A8%D8%A7%D9%82%D8%A7%D8%AA-%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D8%A8%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D9%85%D8%AE%D9%81%D8%B6%D8%A9-%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D9%8A%D9%87%D8%A7-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+          "publishedAt": "2026-12-21T18:08:28.000Z",
+          "files": [
+            "turkey",
+            "lebanon"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Turkey gave Hamas 'degree of immunity,' provided shield for positive PR in Arab World - interview",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/716984' alt='A demonstrator holds a Palestinian flag and a picture of late Iran's supreme leader Ayatollah Ali Khamenei ",
+          "link": "https://www.jpost.com/middle-east/article-918875",
+          "publishedAt": "2026-12-21T11:53:28.000Z",
+          "files": [
+            "turkey"
+          ],
           "seenBefore": true,
           "us": false
         }
@@ -128,24 +218,22 @@
     {
       "id": "israel",
       "label": "الملف الإسرائيلي",
-      "verification": "مصدران مستقلان فأكثر",
+      "verification": "مصدر واحد",
       "contested": false,
-      "independentSources": 2,
+      "independentSources": 1,
       "sources": [
-        "تلفزيون سوريا",
-        "Middle East Eye"
+        "تلفزيون سوريا"
       ],
       "circles": [
-        "الإعلام السوري المستقل",
-        "الإعلام المتخصص"
+        "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 3 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-21 15:56",
       "isFollowUp": true,
-      "newItems": 3,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 25,
+      "score": 4,
       "items": [
         {
           "source": "تلفزيون سوريا",
@@ -158,21 +246,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "Israel: Eisenkot spoke to Egypt's Sisi on 'dismantling' Hamas capacities",
-          "excerpt": "<article data-history-node-id=\"452620\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/israel-eisenkot-spoke-egypts-sisi-dismantling-hamas-capacities\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.midd",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-eisenkot-spoke-egypts-sisi-dismantling-hamas-capacities",
-          "publishedAt": "2026-12-21T10:56:10.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -186,43 +260,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "turkey",
-      "label": "الملف التركي",
-      "verification": "مصدر واحد",
-      "contested": false,
-      "independentSources": 1,
-      "sources": [
-        "Jerusalem Post — الشرق الأوسط"
-      ],
-      "circles": [
-        "الملف الإسرائيلي والتركي"
-      ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
-      "echoed": false,
-      "usItems": 0,
-      "score": 12,
-      "items": [
-        {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "Turkey gave Hamas 'degree of immunity,' provided shield for positive PR in Arab World - interview",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/716984' alt='A demonstrator holds a Palestinian flag and a picture of late Iran's supreme leader Ayatollah Ali Khamenei ",
-          "link": "https://www.jpost.com/middle-east/article-918875",
-          "publishedAt": "2026-12-21T11:53:28.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         }
       ]
@@ -239,13 +277,13 @@
       "circles": [
         "المصادر الرسمية السورية"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-21 15:56",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 1,
-      "score": 11,
+      "score": 2,
       "items": [
         {
           "source": "سانا — قسم السياسة",
@@ -258,44 +296,8 @@
           "files": [
             "diplomacy"
           ],
-          "seenBefore": false,
-          "us": true
-        }
-      ]
-    },
-    {
-      "id": "sdf",
-      "label": "ملف اندماج قسد",
-      "verification": "مصدر واحد",
-      "contested": false,
-      "independentSources": 1,
-      "sources": [
-        "North Press Agency (English)"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل"
-      ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-21 06:26",
-      "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
-      "echoed": false,
-      "usItems": 0,
-      "score": 3,
-      "items": [
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Syria plans ministerial posts for SDF, Kurdish parties",
-          "excerpt": "QAMISHLI, Syria (North Press) – The Syrian government is expected to allocate ministerial portfolios to representatives of the Syrian Democratic Forces (SDF) and Kurdish parties as part of a broader reshuffle over the next three months, Ash",
-          "link": "https://npasyria.com/en/144817/",
-          "publishedAt": "2026-12-20T18:27:15.000Z",
-          "files": [
-            "sdf"
-          ],
           "seenBefore": true,
-          "us": false
+          "us": true
         }
       ]
     }
