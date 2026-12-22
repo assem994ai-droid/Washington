@@ -1,20 +1,20 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-21T22:50:06.263Z",
+    "generatedAt": "2026-12-22T10:43:36.480Z",
     "windowHours": 24,
-    "from": "2026-12-20T22:50:06.263Z",
-    "to": "2026-12-21T22:50:06.263Z"
+    "from": "2026-12-21T10:43:36.480Z",
+    "to": "2026-12-22T10:43:36.480Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 14,
+    "items": 19,
     "files": 4,
     "withNew": 2,
     "stale": 2,
     "contested": 0,
     "echoed": 0,
-    "americanItems": 2,
-    "archiveCycles": 1485
+    "americanItems": 4,
+    "archiveCycles": 1486
   },
   "emptyCircles": [
     "الكونغرس",
@@ -23,8 +23,7 @@
     "مراكز الفكر",
     "الإعلام الدولي",
     "التقارير الرسمية الدورية",
-    "الملف التركي",
-    "الملف الإسرائيلي"
+    "الملف التركي"
   ],
   "errors": [],
   "files": [
@@ -33,25 +32,64 @@
       "label": "بنود خارج الملفات المعرّفة",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 3,
+      "independentSources": 5,
       "sources": [
+        "North Press Agency (English)",
+        "Ynet News (English)",
         "تلفزيون سوريا",
         "Jerusalem Post — الشرق الأوسط",
         "Middle East Eye"
       ],
       "circles": [
         "الإعلام السوري المستقل",
+        "الملف الإسرائيلي",
         "الملف الإسرائيلي والتركي",
         "الإعلام المتخصص"
       ],
-      "history": "تطوّر جديد — 5 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 4 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 5,
+      "newItems": 4,
       "stale": false,
       "echoed": false,
-      "usItems": 1,
-      "score": 41,
+      "usItems": 2,
+      "score": 48,
       "items": [
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Iranian scientist killed near Tehran led chemical weapons project &#8211; Axios",
+          "excerpt": "DAMASCUS, Syria (North Press) – Iranian scientist Reza Shahrabi Farahani, who was killed in an explosion near Tehran, was leading Iran&#8217;s chemical weapons program, three sources familiar with the matter told the American news outlet Ax",
+          "link": "https://npasyria.com/en/144833/",
+          "publishedAt": "2026-12-22T06:57:44.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "Ynet News (English)",
+          "sourceId": "ynet-en",
+          "circle": "الملف الإسرائيلي",
+          "title": "Eisenkot's first major diplomatic test: what he wants from Trump at Mar-a-Lago",
+          "excerpt": "Less than two weeks after taking office, Eisenkot heads to Florida for his first meeting with Trump; removing Iran's enriched uranium, setting a timetable for Hamas' disarmament and preserving US military aid will top the prime minister's a",
+          "link": "https://www.ynetnews.com/article/rjomjgpw7e",
+          "publishedAt": "2026-12-21T21:38:14.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "Ynet News (English)",
+          "sourceId": "ynet-en",
+          "circle": "الملف الإسرائيلي",
+          "title": "Three men and a woman: four Nepalese peacekeepers killed by accidental IDF fire identified",
+          "excerpt": "The UN releases the names and photos of four Nepalese soldiers killed in Syria; Defense Minister Avigdor Liberman apologizes to Nepal's foreign minister, while President Isaac Herzog pledges full responsibility and a thorough investigation",
+          "link": "https://www.ynetnews.com/article/h1795xwwxl",
+          "publishedAt": "2026-12-21T20:26:11.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -61,7 +99,7 @@
           "link": "https://www.syria.tv/%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D9%8A-%D9%8A%D8%AC%D8%AF%D8%AF-%D8%AF%D8%B9%D9%88%D8%AA%D9%87-%D9%84%D9%84%D8%A7%D9%86%D9%81%D8%B5%D8%A7%D9%84-%D9%88%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D9%81%D8%AA%D8%AD-%D9%85%D9%85%D8%B1%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF%D8%A7%D8%A1",
           "publishedAt": "2026-12-21T20:24:59.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -73,7 +111,7 @@
           "link": "https://www.jpost.com/middle-east/article-918925",
           "publishedAt": "2026-12-21T20:15:32.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -85,7 +123,7 @@
           "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-calls-mediators-act-ceasefire-violations-increase-under-eisenkot",
           "publishedAt": "2026-12-21T20:09:30.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -97,7 +135,7 @@
           "link": "https://www.syria.tv/%D8%A8%D8%B9%D8%AF-16-%D8%B9%D8%A7%D9%85%D8%A7%D9%8B-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D9%81%D8%B9%D9%8A%D9%84-%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9",
           "publishedAt": "2026-12-21T19:54:26.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -108,6 +146,18 @@
           "excerpt": "قال مكتب رئيس وزراء الاحتلال الإسرائيلي، غادي آيزنكوت، إن الحكومة الجديدة ترصد فرصاً ومخاطر على الجبهة السورية، وإنها مستعدة لدراسة الفرص المتاحة..",
           "link": "https://www.syria.tv/%D9%85%D9%83%D8%AA%D8%A8-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%86%D8%B1%D8%B5%D8%AF-%D9%81%D8%B1%D8%B5%D8%A7-%D9%88%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%84%D8%A7-%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8",
           "publishedAt": "2026-12-21T19:44:25.000Z",
+          "files": [],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "Ynet News (English)",
+          "sourceId": "ynet-en",
+          "circle": "الملف الإسرائيلي",
+          "title": "Board of Peace gives diplomacy limited time to disarm Hamas; Eisenkot warns of action",
+          "excerpt": "Following talks with Eisenkot, Blair and Mladenov say Gaza reconstruction and IDF withdrawal will depend on verified demilitarization; the prime minister pledges to honor Netanyahu-era agreements as Liberman sets a three-month deadline",
+          "link": "https://www.ynetnews.com/article/ryy4fcubxg",
+          "publishedAt": "2026-12-21T16:38:22.000Z",
           "files": [],
           "seenBefore": false,
           "us": false
@@ -135,30 +185,107 @@
           "files": [],
           "seenBefore": true,
           "us": false
+        }
+      ]
+    },
+    {
+      "id": "israel",
+      "label": "الملف الإسرائيلي",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 5,
+      "sources": [
+        "Al-Monitor",
+        "North Press Agency (English)",
+        "Ynet News (English)",
+        "سانا — قسم السياسة",
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "الإعلام المتخصص",
+        "الإعلام السوري المستقل",
+        "الملف الإسرائيلي",
+        "المصادر الرسمية السورية"
+      ],
+      "history": "تطوّر جديد — 4 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 4,
+      "stale": false,
+      "echoed": false,
+      "usItems": 1,
+      "score": 43,
+      "items": [
+        {
+          "source": "Al-Monitor",
+          "sourceId": "al-monitor",
+          "circle": "الإعلام المتخصص",
+          "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+          "excerpt": "<p>By Gram Slattery and Maayan Lubell</p><p>PALM BEACH, Florida, Dec 22 (Reuters) - US President Donald Trump will host Israel's new prime minister, Gadi Eisenkot, at his Mar-a-Lago estate on Tuesday for their first face-to-face encounter, ",
+          "link": "https://www.al-monitor.com/originals/2026/12/trump-israels-eisenkot-meet-first-time-iran-and-gaza-agenda",
+          "publishedAt": "2026-12-22T06:46:28.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": true
         },
         {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "Sisi congratulates Eisenkot on forming gov't, PM calls for Hamas disarmament, Gaza demilitarization",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/742314' alt='Egyptian President Abdel Fattah al-Sisi speaks during a joint-press conference with Indonesian President Pr",
-          "link": "https://www.jpost.com/middle-east/article-918855",
-          "publishedAt": "2026-12-21T10:12:26.000Z",
-          "files": [],
-          "seenBefore": true,
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Israel calls for UN peacekeepers to redeploy to Syria-Lebanon border",
+          "excerpt": "QAMISHLI, Syria (North Press) – Israeli Defense Minister Avigdor Liberman on Monday called for UN peacekeepers deployed in southern Lebanon to be redeployed along the Syria-Lebanon border, arguing that their priority should be preventing we",
+          "link": "https://npasyria.com/en/144830/",
+          "publishedAt": "2026-12-22T06:34:18.000Z",
+          "files": [
+            "israel",
+            "lebanon"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Ynet News (English)",
+          "sourceId": "ynet-en",
+          "circle": "الملف الإسرائيلي",
+          "title": "Yair Golan demands halt to West Bank settlement construction approvals",
+          "excerpt": "Public security minister also calls for end to home demolitions in Arab communities, prompting clash with Justice Minister Oded Forer; dispute comes days after plans for 3,104 housing units in 19 West Bank settlements advanced",
+          "link": "https://www.ynetnews.com/article/rkpndevwmg",
+          "publishedAt": "2026-12-21T20:39:39.000Z",
+          "files": [
+            "israel",
+            "economy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "لجنة التحقيق الدولية بشأن سوريا تطالب بوضع حد للاعتداءات الإسرائيلية على الأراضي السورية",
+          "excerpt": "أعربت لجنة التحقيق الدولية المستقلة بشأن سوريا عن القلق البالغ إزاء قصف قوات الاحتلال الإسرائيلي موقعاً تابعاً لقوة الأمم",
+          "link": "https://sana.sy/syria-and-the-world/2671900/",
+          "publishedAt": "2026-12-21T18:44:00.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
           "us": false
         },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
           "circle": "الإعلام السوري المستقل",
-          "title": "توافق فرنسي أميركي بشأن سوريا.. بارو وباراك يدعوان إلى احترام سيادتها",
-          "excerpt": "أكدت فرنسا والولايات المتحدة أهمية قيام سوريا مستقرة وموحدة، وحذرتا من أن الاعتداءات الإسرائيلية على سيادتها تقوض فرص السلام والاستقرار الإقليمي.",
-          "link": "https://www.syria.tv/%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D9%81%D8%B1%D9%86%D8%B3%D9%8A-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A8%D8%B4%D8%A3%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A8%D8%A7%D8%B1%D9%88-%D9%88%D8%A8%D8%A7%D8%B1%D8%A7%D9%83-%D9%8A%D8%AF%D8%B9%D9%88%D8%A7%D9%86-%D8%A5%D9%84%D9%89-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%85-%D8%B3%D9%8A%D8%A7%D8%AF%D8%AA%D9%87%D8%A7",
-          "publishedAt": "2026-12-21T06:46:25.000Z",
-          "files": [],
+          "title": "قبيل لقاء ترمب وآيزنكوت.. كاتس يحذر من الانسحاب من سوريا والتراجع عن نهج نتنياهو",
+          "excerpt": "يلتقي غادي آيزنكوت دونالد ترمب الثلاثاء في مارالاغو لبحث إيران وسوريا وغزة ولبنان، وسط انتقادات وزير الدفاع الإسرائيلي السابق يسرائيل كاتس.",
+          "link": "https://www.syria.tv/%D9%82%D8%A8%D9%8A%D9%84-%D9%84%D9%82%D8%A7%D8%A1-%D8%AA%D8%B1%D9%85%D8%A8-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%83%D8%A7%D8%AA%D8%B3-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%85%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%B9%D9%86-%D9%86%D9%87%D8%AC-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
+          "publishedAt": "2026-12-21T14:05:33.000Z",
+          "files": [
+            "israel"
+          ],
           "seenBefore": true,
-          "us": true
+          "us": false
         }
       ]
     },
@@ -176,13 +303,13 @@
         "الإعلام السوري المستقل",
         "الملف الإسرائيلي والتركي"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-21 22:50",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 16,
+      "score": 7,
       "items": [
         {
           "source": "تلفزيون سوريا",
@@ -196,7 +323,7 @@
             "turkey",
             "lebanon"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -216,56 +343,6 @@
       ]
     },
     {
-      "id": "israel",
-      "label": "الملف الإسرائيلي",
-      "verification": "مصدر واحد",
-      "contested": false,
-      "independentSources": 1,
-      "sources": [
-        "تلفزيون سوريا"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل"
-      ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-21 15:56",
-      "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
-      "echoed": false,
-      "usItems": 0,
-      "score": 4,
-      "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "قبيل لقاء ترمب وآيزنكوت.. كاتس يحذر من الانسحاب من سوريا والتراجع عن نهج نتنياهو",
-          "excerpt": "يلتقي غادي آيزنكوت دونالد ترمب الثلاثاء في مارالاغو لبحث إيران وسوريا وغزة ولبنان، وسط انتقادات وزير الدفاع الإسرائيلي السابق يسرائيل كاتس.",
-          "link": "https://www.syria.tv/%D9%82%D8%A8%D9%8A%D9%84-%D9%84%D9%82%D8%A7%D8%A1-%D8%AA%D8%B1%D9%85%D8%A8-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%83%D8%A7%D8%AA%D8%B3-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%85%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%B9%D9%86-%D9%86%D9%87%D8%AC-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
-          "publishedAt": "2026-12-21T14:05:33.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الاحتلال الإسرائيلي يتوغل في ريف القنيطرة وينصب حاجزا لتفتيش المارة",
-          "excerpt": "توغلت دورية تابعة لقوات الاحتلال الإسرائيلي، الأحد، على الطريق الواصل بين بلدتي خان أرنبة وأوفانيا في ريف القنيطرة الشمالي، ونصبت حاجزاً لتفتيش المارة.",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%88%D9%8A%D9%86%D8%B5%D8%A8-%D8%AD%D8%A7%D8%AC%D8%B2%D8%A7-%D9%84%D8%AA%D9%81%D8%AA%D9%8A%D8%B4-%D8%A7%D9%84%D9%85%D8%A7%D8%B1%D8%A9",
-          "publishedAt": "2026-12-21T09:33:27.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
       "id": "diplomacy",
       "label": "الحراك الدبلوماسي حول سوريا",
       "verification": "مصدر واحد",
@@ -277,7 +354,7 @@
       "circles": [
         "المصادر الرسمية السورية"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-21 15:56",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-21 22:50",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
