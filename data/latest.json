@@ -1,27 +1,47 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-22T22:29:58.582Z",
+    "generatedAt": "2026-12-23T02:49:03.434Z",
     "windowHours": 24,
-    "from": "2026-12-21T22:29:58.582Z",
-    "to": "2026-12-22T22:29:58.582Z"
+    "from": "2026-12-22T02:49:03.434Z",
+    "to": "2026-12-23T02:49:03.434Z"
   },
   "counts": {
-    "total": 15,
+    "total": 17,
     "byCircle": {
-      "الإعلام السوري المستقل": 11,
+      "الإعلام الدولي": 1,
+      "الإعلام السوري المستقل": 12,
       "المصادر الرسمية السورية": 1,
       "الإعلام المتخصص": 3
     },
     "bySource": {
-      "تلفزيون سوريا": 6,
+      "Al Jazeera English": 1,
+      "تلفزيون سوريا": 7,
       "سانا — قسم السياسة": 1,
       "North Press Agency (English)": 5,
-      "The National": 1,
-      "Al-Monitor": 2
+      "The National": 2,
+      "Al-Monitor": 1
     }
   },
   "errors": [],
   "items": [
+    {
+      "source": "Al Jazeera English",
+      "sourceId": "aljazeera-en",
+      "circle": "الإعلام الدولي",
+      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+      "excerpt": "US president meets Israel's Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.",
+      "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "publishedAt": "2026-12-23T01:49:45.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "ترامب عقب لقائه آيزنكوت: أعتقد أن إسرائيل ستعيد أراضي إلى سوريا",
+      "excerpt": "أعرب الرئيس الأميركي دونالد ترامب عن ثقته في أن سوريا وإسرائيل ستتمتعان بعلاقات جيدة، كاشفاً أنه ناقش مع رئيس وزراء الاحتلال الإسرائيلي غادي آيزنكوت",
+      "link": "https://www.syria.tv/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B9%D9%82%D8%A8-%D9%84%D9%82%D8%A7%D8%A6%D9%87-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A3%D8%B9%D8%AA%D9%82%D8%AF-%D8%A3%D9%86-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%A5%D9%84%D9%89-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+      "publishedAt": "2026-12-23T00:45:13.000Z"
+    },
     {
       "source": "تلفزيون سوريا",
       "sourceId": "syriatv-ar",
@@ -131,15 +151,6 @@
       "publishedAt": "2026-12-22T13:28:12.000Z"
     },
     {
-      "source": "Al-Monitor",
-      "sourceId": "al-monitor",
-      "circle": "الإعلام المتخصص",
-      "title": "From Iran to Syria, Eisenkot seeks US-Israel reset in first meeting with Trump",
-      "excerpt": "Former Israeli Prime Minister Benjamin Netanyahu claim that Gadi Eisenkot’s new government canceled his last-minute Iran strike order has sparked uproar as the new premier heads to the US.",
-      "link": "https://www.al-monitor.com/originals/2026/12/iran-syria-eisenkot-seeks-us-israel-reset-first-meeting-trump",
-      "publishedAt": "2026-12-22T10:50:21.000Z"
-    },
-    {
       "source": "North Press Agency (English)",
       "sourceId": "npasyria-en",
       "circle": "الإعلام السوري المستقل",
@@ -156,6 +167,15 @@
       "excerpt": "QAMISHLI, Syria (North Press) – Israeli Defense Minister Avigdor Liberman on Monday called for UN peacekeepers deployed in southern Lebanon to be redeployed along the Syria-Lebanon border, arguing that their priority should be preventing we",
       "link": "https://npasyria.com/en/144830/",
       "publishedAt": "2026-12-22T06:34:18.000Z"
+    },
+    {
+      "source": "The National",
+      "sourceId": "the-national",
+      "circle": "الإعلام المتخصص",
+      "title": "Trump says he thinks Israel will be 'granting' territory back to Syria",
+      "excerpt": "US President Donald Trump ⁠on Tuesday said that ⁠Syria ​has ⁠been \"very ‌good\" ​to Israel and that he believed Israel ​would ‌be ⁠\"granting\" territory ​back ​to ‌Damascus.In comments that came as he welcomed Israel's new Prime Minister Gadi",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/23/trump-israel-syria-eisenkot/",
+      "publishedAt": "2026-12-22T03:00:00.000Z"
     }
   ]
 }
