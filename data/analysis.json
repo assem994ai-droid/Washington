@@ -1,61 +1,118 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-24T08:10:09.739Z",
+    "generatedAt": "2026-12-24T15:40:22.033Z",
     "windowHours": 24,
-    "from": "2026-12-23T08:10:09.739Z",
-    "to": "2026-12-24T08:10:09.739Z"
+    "from": "2026-12-23T15:40:22.033Z",
+    "to": "2026-12-24T15:40:22.033Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 14,
-    "files": 6,
-    "withNew": 3,
+    "items": 26,
+    "files": 8,
+    "withNew": 5,
     "stale": 3,
-    "contested": 0,
+    "contested": 1,
     "echoed": 1,
-    "americanItems": 3,
-    "archiveCycles": 1494
+    "americanItems": 6,
+    "archiveCycles": 1495
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
     "مراكز الفكر",
-    "الإعلام الدولي",
     "التقارير الرسمية الدورية",
     "الملف التركي",
     "الملف الإسرائيلي"
   ],
-  "errors": [
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "message": "fetch failed"
-    }
-  ],
+  "errors": [],
   "files": [
     {
       "id": "other",
       "label": "بنود خارج الملفات المعرّفة",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 3,
+      "verification": "متنازع عليه — يحتاج تحققاً",
+      "contested": true,
+      "independentSources": 5,
       "sources": [
-        "North Press Agency (English)",
+        "Al Jazeera English",
+        "تلفزيون سوريا",
+        "Jerusalem Post — الشرق الأوسط",
         "The National",
-        "Al-Monitor"
+        "North Press Agency (English)"
       ],
       "circles": [
+        "الإعلام الدولي",
         "الإعلام السوري المستقل",
+        "الملف الإسرائيلي والتركي",
         "الإعلام المتخصص"
       ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 6 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 2,
+      "newItems": 6,
       "stale": false,
       "echoed": false,
-      "usItems": 0,
-      "score": 21,
+      "usItems": 1,
+      "score": 56,
       "items": [
+        {
+          "source": "Al Jazeera English",
+          "sourceId": "aljazeera-en",
+          "circle": "الإعلام الدولي",
+          "title": "Two killed, several injured in car explosion in Syria’s Damascus",
+          "excerpt": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
+          "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+          "publishedAt": "2026-12-24T15:00:34.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "اتفاق سوري أممي للتنمية المستدامة.. ما أهدافه حتى عام 2030؟",
+          "excerpt": "وقّعت الحكومة السورية والأمم المتحدة في دمشق، خلال كانون الأول، إطار عمل التعاون للتنمية المستدامة للفترة بين 2027 و2030",
+          "link": "https://www.syria.tv/%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%B3%D9%88%D8%B1%D9%8A-%D8%A3%D9%85%D9%85%D9%8A-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D9%85%D8%A7-%D8%A3%D9%87%D8%AF%D8%A7%D9%81%D9%87-%D8%AD%D8%AA%D9%89-%D8%B9%D8%A7%D9%85-2030%D8%9F",
+          "publishedAt": "2026-12-24T13:42:34.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Syria's Alawites still face persecution despite 1.8 million refugee returns, EU agency says",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2260,w_3500/752214' alt='A young migrant pulls a fire extinguisher in a muddy field at a camp of makeshift shelters for migrants an",
+          "link": "https://www.jpost.com/middle-east/article-919280",
+          "publishedAt": "2026-12-24T13:21:26.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "The National",
+          "sourceId": "the-national",
+          "circle": "الإعلام المتخصص",
+          "title": "Iraq sentences 10 foreign ISIS members transferred from Syria to life in jail",
+          "excerpt": "An Iraqi court has sentenced 10 foreign citizens to life in prison for membership of ISIS, the Supreme Judiciary Council announced, in the first verdicts against those transferred from north-eastern Syria this year.The men are among 5,704 t",
+          "link": "https://www.thenationalnews.com/news/mena/2026/12/24/iraq-sentences-10-foreign-isis-members-transferred-from-syria-to-life-in-jail/",
+          "publishedAt": "2026-12-24T08:41:36.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "معبر نصيبين الحدودي مع سوريا يتهيأ لاستئناف العمل مطلع 2027",
+          "excerpt": "والي ماردين التركية يتفقد معبر نصيبين الحدودي مع سوريا، وسط استعدادات لإعادة تشغيله مطلع عام 2027",
+          "link": "https://www.syria.tv/%D9%85%D8%B9%D8%A8%D8%B1-%D9%86%D8%B5%D9%8A%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF%D9%8A-%D9%85%D8%B9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%8A%D8%AA%D9%87%D9%8A%D8%A3-%D9%84%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%85%D8%B7%D9%84%D8%B9-2027",
+          "publishedAt": "2026-12-24T07:28:23.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "North Press Agency (English)",
           "sourceId": "npasyria-en",
@@ -65,8 +122,20 @@
           "link": "https://npasyria.com/en/144882/",
           "publishedAt": "2026-12-24T06:44:16.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "سوريا في 2026.. ماذا حققت الدبلوماسية السورية؟ | تقرير تفاعلي",
+          "excerpt": "من رفع العقوبات إلى إعادة بناء التحالفات، يرصد تقرير تفاعلي حصاد سوريا السياسي في 2026، ويقارن بين الإعلانات الدبلوماسية والنتائج المحققة على الأرض.",
+          "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%81%D9%8A-2026-%D9%85%D8%A7%D8%B0%D8%A7-%D8%AD%D9%82%D9%82%D8%AA-%D8%A7%D9%84%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9%D8%9F-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%AA%D9%81%D8%A7%D8%B9%D9%84%D9%8A-0",
+          "publishedAt": "2026-12-24T03:21:33.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
         },
         {
           "source": "The National",
@@ -77,7 +146,31 @@
           "link": "https://www.thenationalnews.com/news/mena/2026/12/24/gazans-reviving-christmas-traditions-after-more-than-year-of-fragile-peace/",
           "publishedAt": "2026-12-24T02:00:00.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "وزير الصحة السوري يستعرض نتائج جولاته الميدانية ومشاريع لتطوير القطاع الصحي",
+          "excerpt": "كشف وزير الصحة السوري مصعب العلي، الأربعاء، عن نتائج جولات ميدانية أجرتها الوزارة خلال الأسبوع الجاري في عدد من المحافظات، شملت دير الزور وإدلب ودرعا والقنيطرة",
+          "link": "https://www.syria.tv/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%AC%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A",
+          "publishedAt": "2026-12-24T00:24:25.000Z",
+          "files": [],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "السورية للاتصالات تحذر من توصيل خدمة \"برق نت\" عبر قنوات غير رسمية",
+          "excerpt": "حذرت السورية للاتصالات مشتركيها في مناطق تنفيذ مشروع \"برق نت\" من التعامل مع متعهدين يعرضون توصيل الخدمة داخل الأبنية بطرق غير رسمية.",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AA%D9%88%D8%B5%D9%8A%D9%84-%D8%AE%D8%AF%D9%85%D8%A9-%D8%A8%D8%B1%D9%82-%D9%86%D8%AA-%D8%B9%D8%A8%D8%B1-%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%BA%D9%8A%D8%B1-%D8%B1%D8%B3%D9%85%D9%8A%D8%A9",
+          "publishedAt": "2026-12-23T20:52:39.000Z",
+          "files": [],
+          "seenBefore": true,
           "us": false
         },
         {
@@ -91,18 +184,215 @@
           "files": [],
           "seenBefore": true,
           "us": false
+        }
+      ]
+    },
+    {
+      "id": "turkey",
+      "label": "الملف التركي",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 3,
+      "sources": [
+        "North Press Agency (English)",
+        "سانا — قسم السياسة",
+        "Jerusalem Post — الشرق الأوسط"
+      ],
+      "circles": [
+        "الإعلام السوري المستقل",
+        "المصادر الرسمية السورية",
+        "الملف الإسرائيلي والتركي"
+      ],
+      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 2,
+      "stale": false,
+      "echoed": false,
+      "usItems": 0,
+      "score": 24,
+      "items": [
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Mardin Governor inspects Nusaybin crossing on Syria-Turkey border",
+          "excerpt": "QAMISHLI, Syria (North Press) – Mardin Governor Suleyman Elban inspected ongoing preparations at the Nusaybin customs border crossing with Syria, including infrastructure works, structural improvements and technical upgrades ahead of its pl",
+          "link": "https://npasyria.com/en/144885/",
+          "publishedAt": "2026-12-24T12:56:09.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": false,
+          "us": false
         },
         {
-          "source": "Al-Monitor",
-          "sourceId": "al-monitor",
-          "circle": "الإعلام المتخصص",
-          "title": "Russia’s Syria foothold in focus as FM Shibani joins Moscow summit",
-          "excerpt": "President Ahmed al-Sharaa has said he wants to preserve the aspects of Syria’s relationship with Moscow that serve his country’s interests while ensuring that any Russian military presence respects Syrian sovereignty.",
-          "link": "https://www.al-monitor.com/originals/2026/12/russias-syria-foothold-focus-fm-shibani-joins-moscow-summit",
-          "publishedAt": "2026-12-23T15:27:39.000Z",
-          "files": [],
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "الدفاع التركية: ضرورة وضع حد للانتهاكات الإسرائيلية لسيادة سوريا",
+          "excerpt": "أكدت وزارة الدفاع التركية ضرورة وقف الانتهاكات الإسرائيلية لسيادة سوريا ووحدة ‏أراضيها، مشيرة إلى أن الاعتداءات الإسرائيلية",
+          "link": "https://sana.sy/syria-and-the-world/2673981/",
+          "publishedAt": "2026-12-24T11:44:04.000Z",
+          "files": [
+            "turkey",
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Eisenkot: Israel does not want to turn Turkey into an enemy, needs to Syria becoming client state",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5138,w_7704/752052' alt='Prime Minister Gadi Eisenkot leads the weekly cabinet meeting at the Prime Minister’s Office in Jerusalem,",
+          "link": "https://www.jpost.com/middle-east/article-919172",
+          "publishedAt": "2026-12-23T18:06:17.000Z",
+          "files": [
+            "turkey",
+            "israel"
+          ],
           "seenBefore": true,
           "us": false
+        }
+      ]
+    },
+    {
+      "id": "lebanon",
+      "label": "المسار اللبناني الموازي",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 2,
+      "sources": [
+        "Jerusalem Post — الشرق الأوسط",
+        "The National"
+      ],
+      "circles": [
+        "الملف الإسرائيلي والتركي",
+        "الإعلام المتخصص"
+      ],
+      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 2,
+      "stale": false,
+      "echoed": false,
+      "usItems": 0,
+      "score": 17,
+      "items": [
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "'Lebanese army is not strong enough to take on Hezbollah,' former UNIFIL officer says - exclusive",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/752237' alt='Members of the United Nations Interim Force in Lebanon (UNIFIL) stand guard in Shebaa, southern Lebanon, D",
+          "link": "https://www.jpost.com/middle-east/article-919295",
+          "publishedAt": "2026-12-24T14:53:14.000Z",
+          "files": [
+            "lebanon"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Liberman orders seizure of over $6m. in digital assets linked to IRGC, Hezbollah, Hamas",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3918,w_5874/751956' alt='Defense Minister Avigdor Liberman, December 23, 2026. (photo credit: Marc Israel Sellem/Jerusalem Post)' t",
+          "link": "https://www.jpost.com/middle-east/article-919235",
+          "publishedAt": "2026-12-24T10:22:33.000Z",
+          "files": [
+            "lebanon"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "The National",
+          "sourceId": "the-national",
+          "circle": "الإعلام المتخصص",
+          "title": "Kuwait foils terror plots, Lebanon opens second airport and UAE declares 2027 Year of Resilience",
+          "excerpt": "Today on Trending Middle East, Kuwait has thwarted two terrorist plots and arrested two citizens linked to ISIS and Al Qaeda, the country's Interior Ministry says.Lebanon opens its second airport in Qlayaat, in the north of the country, des",
+          "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/24/kuwait-foils-terror-plots-lebanon-opens-second-airport-and-uae-declares-2027-year-of-resilience/",
+          "publishedAt": "2026-12-24T05:43:37.000Z",
+          "files": [
+            "lebanon"
+          ],
+          "seenBefore": true,
+          "us": false
+        }
+      ]
+    },
+    {
+      "id": "congress",
+      "label": "ملف الكونغرس والتشريع",
+      "verification": "مصدر واحد",
+      "contested": false,
+      "independentSources": 1,
+      "sources": [
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "الإعلام السوري المستقل"
+      ],
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 1,
+      "stale": false,
+      "echoed": false,
+      "usItems": 1,
+      "score": 15,
+      "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "عضوان بالكونغرس يحذران من خسارة فرص الاستثمار في سوريا لصالح الصين وروسيا",
+          "excerpt": "دعا عضوان في الكونغرس الأميركي إدارة الرئيس دونالد ترمب إلى اتخاذ خطوات تتيح للمؤسسة الأميركية لتمويل التنمية (DFC) دعم الاستثمارات في سوريا، محذرين من أن ...",
+          "link": "https://www.syria.tv/%D8%B9%D8%B6%D9%88%D8%A7%D9%86-%D8%A8%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D9%8A%D8%AD%D8%B0%D8%B1%D8%A7%D9%86-%D9%85%D9%86-%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%84%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%88%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
+          "publishedAt": "2026-12-24T11:46:38.000Z",
+          "files": [
+            "congress",
+            "economy"
+          ],
+          "seenBefore": false,
+          "us": true
+        }
+      ]
+    },
+    {
+      "id": "sanctions",
+      "label": "ملف العقوبات والاعتراف الأمريكي",
+      "verification": "مصدر واحد",
+      "contested": false,
+      "independentSources": 1,
+      "sources": [
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "الإعلام السوري المستقل"
+      ],
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 1,
+      "stale": false,
+      "echoed": false,
+      "usItems": 1,
+      "score": 15,
+      "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "عقوبات لمواجهة التعديات على شبكة الكهرباء في الرقة.. ما هي؟",
+          "excerpt": "تدرس الشركة العامة للكهرباء في محافظة الرقة تشديد الإجراءات بحق المتورطين في التعديات وسرقة التيار الكهربائي..",
+          "link": "https://www.syria.tv/%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%82%D8%A9-%D9%85%D8%A7-%D9%87%D9%8A%D8%9F",
+          "publishedAt": "2026-12-24T07:54:33.000Z",
+          "files": [
+            "sanctions"
+          ],
+          "seenBefore": false,
+          "us": true
         }
       ]
     },
@@ -120,13 +410,13 @@
         "الإعلام السوري المستقل",
         "الكونغرس والتوازن السياسي الأمريكي"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-24 08:10",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": true,
       "usItems": 2,
-      "score": 18,
+      "score": 9,
       "items": [
         {
           "source": "North Press Agency (English)",
@@ -139,7 +429,7 @@
           "files": [
             "economy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         },
         {
@@ -159,37 +449,65 @@
       ]
     },
     {
-      "id": "lebanon",
-      "label": "المسار اللبناني الموازي",
+      "id": "israel",
+      "label": "الملف الإسرائيلي",
       "verification": "مصدر واحد",
       "contested": false,
       "independentSources": 1,
       "sources": [
-        "The National"
+        "تلفزيون سوريا"
       ],
       "circles": [
-        "الإعلام المتخصص"
+        "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-24 08:10",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
-      "usItems": 0,
+      "usItems": 1,
       "score": 8,
       "items": [
         {
-          "source": "The National",
-          "sourceId": "the-national",
-          "circle": "الإعلام المتخصص",
-          "title": "Kuwait foils terror plots, Lebanon opens second airport and UAE declares 2027 Year of Resilience",
-          "excerpt": "Today on Trending Middle East, Kuwait has thwarted two terrorist plots and arrested two citizens linked to ISIS and Al Qaeda, the country's Interior Ministry says.Lebanon opens its second airport in Qlayaat, in the north of the country, des",
-          "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/24/kuwait-foils-terror-plots-lebanon-opens-second-airport-and-uae-declares-2027-year-of-resilience/",
-          "publishedAt": "2026-12-24T05:43:37.000Z",
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "\"المونيتور\": تباين إسرائيلي بشأن سوريا والمفاوضات قد تتجدد قريبا",
+          "excerpt": "مصادر إسرائيلية تتحدث لـ\"المونيتور\" عن تجدد قريب للمفاوضات مع سوريا، وسط تباين داخلي حول الأولويات وتمسّك إسرائيلي بقمم جبل الشيخ – تلفزيون سوريا",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D9%85%D9%88%D9%86%D9%8A%D8%AA%D9%88%D8%B1-%D8%AA%D8%A8%D8%A7%D9%8A%D9%86-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A8%D8%B4%D8%A3%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D9%82%D8%AF-%D8%AA%D8%AA%D8%AC%D8%AF%D8%AF-%D9%82%D8%B1%D9%8A%D8%A8%D8%A7",
+          "publishedAt": "2026-12-23T18:48:35.000Z",
           "files": [
-            "lebanon"
+            "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "\"ستهتز الأرض\".. كاتس يحذّر آيزنكوت من الانسحاب في سوريا ويكشف مطالب دمشق",
+          "excerpt": "حذّر وزير الدفاع الإسرائيلي السابق يسرائيل كاتس آيزنكوت من الانسحاب من سوريا، وكشف مطالب دمشق بالعودة لخطوط 1974 عقب تصريحات ترامب.",
+          "link": "https://www.syria.tv/%D8%B3%D8%AA%D9%87%D8%AA%D8%B2-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6-%D9%83%D8%A7%D8%AA%D8%B3-%D9%8A%D8%AD%D8%B0%D9%91%D8%B1-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D8%B7%D8%A7%D9%84%D8%A8-%D8%AF%D9%85%D8%B4%D9%82",
+          "publishedAt": "2026-12-23T17:09:23.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": true,
+          "us": true
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "بعد اختطافهم.. قوات الاحتلال الإسرائيلي تفرج عن 5 أشخاص في ريف القنيطرة",
+          "excerpt": "أفاد مراسل تلفزيون سوريا بأن قوات الاحتلال الإسرائيلي اختطفت 5 أشخاص خلال توغلها في إحدى قرى ريف القنيطرة الأوسط، قبل أن تفرج عنهم.",
+          "link": "https://www.syria.tv/%D8%A8%D8%B9%D8%AF-%D8%A7%D8%AE%D8%AA%D8%B7%D8%A7%D9%81%D9%87%D9%85-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%AA%D9%81%D8%B1%D8%AC-%D8%B9%D9%86-5-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9",
+          "publishedAt": "2026-12-23T16:52:26.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": true,
           "us": false
         }
       ]
@@ -199,24 +517,22 @@
       "label": "الحراك الدبلوماسي حول سوريا",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 3,
+      "independentSources": 2,
       "sources": [
         "North Press Agency (English)",
-        "سانا — قسم السياسة",
-        "The National"
+        "سانا — قسم السياسة"
       ],
       "circles": [
         "الإعلام السوري المستقل",
-        "المصادر الرسمية السورية",
-        "الإعلام المتخصص"
+        "المصادر الرسمية السورية"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-24 01:52",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-24 08:10",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 7,
+      "score": 3,
       "items": [
         {
           "source": "North Press Agency (English)",
@@ -242,124 +558,6 @@
           "publishedAt": "2026-12-23T18:55:15.000Z",
           "files": [
             "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "The National",
-          "sourceId": "the-national",
-          "circle": "الإعلام المتخصص",
-          "title": "Sheikh Abdullah bin Zayed meets King Hamad on Bahrain visit",
-          "excerpt": "Sheikh Abdullah bin Zayed, Deputy Prime Minister and Minister of Foreign Affairs, held high-level talks with King Hamad on a working visit to Bahrain aimed at furthering long-standing ties between the Gulf neighbours.Sheikh Abdullah arrived",
-          "link": "https://www.thenationalnews.com/news/uae/2026/12/23/sheikh-abdullah-bin-zayed-meets-king-hamad-on-bahrain-visit/",
-          "publishedAt": "2026-12-23T08:23:21.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "turkey",
-      "label": "الملف التركي",
-      "verification": "مصدر واحد",
-      "contested": false,
-      "independentSources": 1,
-      "sources": [
-        "Jerusalem Post — الشرق الأوسط"
-      ],
-      "circles": [
-        "الملف الإسرائيلي والتركي"
-      ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-24 01:52",
-      "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
-      "echoed": false,
-      "usItems": 1,
-      "score": 7,
-      "items": [
-        {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "Eisenkot: Israel does not want to turn Turkey into an enemy, needs to Syria becoming client state",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5138,w_7704/752052' alt='Prime Minister Gadi Eisenkot leads the weekly cabinet meeting at the Prime Minister’s Office in Jerusalem,",
-          "link": "https://www.jpost.com/middle-east/article-919172",
-          "publishedAt": "2026-12-23T18:06:17.000Z",
-          "files": [
-            "turkey",
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "What Saudi Arabia, Turkey, and Syria want from the Trump-Eisenkot meeting - analysis",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/751945' alt='Prime Minister Gadi Eisenkot meets with President Donald Trump at Mar-a-Lago in Palm Beach, Florida on Dec",
-          "link": "https://www.jpost.com/middle-east/article-919097",
-          "publishedAt": "2026-12-23T09:07:36.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": true,
-          "us": true
-        }
-      ]
-    },
-    {
-      "id": "israel",
-      "label": "الملف الإسرائيلي",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 2,
-      "sources": [
-        "North Press Agency (English)",
-        "Jerusalem Post — الشرق الأوسط"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل",
-        "الملف الإسرائيلي والتركي"
-      ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-24 01:52",
-      "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
-      "echoed": false,
-      "usItems": 0,
-      "score": 7,
-      "items": [
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Israeli army says It strikes Hezbollah sites in Lebanon",
-          "excerpt": "QAMISHLI, Syria (North Press) – The Israeli military said on Wednesday it carried out airstrikes on areas in southern and eastern Lebanon, targeting facilities at a Hezbollah missile production site near the town of Janta in the Bekaa Valle",
-          "link": "https://npasyria.com/en/144869/",
-          "publishedAt": "2026-12-23T13:13:17.000Z",
-          "files": [
-            "israel",
-            "lebanon"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "Ending Syria protection risks crisis of confidence, Israeli Druze official warns 'Post' - interview",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3000,w_4500/749341' alt='Israeli military vehicles patrol near the border with Syria in the Golan Heights, a day after a security i",
-          "link": "https://www.jpost.com/middle-east/article-919140",
-          "publishedAt": "2026-12-23T12:39:38.000Z",
-          "files": [
-            "israel"
           ],
           "seenBefore": true,
           "us": false
