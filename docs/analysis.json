@@ -1,20 +1,20 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-25T15:09:34.163Z",
+    "generatedAt": "2026-12-25T20:31:22.849Z",
     "windowHours": 24,
-    "from": "2026-12-24T15:09:34.163Z",
-    "to": "2026-12-25T15:09:34.163Z"
+    "from": "2026-12-24T20:31:22.849Z",
+    "to": "2026-12-25T20:31:22.849Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 8,
-    "files": 3,
+    "items": 12,
+    "files": 4,
     "withNew": 2,
-    "stale": 1,
+    "stale": 2,
     "contested": 0,
-    "echoed": 1,
+    "echoed": 0,
     "americanItems": 0,
-    "archiveCycles": 1499
+    "archiveCycles": 1500
   },
   "emptyCircles": [
     "الكونغرس",
@@ -27,38 +27,67 @@
     "الملف التركي",
     "الملف الإسرائيلي"
   ],
-  "errors": [
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "message": "fetch failed"
-    }
-  ],
+  "errors": [],
   "files": [
     {
       "id": "other",
       "label": "بنود خارج الملفات المعرّفة",
-      "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
+      "verification": "مصدران مستقلان فأكثر",
       "contested": false,
       "independentSources": 3,
       "sources": [
-        "North Press Agency (English)",
         "سانا — قسم السياسة",
-        "The National"
+        "North Press Agency (English)",
+        "تلفزيون سوريا"
       ],
       "circles": [
-        "الإعلام السوري المستقل",
         "المصادر الرسمية السورية",
-        "الإعلام المتخصص"
+        "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 4 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 1,
+      "newItems": 4,
       "stale": false,
-      "echoed": true,
+      "echoed": false,
       "usItems": 0,
-      "score": 19,
+      "score": 32,
       "items": [
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "رابطة العالم الإسلامي تدين تفجير المزة وتؤكد تضامنها مع سوريا",
+          "excerpt": "مكة ‏ أدانت رابطة العالم الإسلامي، اليوم الجمعة، التفجير الذي وقع ‏أمس في منطقة المزة ‏بدمشق، وأسفر عن عدد من القتلى والجرحى.‏ وذكرت الأمانة العامة للرابطة، في بيان نشر عبر منصة (إكس)، أن أمينها العام رئيس ‏هيئة علماء المسلمين، محمد بن عبد ",
+          "link": "https://sana.sy/politics/2675182/",
+          "publishedAt": "2026-12-25T17:02:49.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Syria arrests former deputy defense minister Talal Tlass and son",
+          "excerpt": "QAMISHLI, Syria (North Press) – Syria&#8217;s Internal Security Forces said on Friday they had arrested Gen. Talal Mustafa Tlass, a deputy defense minister under the former Assad government, and his son, Brig. Gen. Mustafa Tlass, in Damascu",
+          "link": "https://npasyria.com/en/144915/",
+          "publishedAt": "2026-12-25T16:51:44.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "خاص | مكافحة الإرهاب تقبض على نائب وزير الدفاع في النظام المخلوع",
+          "excerpt": "قالت مصادر خاصة لموقع تلفزيون سوريا، إن قوات مكافحة الإرهاب السورية ألقت القبض على العماد طلال طلاس نائب وزير الدفاع في النظام المخلوع فهد الفريج.",
+          "link": "https://www.syria.tv/%D8%AE%D8%A7%D8%B5-%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8-%D8%AA%D9%82%D8%A8%D8%B6-%D8%B9%D9%84%D9%89-%D9%86%D8%A7%D8%A6%D8%A8-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%88%D8%B9",
+          "publishedAt": "2026-12-25T12:37:06.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "North Press Agency (English)",
           "sourceId": "npasyria-en",
@@ -67,6 +96,18 @@
           "excerpt": "QAMISHLI, Syria (North Press) – Arab and Islamic countries, along with regional organizations, condemned a bombing targeting a security checkpoint in Damascus, expressing solidarity with Syria and support for efforts to maintain security an",
           "link": "https://npasyria.com/en/144910/",
           "publishedAt": "2026-12-25T11:20:20.000Z",
+          "files": [],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "الاحتلال قد يتنازل في سوريا.. و3 سيناريوهات محتملة لمستقبل انتشاره العسكري",
+          "excerpt": "نقل موقع إسرائيلي عن مسؤول رفيع أن إسرائيل قد تدرس تقديم تنازلات في سوريا، مشيرا إلى 3 سيناريوهات لمستقبل الوجود العسكري للاحتلال",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%82%D8%AF-%D9%8A%D8%AA%D9%86%D8%A7%D8%B2%D9%84-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%883-%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D9%85%D8%AD%D8%AA%D9%85%D9%84%D8%A9-%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1%D9%87-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A",
+          "publishedAt": "2026-12-25T08:10:15.000Z",
           "files": [],
           "seenBefore": false,
           "us": false
@@ -94,40 +135,68 @@
           "files": [],
           "seenBefore": true,
           "us": false
-        },
+        }
+      ]
+    },
+    {
+      "id": "israel",
+      "label": "الملف الإسرائيلي",
+      "verification": "مصدر واحد",
+      "contested": false,
+      "independentSources": 1,
+      "sources": [
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "الإعلام السوري المستقل"
+      ],
+      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 2,
+      "stale": false,
+      "echoed": false,
+      "usItems": 0,
+      "score": 18,
+      "items": [
         {
-          "source": "The National",
-          "sourceId": "the-national",
-          "circle": "الإعلام المتخصص",
-          "title": "Car bomb kills three and wounds seven in Damascus",
-          "excerpt": "At least three people died and seven were wounded when a car bomb detonated in the Mazzeh neighbourhood of Damascus on Thursday, Syria's state-run Al Ekhbariya TV channel reported.A car that appeared to be a taxi was used to carry out the a",
-          "link": "https://www.thenationalnews.com/news/2026/12/24/three-killed-and-seven-injured-in-damascus-car-bombing/",
-          "publishedAt": "2026-12-24T18:28:28.000Z",
-          "files": [],
-          "seenBefore": true,
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "اختطاف ثلاثة أشخاص بينهم قاصر.. توغلات إسرائيلية جديدة في القنيطرة ودرعا",
+          "excerpt": "شهدت مناطق في ريفي القنيطرة ودرعا الغربي، الجمعة، توغلات عسكرية لقوات الاحتلال الإسرائيلي، ترافقت مع اختطاف ثلاثة أشخاص، بينهم قاصر، وتجريف أراضٍ زراعية وتخريب",
+          "link": "https://www.syria.tv/%D8%A7%D8%AE%D8%AA%D8%B7%D8%A7%D9%81-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D9%82%D8%A7%D8%B5%D8%B1-%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%88%D8%AF%D8%B1%D8%B9%D8%A7",
+          "publishedAt": "2026-12-25T17:01:22.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
           "us": false
         },
         {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
           "circle": "الإعلام السوري المستقل",
-          "title": "Explosion in Damascus taxi kills three, injures seven",
-          "excerpt": "QAMISHLI, Syria (North Press) – Three people were killed and seven others injured on Thursday in an explosion inside a taxi in the Mezzeh area of Damascus, Syria’s Health Ministry told the state-run SANA news agency. Amin Suleiman, director",
-          "link": "https://npasyria.com/en/144895/",
-          "publishedAt": "2026-12-24T17:02:14.000Z",
-          "files": [],
-          "seenBefore": true,
+          "title": "بين همّ المعيشة وخطر التوغلات.. كيف يعيش أهالي القنيطرة؟",
+          "excerpt": "تتشابه صباحات السوريين كثيراً حين يتعلق الأمر بهمّ المعيشة، فمن حلب شمالاً إلى القنيطرة جنوباً، يبدأ كثيرون يومهم بالتفكير في الرزق..",
+          "link": "https://www.syria.tv/%D8%A8%D9%8A%D9%86-%D9%87%D9%85%D9%91-%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%B4%D8%A9-%D9%88%D8%AE%D8%B7%D8%B1-%D8%A7%D9%84%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D8%AA-%D9%83%D9%8A%D9%81-%D9%8A%D8%B9%D9%8A%D8%B4-%D8%A3%D9%87%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9%D8%9F",
+          "publishedAt": "2026-12-25T03:02:19.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
           "us": false
         },
         {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
           "circle": "الإعلام السوري المستقل",
-          "title": "UN appoints Tunisian judge to head Syria inquiry commission",
-          "excerpt": "QAMISHLI, Syria (North Press) – The President of the United Nations Human Rights Council has appointed Tunisian judge Monia Ammar as chair of the Independent International Commission of Inquiry on Syria, according to an announcement release",
-          "link": "https://npasyria.com/en/144891/",
-          "publishedAt": "2026-12-24T16:19:58.000Z",
-          "files": [],
+          "title": "70 قتيلاً و1446 توغلاً.. حصيلة انتهاكات الاحتلال في سوريا خلال عهد نتنياهو",
+          "excerpt": "استغل الاحتلال الإسرائيلي سقوط نظام بشار الأسد في 8 كانون الأول 2024 ليعلن انهيار اتفاقية فصل القوات لعام 1974، ويفرض سيطرته على المنطقة السورية العازلة ومواقع",
+          "link": "https://www.syria.tv/70-%D9%82%D8%AA%D9%8A%D9%84%D8%A7%D9%8B-%D9%881446-%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D9%8B-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%B9%D9%87%D8%AF-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
+          "publishedAt": "2026-12-24T21:10:40.000Z",
+          "files": [
+            "israel"
+          ],
           "seenBefore": true,
           "us": false
         }
@@ -145,13 +214,13 @@
       "circles": [
         "المصادر الرسمية السورية"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-25 15:09",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 12,
+      "score": 3,
       "items": [
         {
           "source": "سانا — قسم السياسة",
@@ -164,7 +233,7 @@
           "files": [
             "turkey"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         }
       ]
@@ -181,7 +250,7 @@
       "circles": [
         "الإعلام المتخصص"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-25 07:36",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-25 15:09",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
