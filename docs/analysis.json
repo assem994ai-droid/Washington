@@ -1,29 +1,31 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-25T07:36:42.638Z",
+    "generatedAt": "2026-12-25T15:09:34.163Z",
     "windowHours": 24,
-    "from": "2026-12-24T07:36:42.638Z",
-    "to": "2026-12-25T07:36:42.638Z"
+    "from": "2026-12-24T15:09:34.163Z",
+    "to": "2026-12-25T15:09:34.163Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 20,
-    "files": 4,
-    "withNew": 3,
+    "items": 8,
+    "files": 3,
+    "withNew": 2,
     "stale": 1,
     "contested": 0,
     "echoed": 1,
-    "americanItems": 1,
-    "archiveCycles": 1498
+    "americanItems": 0,
+    "archiveCycles": 1499
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
     "الكونغرس والتوازن السياسي الأمريكي",
     "مراكز الفكر",
+    "الملف الإسرائيلي والتركي",
     "الإعلام الدولي",
     "التقارير الرسمية الدورية",
-    "الملف التركي"
+    "الملف التركي",
+    "الملف الإسرائيلي"
   ],
   "errors": [
     {
@@ -38,30 +40,37 @@
       "label": "بنود خارج الملفات المعرّفة",
       "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
       "contested": false,
-      "independentSources": 6,
+      "independentSources": 3,
       "sources": [
-        "سانا — قسم السياسة",
-        "Middle East Eye",
-        "The National",
         "North Press Agency (English)",
-        "Ynet News (English)",
-        "Jerusalem Post — الشرق الأوسط"
+        "سانا — قسم السياسة",
+        "The National"
       ],
       "circles": [
-        "المصادر الرسمية السورية",
-        "الإعلام المتخصص",
         "الإعلام السوري المستقل",
-        "الملف الإسرائيلي",
-        "الملف الإسرائيلي والتركي"
+        "المصادر الرسمية السورية",
+        "الإعلام المتخصص"
       ],
-      "history": "تطوّر جديد — 3 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 3,
+      "newItems": 1,
       "stale": false,
       "echoed": true,
-      "usItems": 1,
-      "score": 46,
+      "usItems": 0,
+      "score": 19,
       "items": [
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Arab, Islamic countries condemn Damascus checkpoint bombing",
+          "excerpt": "QAMISHLI, Syria (North Press) – Arab and Islamic countries, along with regional organizations, condemned a bombing targeting a security checkpoint in Damascus, expressing solidarity with Syria and support for efforts to maintain security an",
+          "link": "https://npasyria.com/en/144910/",
+          "publishedAt": "2026-12-25T11:20:20.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "سانا — قسم السياسة",
           "sourceId": "sana-ar",
@@ -82,18 +91,6 @@
           "excerpt": "أدانت الجمهورية العربية السورية بأشد العبارات التفجير الإرهابي الذي استهدف مشاركين في صلاة جنازة في إقليم خيبر بختونخوا بجمهورية باكستان الإسلامية، وأسفر عن سقوط عشرات الضحايا والمصابين.",
           "link": "https://sana.sy/syria-and-the-world/2674594/",
           "publishedAt": "2026-12-24T20:50:00.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "Saudi Arabia condemns deadly explosion in Damascus",
-          "excerpt": "<article data-history-node-id=\"452756\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-condemns-deadly-explosion-damascus\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middleeasteye.net/l",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-condemns-deadly-explosion-damascus",
-          "publishedAt": "2026-12-24T19:10:36.000Z",
           "files": [],
           "seenBefore": true,
           "us": false
@@ -123,18 +120,6 @@
           "us": false
         },
         {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "Three killed after vehicle explodes in Syrian capital Damascus",
-          "excerpt": "<article data-history-node-id=\"452751\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/three-killed-after-vehicle-explodes-syrian-capital-damascus\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middlee",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/three-killed-after-vehicle-explodes-syrian-capital-damascus",
-          "publishedAt": "2026-12-24T17:00:43.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
           "source": "North Press Agency (English)",
           "sourceId": "npasyria-en",
           "circle": "الإعلام السوري المستقل",
@@ -145,125 +130,39 @@
           "files": [],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "Three killed after vehicle explodes in Syrian capital Damascus",
-          "excerpt": "<article data-history-node-id=\"452748\" about=\"https://www.middleeasteye.net/news/three-people-killed-vehicle-explodes-syria-damascus\" class=\"story default clearfix\"> <h2> <a href=\"https://www.middleeasteye.net/news/three-people-killed-vehic",
-          "link": "https://www.middleeasteye.net/news/three-people-killed-vehicle-explodes-syria-damascus",
-          "publishedAt": "2026-12-24T16:10:27.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "Ynet News (English)",
-          "sourceId": "ynet-en",
-          "circle": "الملف الإسرائيلي",
-          "title": "Five fronts, too few soldiers and pressure from Trump: The IDF's challenges in 2027",
-          "excerpt": "From Gaza and Lebanon to Syria, the West Bank and Iran, the IDF enters 2027 stretched across multiple fronts, facing a severe manpower shortage, uncertain diplomatic agreements and the challenge of turning military gains into lasting securi",
-          "link": "https://www.ynetnews.com/article/h1jox9cz7e",
-          "publishedAt": "2026-12-24T13:26:48.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": true
-        },
-        {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "Syria's Alawites still face persecution despite 1.8 million refugee returns, EU agency says",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2260,w_3500/752214' alt='A young migrant pulls a fire extinguisher in a muddy field at a camp of makeshift shelters for migrants an",
-          "link": "https://www.jpost.com/middle-east/article-919280",
-          "publishedAt": "2026-12-24T13:21:26.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "Ynet News (English)",
-          "sourceId": "ynet-en",
-          "circle": "الملف الإسرائيلي",
-          "title": "Syrian national indicted in weapons smuggling scheme involving IDF soldiers",
-          "excerpt": "Prosecutors accuse Syrian national, 31, of supplying large quantities of weapons to an IDF career soldier in exchange for thousands of dollars; Israeli father and son face charges over arms deals worth more than 1 million shekels",
-          "link": "https://www.ynetnews.com/article/rjlezd5bqe",
-          "publishedAt": "2026-12-24T12:04:54.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Ynet News (English)",
-          "sourceId": "ynet-en",
-          "circle": "الملف الإسرائيلي",
-          "title": "IDF kills Hamas commander involved in abduction of three soldiers on Oct. 7",
-          "excerpt": "Military says Momen Abu Mahdi, a Hamas naval commander involved in the kidnapping of Ron Sherman, Nik Beizer and Tamir Nimrodi, continued planning attacks and rebuilding terror group's capabilities in violation of the ceasefire",
-          "link": "https://www.ynetnews.com/article/rkbjuu9wql",
-          "publishedAt": "2026-12-24T09:28:16.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "The National",
-          "sourceId": "the-national",
-          "circle": "الإعلام المتخصص",
-          "title": "Iraq sentences 10 foreign ISIS members transferred from Syria to life in jail",
-          "excerpt": "An Iraqi court has sentenced 10 foreign citizens to life in prison for membership of ISIS, the Supreme Judiciary Council announced, in the first verdicts against those transferred from north-eastern Syria this year.The men are among 5,704 t",
-          "link": "https://www.thenationalnews.com/news/mena/2026/12/24/iraq-sentences-10-foreign-isis-members-transferred-from-syria-to-life-in-jail/",
-          "publishedAt": "2026-12-24T08:41:36.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
         }
       ]
     },
     {
-      "id": "israel",
-      "label": "الملف الإسرائيلي",
+      "id": "turkey",
+      "label": "الملف التركي",
       "verification": "مصدر واحد",
       "contested": false,
       "independentSources": 1,
       "sources": [
-        "Ynet News (English)"
+        "سانا — قسم السياسة"
       ],
       "circles": [
-        "الملف الإسرائيلي"
+        "المصادر الرسمية السورية"
       ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 2,
+      "newItems": 1,
       "stale": false,
       "echoed": false,
       "usItems": 0,
-      "score": 17,
+      "score": 12,
       "items": [
         {
-          "source": "Ynet News (English)",
-          "sourceId": "ynet-en",
-          "circle": "الملف الإسرائيلي",
-          "title": "The Hamas mole who fooled Israel and is now back in Gaza",
-          "excerpt": "A Palestinian informant recruited by the Shin Bet secretly worked for Hamas, feeding Israel false intelligence for nearly two years; newly released court records expose the betrayal that led to his 25-year prison sentence and subsequent rel",
-          "link": "https://www.ynetnews.com/article/hksyztizxg",
-          "publishedAt": "2026-12-25T06:09:44.000Z",
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "تركيا تدين تفجير المزة وتؤكد دعم سوريا في مكافحة الإرهاب",
+          "excerpt": "أدانت تركيا اليوم الجمعة التفجير الذي وقع أمس في منطقة المزة بدمشق، وأسفر عن ‏مقتل وإصابة عدد من الأشخاص، مؤكدة تضامنها مع سوريا ودعم الجهود الرامية إلى ‏مكافحة الإرهاب.‏",
+          "link": "https://sana.sy/politics/2674985/",
+          "publishedAt": "2026-12-25T12:57:16.000Z",
           "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Ynet News (English)",
-          "sourceId": "ynet-en",
-          "circle": "الملف الإسرائيلي",
-          "title": "Netanyahu claims organized provocations at anti-government protests, accuses Golan of incitement",
-          "excerpt": "Opposition leader in press conference calls for mass turnout at Saturday’s Tel Aviv rally, urges supporters to avoid violence; he says Israel must be prepared to act independently against Iran and rules out presidential bid ahead of Friday’",
-          "link": "https://www.ynetnews.com/article/rjilqacwqx",
-          "publishedAt": "2026-12-24T18:04:04.000Z",
-          "files": [
-            "israel"
+            "turkey"
           ],
           "seenBefore": false,
           "us": false
@@ -273,24 +172,22 @@
     {
       "id": "lebanon",
       "label": "المسار اللبناني الموازي",
-      "verification": "مصدران مستقلان فأكثر",
+      "verification": "مصدر واحد",
       "contested": false,
-      "independentSources": 2,
+      "independentSources": 1,
       "sources": [
-        "The National",
-        "Jerusalem Post — الشرق الأوسط"
+        "The National"
       ],
       "circles": [
-        "الإعلام المتخصص",
-        "الملف الإسرائيلي والتركي"
+        "الإعلام المتخصص"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-25 07:36",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 13,
+      "score": -1,
       "items": [
         {
           "source": "The National",
@@ -302,87 +199,6 @@
           "publishedAt": "2026-12-25T05:52:42.000Z",
           "files": [
             "lebanon"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "'Lebanese army is not strong enough to take on Hezbollah,' former UNIFIL officer says - exclusive",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/752237' alt='Members of the United Nations Interim Force in Lebanon (UNIFIL) stand guard in Shebaa, southern Lebanon, D",
-          "link": "https://www.jpost.com/middle-east/article-919295",
-          "publishedAt": "2026-12-24T14:53:14.000Z",
-          "files": [
-            "lebanon"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "Liberman orders seizure of over $6m. in digital assets linked to IRGC, Hezbollah, Hamas",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3918,w_5874/751956' alt='Defense Minister Avigdor Liberman, December 23, 2026. (photo credit: Marc Israel Sellem/Jerusalem Post)' t",
-          "link": "https://www.jpost.com/middle-east/article-919235",
-          "publishedAt": "2026-12-24T10:22:33.000Z",
-          "files": [
-            "lebanon"
-          ],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "turkey",
-      "label": "الملف التركي",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 2,
-      "sources": [
-        "North Press Agency (English)",
-        "سانا — قسم السياسة"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل",
-        "المصادر الرسمية السورية"
-      ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-25 01:00",
-      "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
-      "echoed": false,
-      "usItems": 0,
-      "score": 7,
-      "items": [
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Mardin Governor inspects Nusaybin crossing on Syria-Turkey border",
-          "excerpt": "QAMISHLI, Syria (North Press) – Mardin Governor Suleyman Elban inspected ongoing preparations at the Nusaybin customs border crossing with Syria, including infrastructure works, structural improvements and technical upgrades ahead of its pl",
-          "link": "https://npasyria.com/en/144885/",
-          "publishedAt": "2026-12-24T12:56:09.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "سانا — قسم السياسة",
-          "sourceId": "sana-ar",
-          "circle": "المصادر الرسمية السورية",
-          "title": "الدفاع التركية: ضرورة وضع حد للانتهاكات الإسرائيلية لسيادة سوريا",
-          "excerpt": "أكدت وزارة الدفاع التركية ضرورة وقف الانتهاكات الإسرائيلية لسيادة سوريا ووحدة ‏أراضيها، مشيرة إلى أن الاعتداءات الإسرائيلية",
-          "link": "https://sana.sy/syria-and-the-world/2673981/",
-          "publishedAt": "2026-12-24T11:44:04.000Z",
-          "files": [
-            "turkey",
-            "israel"
           ],
           "seenBefore": true,
           "us": false
