@@ -1,31 +1,58 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-24T20:53:51.001Z",
+    "generatedAt": "2026-12-25T01:00:25.409Z",
     "windowHours": 24,
-    "from": "2026-12-23T20:53:51.001Z",
-    "to": "2026-12-24T20:53:51.001Z"
+    "from": "2026-12-24T01:00:25.409Z",
+    "to": "2026-12-25T01:00:25.409Z"
   },
   "counts": {
-    "total": 26,
+    "total": 27,
     "byCircle": {
-      "الإعلام الدولي": 2,
       "الإعلام السوري المستقل": 13,
+      "المصادر الرسمية السورية": 3,
+      "الإعلام الدولي": 1,
       "الإعلام المتخصص": 7,
-      "الملف الإسرائيلي والتركي": 3,
-      "المصادر الرسمية السورية": 1
+      "الملف الإسرائيلي والتركي": 3
     },
     "bySource": {
-      "Al Jazeera English": 2,
       "تلفزيون سوريا": 8,
+      "سانا — قسم السياسة": 3,
+      "Al Jazeera English": 1,
       "Middle East Eye": 3,
       "The National": 4,
       "North Press Agency (English)": 5,
-      "Jerusalem Post — الشرق الأوسط": 3,
-      "سانا — قسم السياسة": 1
+      "Jerusalem Post — الشرق الأوسط": 3
     }
   },
   "errors": [],
   "items": [
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "70 قتيلاً و1446 توغلاً.. حصيلة انتهاكات الاحتلال في سوريا خلال عهد نتنياهو",
+      "excerpt": "استغل الاحتلال الإسرائيلي سقوط نظام بشار الأسد في 8 كانون الأول 2024 ليعلن انهيار اتفاقية فصل القوات لعام 1974، ويفرض سيطرته على المنطقة السورية العازلة ومواقع",
+      "link": "https://www.syria.tv/70-%D9%82%D8%AA%D9%8A%D9%84%D8%A7%D9%8B-%D9%881446-%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D9%8B-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%B9%D9%87%D8%AF-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
+      "publishedAt": "2026-12-24T21:10:40.000Z"
+    },
+    {
+      "source": "سانا — قسم السياسة",
+      "sourceId": "sana-ar",
+      "circle": "المصادر الرسمية السورية",
+      "title": "مصر تدين الانفجار في المزة وتؤكد دعمها لوحدة سوريا واستقرارها",
+      "excerpt": "‏ أدانت مصر، اليوم الخميس، بأشد العبارات التفجير الذي وقع في منطقة المزة ‏بالعاصمة دمشق، وأسفر عن مقتل وإصابة عدد من الأشخاص، مؤكدة رفضها لكل ‏أشكال العنف والإرهاب التي تستهدف زعزعة الأمن والاستقرار في سوريا.‏ وجددت وزارة الخارجية المصرية، ",
+      "link": "https://sana.sy/politics/2674579/",
+      "publishedAt": "2026-12-24T20:55:00.000Z"
+    },
+    {
+      "source": "سانا — قسم السياسة",
+      "sourceId": "sana-ar",
+      "circle": "المصادر الرسمية السورية",
+      "title": "سوريا تدين التفجير الإرهابي في إقليم خيبر بختونخوا وتؤكد تضامنها مع باكستان",
+      "excerpt": "أدانت الجمهورية العربية السورية بأشد العبارات التفجير الإرهابي الذي استهدف مشاركين في صلاة جنازة في إقليم خيبر بختونخوا بجمهورية باكستان الإسلامية، وأسفر عن سقوط عشرات الضحايا والمصابين.",
+      "link": "https://sana.sy/syria-and-the-world/2674594/",
+      "publishedAt": "2026-12-24T20:50:00.000Z"
+    },
     {
       "source": "Al Jazeera English",
       "sourceId": "aljazeera-en",
@@ -106,15 +133,6 @@
       "excerpt": "<article data-history-node-id=\"452748\" about=\"https://www.middleeasteye.net/news/three-people-killed-vehicle-explodes-syria-damascus\" class=\"story default clearfix\"> <h2> <a href=\"https://www.middleeasteye.net/news/three-people-killed-vehic",
       "link": "https://www.middleeasteye.net/news/three-people-killed-vehicle-explodes-syria-damascus",
       "publishedAt": "2026-12-24T16:10:27.000Z"
-    },
-    {
-      "source": "Al Jazeera English",
-      "sourceId": "aljazeera-en",
-      "circle": "الإعلام الدولي",
-      "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-      "excerpt": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-      "publishedAt": "2026-12-24T15:00:34.000Z"
     },
     {
       "source": "Jerusalem Post — الشرق الأوسط",
@@ -250,15 +268,6 @@
       "excerpt": "For decades, Souad Al Masri welcomed the Christmas season by preparing barbara, a traditional sweet dish, and sharing it with relatives, friends and neighbours in Gaza.That tradition was disrupted by the war between Israel and Hamas that be",
       "link": "https://www.thenationalnews.com/news/mena/2026/12/24/gazans-reviving-christmas-traditions-after-more-than-year-of-fragile-peace/",
       "publishedAt": "2026-12-24T02:00:00.000Z"
-    },
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "circle": "الإعلام السوري المستقل",
-      "title": "وزير الصحة السوري يستعرض نتائج جولاته الميدانية ومشاريع لتطوير القطاع الصحي",
-      "excerpt": "كشف وزير الصحة السوري مصعب العلي، الأربعاء، عن نتائج جولات ميدانية أجرتها الوزارة خلال الأسبوع الجاري في عدد من المحافظات، شملت دير الزور وإدلب ودرعا والقنيطرة",
-      "link": "https://www.syria.tv/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%AC%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A",
-      "publishedAt": "2026-12-24T00:24:25.000Z"
     }
   ]
 }

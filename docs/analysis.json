@@ -1,20 +1,20 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-24T20:53:51.001Z",
+    "generatedAt": "2026-12-25T01:00:25.409Z",
     "windowHours": 24,
-    "from": "2026-12-23T20:53:51.001Z",
-    "to": "2026-12-24T20:53:51.001Z"
+    "from": "2026-12-24T01:00:25.409Z",
+    "to": "2026-12-25T01:00:25.409Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 26,
+    "items": 27,
     "files": 7,
-    "withNew": 3,
-    "stale": 4,
+    "withNew": 2,
+    "stale": 5,
     "contested": 0,
     "echoed": 1,
     "americanItems": 5,
-    "archiveCycles": 1496
+    "archiveCycles": 1497
   },
   "emptyCircles": [
     "الكونغرس",
@@ -32,8 +32,9 @@
       "label": "بنود خارج الملفات المعرّفة",
       "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
       "contested": false,
-      "independentSources": 6,
+      "independentSources": 7,
       "sources": [
+        "سانا — قسم السياسة",
         "Al Jazeera English",
         "Middle East Eye",
         "The National",
@@ -42,19 +43,44 @@
         "Jerusalem Post — الشرق الأوسط"
       ],
       "circles": [
+        "المصادر الرسمية السورية",
         "الإعلام الدولي",
         "الإعلام المتخصص",
         "الإعلام السوري المستقل",
         "الملف الإسرائيلي والتركي"
       ],
-      "history": "تطوّر جديد — 7 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 7,
+      "newItems": 2,
       "stale": false,
       "echoed": true,
       "usItems": 1,
-      "score": 65,
+      "score": 48,
       "items": [
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "مصر تدين الانفجار في المزة وتؤكد دعمها لوحدة سوريا واستقرارها",
+          "excerpt": "‏ أدانت مصر، اليوم الخميس، بأشد العبارات التفجير الذي وقع في منطقة المزة ‏بالعاصمة دمشق، وأسفر عن مقتل وإصابة عدد من الأشخاص، مؤكدة رفضها لكل ‏أشكال العنف والإرهاب التي تستهدف زعزعة الأمن والاستقرار في سوريا.‏ وجددت وزارة الخارجية المصرية، ",
+          "link": "https://sana.sy/politics/2674579/",
+          "publishedAt": "2026-12-24T20:55:00.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "سوريا تدين التفجير الإرهابي في إقليم خيبر بختونخوا وتؤكد تضامنها مع باكستان",
+          "excerpt": "أدانت الجمهورية العربية السورية بأشد العبارات التفجير الإرهابي الذي استهدف مشاركين في صلاة جنازة في إقليم خيبر بختونخوا بجمهورية باكستان الإسلامية، وأسفر عن سقوط عشرات الضحايا والمصابين.",
+          "link": "https://sana.sy/syria-and-the-world/2674594/",
+          "publishedAt": "2026-12-24T20:50:00.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "Al Jazeera English",
           "sourceId": "aljazeera-en",
@@ -64,7 +90,7 @@
           "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
           "publishedAt": "2026-12-24T19:28:18.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -76,7 +102,7 @@
           "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-condemns-deadly-explosion-damascus",
           "publishedAt": "2026-12-24T19:10:36.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -88,7 +114,7 @@
           "link": "https://www.thenationalnews.com/news/2026/12/24/three-killed-and-seven-injured-in-damascus-car-bombing/",
           "publishedAt": "2026-12-24T18:28:28.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -100,7 +126,7 @@
           "link": "https://npasyria.com/en/144895/",
           "publishedAt": "2026-12-24T17:02:14.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -112,7 +138,7 @@
           "link": "https://www.middleeasteye.net/live-blog/live-blog-update/three-killed-after-vehicle-explodes-syrian-capital-damascus",
           "publishedAt": "2026-12-24T17:00:43.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -124,7 +150,7 @@
           "link": "https://npasyria.com/en/144891/",
           "publishedAt": "2026-12-24T16:19:58.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -135,18 +161,6 @@
           "excerpt": "<article data-history-node-id=\"452748\" about=\"https://www.middleeasteye.net/news/three-people-killed-vehicle-explodes-syria-damascus\" class=\"story default clearfix\"> <h2> <a href=\"https://www.middleeasteye.net/news/three-people-killed-vehic",
           "link": "https://www.middleeasteye.net/news/three-people-killed-vehicle-explodes-syria-damascus",
           "publishedAt": "2026-12-24T16:10:27.000Z",
-          "files": [],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Al Jazeera English",
-          "sourceId": "aljazeera-en",
-          "circle": "الإعلام الدولي",
-          "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-          "excerpt": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
-          "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-          "publishedAt": "2026-12-24T15:00:34.000Z",
           "files": [],
           "seenBefore": true,
           "us": false
@@ -234,69 +248,6 @@
           "files": [],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "وزير الصحة السوري يستعرض نتائج جولاته الميدانية ومشاريع لتطوير القطاع الصحي",
-          "excerpt": "كشف وزير الصحة السوري مصعب العلي، الأربعاء، عن نتائج جولات ميدانية أجرتها الوزارة خلال الأسبوع الجاري في عدد من المحافظات، شملت دير الزور وإدلب ودرعا والقنيطرة",
-          "link": "https://www.syria.tv/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%AC%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A",
-          "publishedAt": "2026-12-24T00:24:25.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "economy",
-      "label": "ملف الاقتصاد وإعادة الإعمار",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 2,
-      "sources": [
-        "تلفزيون سوريا",
-        "North Press Agency (English)"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل"
-      ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
-      "echoed": false,
-      "usItems": 2,
-      "score": 18,
-      "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "مشرّعان أميركيان يدعوان لدعم الاستثمار في سوريا ويحذّران من نفوذ الصين وروسيا",
-          "excerpt": "دعا مشرّعان أميركيان إدارة ترامب إلى إتاحة تمويل الاستثمارات في سوريا، محذّرين من خسارة فرص اقتصادية لصالح الصين وروسيا، ومشيدين بجهود إصلاح قانون العمل.",
-          "link": "https://www.syria.tv/%D9%85%D8%B4%D8%B1%D9%91%D8%B9%D8%A7%D9%86-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A7%D9%86-%D9%8A%D8%AF%D8%B9%D9%88%D8%A7%D9%86-%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%8A%D8%AD%D8%B0%D9%91%D8%B1%D8%A7%D9%86-%D9%85%D9%86-%D9%86%D9%81%D9%88%D8%B0-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%88%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
-          "publishedAt": "2026-12-24T19:26:16.000Z",
-          "files": [
-            "economy"
-          ],
-          "seenBefore": false,
-          "us": true
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "U.S. lawmakers urge Trump to back investment in Syria",
-          "excerpt": "QAMISHLI, Syria (North Press) – Two U.S. lawmakers from opposing parties on Wednesday urged the Trump administration to approve federal support for businesses seeking to invest in Syria, saying delays could undermine reconstruction efforts ",
-          "link": "https://npasyria.com/en/144878/",
-          "publishedAt": "2026-12-24T06:07:09.000Z",
-          "files": [
-            "economy"
-          ],
-          "seenBefore": true,
-          "us": true
         }
       ]
     },
@@ -318,8 +269,22 @@
       "stale": false,
       "echoed": false,
       "usItems": 0,
-      "score": 12,
+      "score": 13,
       "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "70 قتيلاً و1446 توغلاً.. حصيلة انتهاكات الاحتلال في سوريا خلال عهد نتنياهو",
+          "excerpt": "استغل الاحتلال الإسرائيلي سقوط نظام بشار الأسد في 8 كانون الأول 2024 ليعلن انهيار اتفاقية فصل القوات لعام 1974، ويفرض سيطرته على المنطقة السورية العازلة ومواقع",
+          "link": "https://www.syria.tv/70-%D9%82%D8%AA%D9%8A%D9%84%D8%A7%D9%8B-%D9%881446-%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D9%8B-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%B9%D9%87%D8%AF-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
+          "publishedAt": "2026-12-24T21:10:40.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -331,8 +296,59 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "label": "ملف الاقتصاد وإعادة الإعمار",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 2,
+      "sources": [
+        "تلفزيون سوريا",
+        "North Press Agency (English)"
+      ],
+      "circles": [
+        "الإعلام السوري المستقل"
+      ],
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-24 20:53",
+      "isFollowUp": true,
+      "newItems": 0,
+      "stale": true,
+      "echoed": false,
+      "usItems": 2,
+      "score": 9,
+      "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "مشرّعان أميركيان يدعوان لدعم الاستثمار في سوريا ويحذّران من نفوذ الصين وروسيا",
+          "excerpt": "دعا مشرّعان أميركيان إدارة ترامب إلى إتاحة تمويل الاستثمارات في سوريا، محذّرين من خسارة فرص اقتصادية لصالح الصين وروسيا، ومشيدين بجهود إصلاح قانون العمل.",
+          "link": "https://www.syria.tv/%D9%85%D8%B4%D8%B1%D9%91%D8%B9%D8%A7%D9%86-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A7%D9%86-%D9%8A%D8%AF%D8%B9%D9%88%D8%A7%D9%86-%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%8A%D8%AD%D8%B0%D9%91%D8%B1%D8%A7%D9%86-%D9%85%D9%86-%D9%86%D9%81%D9%88%D8%B0-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%88%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
+          "publishedAt": "2026-12-24T19:26:16.000Z",
+          "files": [
+            "economy"
+          ],
+          "seenBefore": true,
+          "us": true
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "U.S. lawmakers urge Trump to back investment in Syria",
+          "excerpt": "QAMISHLI, Syria (North Press) – Two U.S. lawmakers from opposing parties on Wednesday urged the Trump administration to approve federal support for businesses seeking to invest in Syria, saying delays could undermine reconstruction efforts ",
+          "link": "https://npasyria.com/en/144878/",
+          "publishedAt": "2026-12-24T06:07:09.000Z",
+          "files": [
+            "economy"
+          ],
+          "seenBefore": true,
+          "us": true
         }
       ]
     },
@@ -350,7 +366,7 @@
         "الإعلام السوري المستقل",
         "المصادر الرسمية السورية"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-24 15:40",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-24 20:53",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
@@ -401,7 +417,7 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-24 15:40",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-24 20:53",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
@@ -438,7 +454,7 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-24 15:40",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-24 20:53",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
@@ -476,7 +492,7 @@
         "الملف الإسرائيلي والتركي",
         "الإعلام المتخصص"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-24 15:40",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-24 20:53",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
