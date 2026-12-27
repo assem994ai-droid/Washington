@@ -1,37 +1,113 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-27T07:44:48.371Z",
+    "generatedAt": "2026-12-27T14:49:53.004Z",
     "windowHours": 24,
-    "from": "2026-12-26T07:44:48.371Z",
-    "to": "2026-12-27T07:44:48.371Z"
+    "from": "2026-12-26T14:49:53.004Z",
+    "to": "2026-12-27T14:49:53.004Z"
   },
   "counts": {
-    "total": 15,
+    "total": 27,
     "byCircle": {
-      "الإعلام السوري المستقل": 3,
-      "الملف الإسرائيلي والتركي": 1,
-      "الإعلام الدولي": 1,
+      "الإعلام السوري المستقل": 15,
       "الإعلام المتخصص": 9,
+      "الإعلام الدولي": 1,
+      "الملف الإسرائيلي والتركي": 1,
       "الكونغرس والتوازن السياسي الأمريكي": 1
     },
     "bySource": {
+      "تلفزيون سوريا": 12,
+      "Al-Monitor": 3,
+      "Al Jazeera English": 1,
+      "The National": 2,
       "North Press Agency (English)": 3,
       "Jerusalem Post — الشرق الأوسط": 1,
-      "Al Jazeera English": 1,
       "Middle East Eye": 4,
-      "The Hill — الكونغرس والسياسة الأمريكية": 1,
-      "Al-Monitor": 3,
-      "The National": 2
+      "The Hill — الكونغرس والسياسة الأمريكية": 1
     }
   },
-  "errors": [
+  "errors": [],
+  "items": [
     {
       "source": "تلفزيون سوريا",
       "sourceId": "syriatv-ar",
-      "message": "fetch failed"
-    }
-  ],
-  "items": [
+      "circle": "الإعلام السوري المستقل",
+      "title": "مباحثات سورية سعودية لتطوير التعاون الزراعي وتسريع المشاريع الاستثمارية",
+      "excerpt": "بحث وزير الزراعة، مع وزير البيئة والمياه والزراعة السعودي، عبد الرحمن بن عبد المحسن الفضلي، سبل تعزيز التعاون الزراعي وتطوير الشراكات",
+      "link": "https://www.syria.tv/%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A-%D9%88%D8%AA%D8%B3%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A%D8%A9",
+      "publishedAt": "2026-12-27T14:06:48.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "تصعيد متواصل للاحتلال الإسرائيلي في القنيطرة.. توغلات وإطلاق نار وأعمال تحصين",
+      "excerpt": "أطلقت قوات الاحتلال الإسرائيلي الرصاص ومنعت رعاة الماشية من الوصول إلى المراعي، الأحد غربي قرية أم العظام وحرش بئر عجم في ريف القنيطرة الأوسط.",
+      "link": "https://www.syria.tv/%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%85%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D8%AA-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D9%88%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%AA%D8%AD%D8%B5%D9%8A%D9%86",
+      "publishedAt": "2026-12-27T14:02:41.000Z"
+    },
+    {
+      "source": "Al-Monitor",
+      "sourceId": "al-monitor",
+      "circle": "الإعلام المتخصص",
+      "title": "Israel's central bank governor says he will step down early in March",
+      "excerpt": "<p>JERUSALEM, Dec 27 (Reuters) - Israel's central bank governor Amir Yaron said on Sunday that he would step down early in March, having only stayed on beyond his first term due to the emergency brought on byHamas' October 2023 attack on Is",
+      "link": "https://www.al-monitor.com/originals/2026/12/israels-central-bank-governor-says-he-will-step-down-early-march",
+      "publishedAt": "2026-12-27T13:46:27.000Z"
+    },
+    {
+      "source": "Al Jazeera English",
+      "sourceId": "aljazeera-en",
+      "circle": "الإعلام الدولي",
+      "title": "Israeli forces bombard several areas of southern Syria",
+      "excerpt": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+      "publishedAt": "2026-12-27T13:09:16.000Z"
+    },
+    {
+      "source": "The National",
+      "sourceId": "the-national",
+      "circle": "الإعلام المتخصص",
+      "title": "Israeli shelling damages water pumping station in southern Syria, ministry says",
+      "excerpt": "An Israeli artillery strike damaged a water pumping station in southern Syria's Quneitra province early on Sunday, disrupting supplies to villages in the area, Syria's Energy Ministry said.The strike hit the Al Asbah pumping station, damagi",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/27/israeli-shelling-damages-water-pumping-station-in-southern-syria-ministry-says/",
+      "publishedAt": "2026-12-27T11:57:40.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "قصف للاحتلال الإسرائيلي يخرج محطة مياه في القنيطرة عن الخدمة |صور",
+      "excerpt": "تسبّب قصف مدفعي إسرائيلي، فجر الأحد، بخروج محطة ضخ مياه الأصبح في ريف القنيطرة الجنوبي عن الخدمة مؤقتاً",
+      "link": "https://www.syria.tv/%D9%82%D8%B5%D9%81-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%AE%D8%B1%D8%AC-%D9%85%D8%AD%D8%B7%D8%A9-%D9%85%D9%8A%D8%A7%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%B9%D9%86-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9-%D8%B5%D9%88%D8%B1",
+      "publishedAt": "2026-12-27T11:51:12.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "سيناريوهات بقاء الاحتلال وانسحابه من جنوبي سوريا.. كيف تؤثر واشنطن وأنقرة؟",
+      "excerpt": "ناقش برنامج \"سوريا اليوم\" سيناريوهات الانتشار العسكري جنوبي سوريا، وفرص التفاهمات بضمانات أميركية، وتأثير التعاون الدفاعي مع تركيا في مسار التفاوض",
+      "link": "https://www.syria.tv/%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D8%A8%D9%82%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8%D9%87-%D9%85%D9%86-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%83%D9%8A%D9%81-%D8%AA%D8%A4%D8%AB%D8%B1-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D8%A3%D9%86%D9%82%D8%B1%D8%A9%D8%9F",
+      "publishedAt": "2026-12-27T10:51:27.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "وسط نفي مباحثات الانسحاب.. تصعيد إسرائيلي في القنيطرة يطال مدنيين ومحطة مياه",
+      "excerpt": "بالتزامن مع نفي رئيس الوزراء الإسرائيلي غادي آيزنكوت وجود مباحثات بشأن انسحاب القوات الإسرائيلية من الأراضي السورية، شهد ريف القنيطرة الجنوبي، الأحد، تصعيداً عس",
+      "link": "https://www.syria.tv/%D9%88%D8%B3%D8%B7-%D9%86%D9%81%D9%8A-%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%8A%D8%B7%D8%A7%D9%84-%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86-%D9%88%D9%85%D8%AD%D8%B7%D8%A9-%D9%85%D9%8A%D8%A7%D9%87",
+      "publishedAt": "2026-12-27T10:44:23.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "إطلاق نار وقصف للاحتلال يقطع الكهرباء عن 3 قرى في ريف القنيطرة",
+      "excerpt": "إطلاق نار وقصف للاحتلال يقطع الكهرباء عن 3 قرى في ريف القنيطرة",
+      "link": "https://www.syria.tv/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D9%88%D9%82%D8%B5%D9%81-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%B9%D9%86-3-%D9%82%D8%B1%D9%89-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9",
+      "publishedAt": "2026-12-27T08:34:03.000Z"
+    },
     {
       "source": "North Press Agency (English)",
       "sourceId": "npasyria-en",
@@ -60,6 +136,15 @@
       "publishedAt": "2026-12-27T07:00:09.000Z"
     },
     {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "قوات الاحتلال الإسرائيلي تقتل شخصا بطائرة مسيرة في ريف القنيطرة",
+      "excerpt": "قتلت قوات الاحتلال الإسرائيلي شخصاً إثر استهدافه بطائرة مسيّرة في الجنوب السوري.",
+      "link": "https://www.syria.tv/%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%AA%D9%82%D8%AA%D9%84-%D8%B4%D8%AE%D8%B5%D8%A7-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9",
+      "publishedAt": "2026-12-27T06:31:57.000Z"
+    },
+    {
       "source": "North Press Agency (English)",
       "sourceId": "npasyria-en",
       "circle": "الإعلام السوري المستقل",
@@ -69,15 +154,6 @@
       "publishedAt": "2026-12-27T06:13:14.000Z"
     },
     {
-      "source": "Al Jazeera English",
-      "sourceId": "aljazeera-en",
-      "circle": "الإعلام الدولي",
-      "title": "Israel releases footage of deadly airstrike in southern Syria",
-      "excerpt": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
-      "publishedAt": "2026-12-27T04:11:01.000Z"
-    },
-    {
       "source": "Middle East Eye",
       "sourceId": "mee",
       "circle": "الإعلام المتخصص",
@@ -85,6 +161,15 @@
       "excerpt": "<article data-history-node-id=\"452838\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-arrests-three-threats-against-eisenkot-golan-knesset\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www",
       "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-arrests-three-threats-against-eisenkot-golan-knesset",
       "publishedAt": "2026-12-27T04:06:40.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "سوريا في لقاء آيزنكوت وترمب",
+      "excerpt": "التقى الرئيس الأميركي دونالد ترمب رئيس حكومة الاحتلال الإسرائيلي غادي آيزنكوت في منتجع مارالاغو بفلوريدا يوم 22 ديسمبر/كانون الأول 2026، بعد 12 يومًا من تولي",
+      "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%81%D9%8A-%D9%84%D9%82%D8%A7%D8%A1-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%AA%D8%B1%D9%85%D8%A8",
+      "publishedAt": "2026-12-27T03:36:04.000Z"
     },
     {
       "source": "Middle East Eye",
@@ -123,6 +208,24 @@
       "publishedAt": "2026-12-27T00:23:35.000Z"
     },
     {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "الاحتلال يطلق النار بكثافة في ريف درعا ويعلن عمليات تمشيط جنوبي سوريا",
+      "excerpt": "أطلقت قوات الاحتلال الإسرائيلي النار بكثافة في ريف درعا الغربي، في حين أعلن جيش الاحتلال تنفيذ عمليات تمشيط في الجنوب السوري.",
+      "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%A8%D9%83%D8%AB%D8%A7%D9%81%D8%A9-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%AF%D8%B1%D8%B9%D8%A7-%D9%88%D9%8A%D8%B9%D9%84%D9%86-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%AA%D9%85%D8%B4%D9%8A%D8%B7-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+      "publishedAt": "2026-12-26T23:56:14.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "آيزنكوت ينفي بحث ملف السوريين الدروز مع ترمب ويهاجم دعوات التظاهر بشأن السويداء",
+      "excerpt": "حذر غادي إيزنكوت أبناء الطائفة الدرزية من دعوات للتظاهر بشأن السويداء، نافياً بحث التخلي عن دروز سوريا خلال زيارته إلى الولايات المتحدة.",
+      "link": "https://www.syria.tv/%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%86%D9%81%D9%8A-%D8%A8%D8%AD%D8%AB-%D9%85%D9%84%D9%81-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%B2-%D9%85%D8%B9-%D8%AA%D8%B1%D9%85%D8%A8-%D9%88%D9%8A%D9%87%D8%A7%D8%AC%D9%85-%D8%AF%D8%B9%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B8%D8%A7%D9%87%D8%B1-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF%D8%A7%D8%A1",
+      "publishedAt": "2026-12-26T21:26:37.000Z"
+    },
+    {
       "source": "Al-Monitor",
       "sourceId": "al-monitor",
       "circle": "الإعلام المتخصص",
@@ -141,6 +244,24 @@
       "publishedAt": "2026-12-26T18:30:20.000Z"
     },
     {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "تقرير إسرائيلي: مستقبل الدفاع الجوي السوري وسيناريو إعادة بنائه بتقنيات تركية",
+      "excerpt": "يستعرض تقرير عبري واقع الدفاع الجوي السوري بعد سقوط الأسد المخلوع، وحجم خسائره، وفرص إعادة تأهيله، ودور تركيا في تطوير قدراته وانعكاسات ذلك على الاحتلال",
+      "link": "https://www.syria.tv/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D9%88%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A8%D9%86%D8%A7%D8%A6%D9%87-%D8%A8%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%AA%D8%B1%D9%83%D9%8A%D8%A9",
+      "publishedAt": "2026-12-26T18:00:01.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "دير الزور تبدأ إجراءات الانضمام إلى اتحاد بلديات العالم التركي",
+      "excerpt": "بدأ مجلس مدينة دير الزور إجراءات الانضمام إلى اتحاد بلديات العالم التركي، بهدف استقطاب الدعم الفني وتبادل الخبرات لإعادة تأهيل البنية التحتية وتحسين الخدمات",
+      "link": "https://www.syria.tv/%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D8%A5%D9%84%D9%89-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A8%D9%84%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A",
+      "publishedAt": "2026-12-26T17:00:58.000Z"
+    },
+    {
       "source": "The National",
       "sourceId": "the-national",
       "circle": "الإعلام المتخصص",
@@ -148,24 +269,6 @@
       "excerpt": "Two ​women were killed and 24 ⁠people were injured by debris after a Houthi cruise missile fell in Saudi Arabia’s Riyadh region, ​the ‌Saudi ⁠Civil ​Defence reported on Saturday.One woman was Egyptian and the other was Syrian, authorities s",
       "link": "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/",
       "publishedAt": "2026-12-26T16:50:20.000Z"
-    },
-    {
-      "source": "Al-Monitor",
-      "sourceId": "al-monitor",
-      "circle": "الإعلام المتخصص",
-      "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
-      "excerpt": "<p>By Ali Sawafta</p><p>RAMALLAH, West Bank, Dec 26 (Reuters) - Israeli strikes killed nine Palestinians, including one child, in Gaza on Saturday, according to the Palestinian Civil Defense in Gaza, and Hamas said a group official was also",
-      "link": "https://www.al-monitor.com/originals/2026/12/israeli-strikes-gaza-kill-nine-including-child-hamas-says-official-killed",
-      "publishedAt": "2026-12-26T14:46:28.000Z"
-    },
-    {
-      "source": "The National",
-      "sourceId": "the-national",
-      "circle": "الإعلام المتخصص",
-      "title": "Companies from Qatar, Turkey and Egypt to build $26bn Damascus Gateway project",
-      "excerpt": "A consortium of companies from Qatar, Egypt and Turkey will build Syria’s $26 billion Damascus Gateway project, as the country focuses on rebuilding homes, creating jobs and supporting the economy after years of civil war.Qatar’s Assets Gro",
-      "link": "https://www.thenationalnews.com/business/property/2026/12/26/companies-from-qatar-turkey-and-egypt-to-build-26bn-damascus-gateway-project/",
-      "publishedAt": "2026-12-26T09:57:17.000Z"
     }
   ]
 }
