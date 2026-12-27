@@ -1,32 +1,49 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-27T14:49:53.004Z",
+    "generatedAt": "2026-12-27T19:13:48.911Z",
     "windowHours": 24,
-    "from": "2026-12-26T14:49:53.004Z",
-    "to": "2026-12-27T14:49:53.004Z"
+    "from": "2026-12-26T19:13:48.911Z",
+    "to": "2026-12-27T19:13:48.911Z"
   },
   "counts": {
-    "total": 27,
+    "total": 20,
     "byCircle": {
-      "الإعلام السوري المستقل": 15,
-      "الإعلام المتخصص": 9,
-      "الإعلام الدولي": 1,
-      "الملف الإسرائيلي والتركي": 1,
+      "الملف الإسرائيلي والتركي": 2,
+      "الإعلام الدولي": 2,
+      "الإعلام السوري المستقل": 13,
+      "الإعلام المتخصص": 2,
       "الكونغرس والتوازن السياسي الأمريكي": 1
     },
     "bySource": {
-      "تلفزيون سوريا": 12,
-      "Al-Monitor": 3,
-      "Al Jazeera English": 1,
-      "The National": 2,
+      "Jerusalem Post — الشرق الأوسط": 2,
+      "Al Jazeera English": 2,
+      "تلفزيون سوريا": 10,
+      "The National": 1,
       "North Press Agency (English)": 3,
-      "Jerusalem Post — الشرق الأوسط": 1,
-      "Middle East Eye": 4,
-      "The Hill — الكونغرس والسياسة الأمريكية": 1
+      "The Hill — الكونغرس والسياسة الأمريكية": 1,
+      "Al-Monitor": 1
     }
   },
   "errors": [],
   "items": [
+    {
+      "source": "Jerusalem Post — الشرق الأوسط",
+      "sourceId": "jpost-me",
+      "circle": "الملف الإسرائيلي والتركي",
+      "title": "Syria renews proposal to send troops into Lebanon to fight Hezbollah, sources tell 'Post'",
+      "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744778' alt='A military police officer stands on a road following an explosion at a weapons depot in the Al-Eis area, in ",
+      "link": "https://www.jpost.com/middle-east/article-919519",
+      "publishedAt": "2026-12-27T17:57:52.000Z"
+    },
+    {
+      "source": "Al Jazeera English",
+      "sourceId": "aljazeera-en",
+      "circle": "الإعلام الدولي",
+      "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+      "excerpt": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
+      "publishedAt": "2026-12-27T15:00:43.000Z"
+    },
     {
       "source": "تلفزيون سوريا",
       "sourceId": "syriatv-ar",
@@ -44,15 +61,6 @@
       "excerpt": "أطلقت قوات الاحتلال الإسرائيلي الرصاص ومنعت رعاة الماشية من الوصول إلى المراعي، الأحد غربي قرية أم العظام وحرش بئر عجم في ريف القنيطرة الأوسط.",
       "link": "https://www.syria.tv/%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%85%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D8%AA-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D9%88%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%AA%D8%AD%D8%B5%D9%8A%D9%86",
       "publishedAt": "2026-12-27T14:02:41.000Z"
-    },
-    {
-      "source": "Al-Monitor",
-      "sourceId": "al-monitor",
-      "circle": "الإعلام المتخصص",
-      "title": "Israel's central bank governor says he will step down early in March",
-      "excerpt": "<p>JERUSALEM, Dec 27 (Reuters) - Israel's central bank governor Amir Yaron said on Sunday that he would step down early in March, having only stayed on beyond his first term due to the emergency brought on byHamas' October 2023 attack on Is",
-      "link": "https://www.al-monitor.com/originals/2026/12/israels-central-bank-governor-says-he-will-step-down-early-march",
-      "publishedAt": "2026-12-27T13:46:27.000Z"
     },
     {
       "source": "Al Jazeera English",
@@ -154,15 +162,6 @@
       "publishedAt": "2026-12-27T06:13:14.000Z"
     },
     {
-      "source": "Middle East Eye",
-      "sourceId": "mee",
-      "circle": "الإعلام المتخصص",
-      "title": "Israeli police arrests three for threats against Eisenkot, Golan, Knesset member",
-      "excerpt": "<article data-history-node-id=\"452838\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-arrests-three-threats-against-eisenkot-golan-knesset\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-arrests-three-threats-against-eisenkot-golan-knesset",
-      "publishedAt": "2026-12-27T04:06:40.000Z"
-    },
-    {
       "source": "تلفزيون سوريا",
       "sourceId": "syriatv-ar",
       "circle": "الإعلام السوري المستقل",
@@ -170,33 +169,6 @@
       "excerpt": "التقى الرئيس الأميركي دونالد ترمب رئيس حكومة الاحتلال الإسرائيلي غادي آيزنكوت في منتجع مارالاغو بفلوريدا يوم 22 ديسمبر/كانون الأول 2026، بعد 12 يومًا من تولي",
       "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%81%D9%8A-%D9%84%D9%82%D8%A7%D8%A1-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%AA%D8%B1%D9%85%D8%A8",
       "publishedAt": "2026-12-27T03:36:04.000Z"
-    },
-    {
-      "source": "Middle East Eye",
-      "sourceId": "mee",
-      "circle": "الإعلام المتخصص",
-      "title": "Israeli military claims 'militant' killed in strike in southern Syria",
-      "excerpt": "<article data-history-node-id=\"452837\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-claims-militant-killed-strike-southern-syria\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middl",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-claims-militant-killed-strike-southern-syria",
-      "publishedAt": "2026-12-27T03:00:19.000Z"
-    },
-    {
-      "source": "Middle East Eye",
-      "sourceId": "mee",
-      "circle": "الإعلام المتخصص",
-      "title": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
-      "excerpt": "<article data-history-node-id=\"452835\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report",
-      "publishedAt": "2026-12-27T02:43:20.000Z"
-    },
-    {
-      "source": "Middle East Eye",
-      "sourceId": "mee",
-      "circle": "الإعلام المتخصص",
-      "title": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
-      "excerpt": "<article data-history-node-id=\"452833\" about=\"https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says\" class=\"story default clearfix\"> <h2> <a href=\"https://www.middleeasteye.net/news/t",
-      "link": "https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says",
-      "publishedAt": "2026-12-27T02:04:08.000Z"
     },
     {
       "source": "The Hill — الكونغرس والسياسة الأمريكية",
@@ -233,42 +205,6 @@
       "excerpt": "<p>Two women were killed and 24 people wounded in Riyadh on Saturday by falling debris from an intercepted Houthi missile, authorities said, as the Iran-backed group reported deadly Saudi strikes in Yemen.</p> <p>\"The incident resulted in t",
       "link": "https://www.al-monitor.com/originals/2026/12/houthi-missile-debris-kills-2-saudi-capital",
       "publishedAt": "2026-12-26T20:30:23.000Z"
-    },
-    {
-      "source": "Al-Monitor",
-      "sourceId": "al-monitor",
-      "circle": "الإعلام المتخصص",
-      "title": "Israeli forces kill 11 in Gaza, including top Hamas official",
-      "excerpt": "<p>Israeli forces eliminated a senior official in Hamas's military wing in central Gaza City Saturday, the army said, while emergency workers reported 11 were killed during the day in the territory, including a child.</p> <p>The army identi",
-      "link": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official",
-      "publishedAt": "2026-12-26T18:30:20.000Z"
-    },
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "circle": "الإعلام السوري المستقل",
-      "title": "تقرير إسرائيلي: مستقبل الدفاع الجوي السوري وسيناريو إعادة بنائه بتقنيات تركية",
-      "excerpt": "يستعرض تقرير عبري واقع الدفاع الجوي السوري بعد سقوط الأسد المخلوع، وحجم خسائره، وفرص إعادة تأهيله، ودور تركيا في تطوير قدراته وانعكاسات ذلك على الاحتلال",
-      "link": "https://www.syria.tv/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D9%88%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A8%D9%86%D8%A7%D8%A6%D9%87-%D8%A8%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%AA%D8%B1%D9%83%D9%8A%D8%A9",
-      "publishedAt": "2026-12-26T18:00:01.000Z"
-    },
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "circle": "الإعلام السوري المستقل",
-      "title": "دير الزور تبدأ إجراءات الانضمام إلى اتحاد بلديات العالم التركي",
-      "excerpt": "بدأ مجلس مدينة دير الزور إجراءات الانضمام إلى اتحاد بلديات العالم التركي، بهدف استقطاب الدعم الفني وتبادل الخبرات لإعادة تأهيل البنية التحتية وتحسين الخدمات",
-      "link": "https://www.syria.tv/%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D8%A5%D9%84%D9%89-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A8%D9%84%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A",
-      "publishedAt": "2026-12-26T17:00:58.000Z"
-    },
-    {
-      "source": "The National",
-      "sourceId": "the-national",
-      "circle": "الإعلام المتخصص",
-      "title": "Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen",
-      "excerpt": "Two ​women were killed and 24 ⁠people were injured by debris after a Houthi cruise missile fell in Saudi Arabia’s Riyadh region, ​the ‌Saudi ⁠Civil ​Defence reported on Saturday.One woman was Egyptian and the other was Syrian, authorities s",
-      "link": "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/",
-      "publishedAt": "2026-12-26T16:50:20.000Z"
     }
   ]
 }
