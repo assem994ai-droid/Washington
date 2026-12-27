@@ -1,53 +1,46 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-26T22:13:59.439Z",
+    "generatedAt": "2026-12-27T01:36:33.582Z",
     "windowHours": 24,
-    "from": "2026-12-25T22:13:59.439Z",
-    "to": "2026-12-26T22:13:59.439Z"
+    "from": "2026-12-26T01:36:33.582Z",
+    "to": "2026-12-27T01:36:33.582Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 13,
+    "items": 7,
     "files": 3,
-    "withNew": 3,
-    "stale": 0,
-    "contested": 1,
+    "withNew": 1,
+    "stale": 2,
+    "contested": 0,
     "echoed": 0,
     "americanItems": 1,
-    "archiveCycles": 1505
+    "archiveCycles": 1506
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
-    "الكونغرس والتوازن السياسي الأمريكي",
     "مراكز الفكر",
     "الإعلام الدولي",
     "المصادر الرسمية السورية",
     "التقارير الرسمية الدورية",
     "الملف التركي",
-    "الملف الإسرائيلي"
+    "الملف الإسرائيلي",
+    "الإعلام السوري المستقل"
   ],
-  "errors": [
-    {
-      "source": "Congress.gov — مشاريع تحت المتابعة",
-      "sourceId": "congress-watch",
-      "message": "The operation was aborted due to timeout"
-    }
-  ],
+  "errors": [],
   "files": [
     {
-      "id": "other",
-      "label": "بنود خارج الملفات المعرّفة",
-      "verification": "متنازع عليه — يحتاج تحققاً",
-      "contested": true,
-      "independentSources": 3,
+      "id": "israel",
+      "label": "الملف الإسرائيلي",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 2,
       "sources": [
-        "تلفزيون سوريا",
-        "Al-Monitor",
-        "The National"
+        "The Hill — الكونغرس والسياسة الأمريكية",
+        "Al-Monitor"
       ],
       "circles": [
-        "الإعلام السوري المستقل",
+        "الكونغرس والتوازن السياسي الأمريكي",
         "الإعلام المتخصص"
       ],
       "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
@@ -56,17 +49,19 @@
       "stale": false,
       "echoed": false,
       "usItems": 1,
-      "score": 26,
+      "score": 24,
       "items": [
         {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "آيزنكوت ينفي بحث ملف السوريين الدروز مع ترمب ويهاجم دعوات التظاهر بشأن السويداء",
-          "excerpt": "حذر غادي إيزنكوت أبناء الطائفة الدرزية من دعوات للتظاهر بشأن السويداء، نافياً بحث التخلي عن دروز سوريا خلال زيارته إلى الولايات المتحدة.",
-          "link": "https://www.syria.tv/%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%86%D9%81%D9%8A-%D8%A8%D8%AD%D8%AB-%D9%85%D9%84%D9%81-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%B2-%D9%85%D8%B9-%D8%AA%D8%B1%D9%85%D8%A8-%D9%88%D9%8A%D9%87%D8%A7%D8%AC%D9%85-%D8%AF%D8%B9%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B8%D8%A7%D9%87%D8%B1-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF%D8%A7%D8%A1",
-          "publishedAt": "2026-12-26T21:26:37.000Z",
-          "files": [],
+          "source": "The Hill — الكونغرس والسياسة الأمريكية",
+          "sourceId": "thehill",
+          "circle": "الكونغرس والتوازن السياسي الأمريكي",
+          "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+          "excerpt": "The Israeli army said that the soldier, who was abducted by Hamas over three years ago, was killed two days later by an airstrike while being held in a building in Gaza. Staff Sgt. Tamir Nimrodi was one of 251 people who were taken hostage ",
+          "link": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/",
+          "publishedAt": "2026-12-27T00:23:35.000Z",
+          "files": [
+            "israel"
+          ],
           "seenBefore": false,
           "us": true
         },
@@ -74,23 +69,27 @@
           "source": "Al-Monitor",
           "sourceId": "al-monitor",
           "circle": "الإعلام المتخصص",
-          "title": "Houthi missile debris kills 2 in Saudi capital",
-          "excerpt": "<p>Two women were killed and 24 people wounded in Riyadh on Saturday by falling debris from an intercepted Houthi missile, authorities said, as the Iran-backed group reported deadly Saudi strikes in Yemen.</p> <p>\"The incident resulted in t",
-          "link": "https://www.al-monitor.com/originals/2026/12/houthi-missile-debris-kills-2-saudi-capital",
-          "publishedAt": "2026-12-26T20:30:23.000Z",
-          "files": [],
+          "title": "Israeli forces kill 11 in Gaza, including top Hamas official",
+          "excerpt": "<p>Israeli forces eliminated a senior official in Hamas's military wing in central Gaza City Saturday, the army said, while emergency workers reported 11 were killed during the day in the territory, including a child.</p> <p>The army identi",
+          "link": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official",
+          "publishedAt": "2026-12-26T18:30:20.000Z",
+          "files": [
+            "israel"
+          ],
           "seenBefore": false,
           "us": false
         },
         {
-          "source": "The National",
-          "sourceId": "the-national",
+          "source": "Al-Monitor",
+          "sourceId": "al-monitor",
           "circle": "الإعلام المتخصص",
-          "title": "Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen",
-          "excerpt": "Two ​women were killed and 24 ⁠people were injured by debris after a Houthi cruise missile fell in Saudi Arabia’s Riyadh region, ​the ‌Saudi ⁠Civil ​Defence reported on Saturday.One woman was Egyptian and the other was Syrian, authorities s",
-          "link": "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/",
-          "publishedAt": "2026-12-26T16:50:20.000Z",
-          "files": [],
+          "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
+          "excerpt": "<p>By Ali Sawafta</p><p>RAMALLAH, West Bank, Dec 26 (Reuters) - Israeli strikes killed nine Palestinians, including one child, in Gaza on Saturday, according to the Palestinian Civil Defense in Gaza, and Hamas said a group official was also",
+          "link": "https://www.al-monitor.com/originals/2026/12/israeli-strikes-gaza-kill-nine-including-child-hamas-says-official-killed",
+          "publishedAt": "2026-12-26T14:46:28.000Z",
+          "files": [
+            "israel"
+          ],
           "seenBefore": true,
           "us": false
         }
@@ -101,54 +100,23 @@
       "label": "الملف التركي",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 3,
+      "independentSources": 2,
       "sources": [
-        "تلفزيون سوريا",
         "The National",
         "Jerusalem Post — الشرق الأوسط"
       ],
       "circles": [
-        "الإعلام السوري المستقل",
         "الإعلام المتخصص",
         "الملف الإسرائيلي والتركي"
       ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-26 22:13",
       "isFollowUp": true,
-      "newItems": 2,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 26,
+      "score": 7,
       "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "تقرير إسرائيلي: مستقبل الدفاع الجوي السوري وسيناريو إعادة بنائه بتقنيات تركية",
-          "excerpt": "يستعرض تقرير عبري واقع الدفاع الجوي السوري بعد سقوط الأسد المخلوع، وحجم خسائره، وفرص إعادة تأهيله، ودور تركيا في تطوير قدراته وانعكاسات ذلك على الاحتلال",
-          "link": "https://www.syria.tv/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D9%88%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A8%D9%86%D8%A7%D8%A6%D9%87-%D8%A8%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%AA%D8%B1%D9%83%D9%8A%D8%A9",
-          "publishedAt": "2026-12-26T18:00:01.000Z",
-          "files": [
-            "turkey",
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "دير الزور تبدأ إجراءات الانضمام إلى اتحاد بلديات العالم التركي",
-          "excerpt": "بدأ مجلس مدينة دير الزور إجراءات الانضمام إلى اتحاد بلديات العالم التركي، بهدف استقطاب الدعم الفني وتبادل الخبرات لإعادة تأهيل البنية التحتية وتحسين الخدمات",
-          "link": "https://www.syria.tv/%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D8%A5%D9%84%D9%89-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A8%D9%84%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A",
-          "publishedAt": "2026-12-26T17:00:58.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
         {
           "source": "The National",
           "sourceId": "the-national",
@@ -177,113 +145,51 @@
           ],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "كيف ستتعامل إسرائيل مع تصريحات السفير التركي في سوريا؟",
-          "excerpt": "ما يستحق التوقف عنده في تصريحات السفير التركي في دمشق نوح يلماز عن إسرائيل ليس مجرد اعتراض دبلوماسي تركي على سياستها تجاه سوريا، أو التنديد بالممارسات..",
-          "link": "https://www.syria.tv/%D9%83%D9%8A%D9%81-%D8%B3%D8%AA%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%85%D8%B9-%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7%D8%9F",
-          "publishedAt": "2026-12-26T03:16:23.000Z",
-          "files": [
-            "turkey",
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
         }
       ]
     },
     {
-      "id": "israel",
-      "label": "الملف الإسرائيلي",
+      "id": "other",
+      "label": "بنود خارج الملفات المعرّفة",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
       "independentSources": 2,
       "sources": [
         "Al-Monitor",
-        "تلفزيون سوريا"
+        "The National"
       ],
       "circles": [
-        "الإعلام المتخصص",
-        "الإعلام السوري المستقل"
+        "الإعلام المتخصص"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-26 22:13",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 19,
+      "score": 3,
       "items": [
         {
           "source": "Al-Monitor",
           "sourceId": "al-monitor",
           "circle": "الإعلام المتخصص",
-          "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
-          "excerpt": "<p>By Ali Sawafta</p><p>RAMALLAH, West Bank, Dec 26 (Reuters) - Israeli strikes killed nine Palestinians, including one child, in Gaza on Saturday, according to the Palestinian Civil Defense in Gaza, and Hamas said a group official was also",
-          "link": "https://www.al-monitor.com/originals/2026/12/israeli-strikes-gaza-kill-nine-including-child-hamas-says-official-killed",
-          "publishedAt": "2026-12-26T14:46:28.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الاحتلال الإسرائيلي يفرج عن ثلاثة شبان اختطفهم من ريف القنيطرة",
-          "excerpt": "أفرجت قوات الاحتلال الإسرائيلي، السبت، عن ثلاثة شبان كانت قد اختطفتهم مساء أمس الجمعة من قرية عين البيضة في ريف القنيطرة الشمالي، بينهم قاصر.",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D9%81%D8%B1%D8%AC-%D8%B9%D9%86-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%B4%D8%A8%D8%A7%D9%86-%D8%A7%D8%AE%D8%AA%D8%B7%D9%81%D9%87%D9%85-%D9%85%D9%86-%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9",
-          "publishedAt": "2026-12-26T11:51:49.000Z",
-          "files": [
-            "israel"
-          ],
+          "title": "Houthi missile debris kills 2 in Saudi capital",
+          "excerpt": "<p>Two women were killed and 24 people wounded in Riyadh on Saturday by falling debris from an intercepted Houthi missile, authorities said, as the Iran-backed group reported deadly Saudi strikes in Yemen.</p> <p>\"The incident resulted in t",
+          "link": "https://www.al-monitor.com/originals/2026/12/houthi-missile-debris-kills-2-saudi-capital",
+          "publishedAt": "2026-12-26T20:30:23.000Z",
+          "files": [],
           "seenBefore": true,
           "us": false
         },
         {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الاحتلال الإسرائيلي يتوغل في ريف القنيطرة وينصب حاجزاً لتفتيش المارة",
-          "excerpt": "توغلت قوات الاحتلال الإسرائيلي، السبت، في ريف القنيطرة الأوسط جنوبي سوريا، بأربع آليات عسكرية، ونصبت حاجزاً مؤقتاً بين قريتي العجرف وأم باطنة.",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%88%D9%8A%D9%86%D8%B5%D8%A8-%D8%AD%D8%A7%D8%AC%D8%B2%D8%A7%D9%8B-%D9%84%D8%AA%D9%81%D8%AA%D9%8A%D8%B4-%D8%A7%D9%84%D9%85%D8%A7%D8%B1%D8%A9",
-          "publishedAt": "2026-12-26T11:47:56.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "حصاد سوريا 2026.. عام من الاعتداءات الإسرائيلية والاحتلال يهدد استقرار الجنوب",
-          "excerpt": "شهد الجنوب السوري خلال عام 2026 استمراراً للتحركات العسكرية والانتهاكات الإسرائيلية داخل الأراضي السورية، شملت التوغلات البرية والمداهمات والاعتقالات والقصف",
-          "link": "https://www.syria.tv/%D8%AD%D8%B5%D8%A7%D8%AF-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-2026-%D8%B9%D8%A7%D9%85-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8",
-          "publishedAt": "2026-12-26T09:11:37.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "المحددات الأميركية للاتفاق الأمني بين سوريا والاحتلال الإسرائيلي",
-          "excerpt": "تصدرت إيران وغزة ولبنان وسوريا أجندة لقاء الرئيس الأميركي ترمب ورئيس الحكومة الإسرائيلية آيزنكوت، في ظل حساباتهما لمصالحهما.",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D9%85%D8%AD%D8%AF%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A-%D8%A8%D9%8A%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
-          "publishedAt": "2026-12-26T03:12:38.000Z",
-          "files": [
-            "israel"
-          ],
+          "source": "The National",
+          "sourceId": "the-national",
+          "circle": "الإعلام المتخصص",
+          "title": "Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen",
+          "excerpt": "Two ​women were killed and 24 ⁠people were injured by debris after a Houthi cruise missile fell in Saudi Arabia’s Riyadh region, ​the ‌Saudi ⁠Civil ​Defence reported on Saturday.One woman was Egyptian and the other was Syrian, authorities s",
+          "link": "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/",
+          "publishedAt": "2026-12-26T16:50:20.000Z",
+          "files": [],
           "seenBefore": true,
           "us": false
         }
