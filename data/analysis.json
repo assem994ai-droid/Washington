@@ -1,20 +1,20 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-28T10:20:03.309Z",
+    "generatedAt": "2026-12-28T20:55:16.270Z",
     "windowHours": 24,
-    "from": "2026-12-27T10:20:03.309Z",
-    "to": "2026-12-28T10:20:03.309Z"
+    "from": "2026-12-27T20:55:16.270Z",
+    "to": "2026-12-28T20:55:16.270Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
     "items": 14,
-    "files": 6,
-    "withNew": 5,
+    "files": 5,
+    "withNew": 4,
     "stale": 1,
     "contested": 1,
     "echoed": 0,
-    "americanItems": 4,
-    "archiveCycles": 1512
+    "americanItems": 5,
+    "archiveCycles": 1513
   },
   "emptyCircles": [
     "الكونغرس",
@@ -24,7 +24,6 @@
     "الإعلام الدولي",
     "المصادر الرسمية السورية",
     "التقارير الرسمية الدورية",
-    "الملف التركي",
     "الملف الإسرائيلي"
   ],
   "errors": [],
@@ -42,14 +41,38 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 3 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 3,
+      "newItems": 2,
       "stale": false,
       "echoed": false,
-      "usItems": 2,
-      "score": 27,
+      "usItems": 3,
+      "score": 28,
       "items": [
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Trump threatens Cuba with further strikes if it retaliates",
+          "excerpt": "QAMISHLI, Syria (North Press) – U.S. President Donald Trump threatened further military action against Cuba on Monday, hours after U.S. forces struck military facilities in Havana, warning that any Cuban retaliation would trigger another at",
+          "link": "https://npasyria.com/en/144980/",
+          "publishedAt": "2026-12-28T19:10:12.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "آيزنكوت يجدد نفيه بحث الانسحاب من سوريا خلال لقائه ترمب",
+          "excerpt": "جدد رئيس وزراء الاحتلال الإسرائيلي، غادي آيزنكوت، اليوم الإثنين، نفيه التقارير التي تحدثت عن بحث تفاصيل انسحاب قوات الاحتلال من الأراضي السورية..",
+          "link": "https://www.syria.tv/%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%AC%D8%AF%D8%AF-%D9%86%D9%81%D9%8A%D9%87-%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%85%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D9%84%D9%82%D8%A7%D8%A6%D9%87-%D8%AA%D8%B1%D9%85%D8%A8",
+          "publishedAt": "2026-12-28T19:03:07.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "North Press Agency (English)",
           "sourceId": "npasyria-en",
@@ -59,7 +82,7 @@
           "link": "https://npasyria.com/en/144966/",
           "publishedAt": "2026-12-28T07:55:12.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         },
         {
@@ -71,7 +94,7 @@
           "link": "https://npasyria.com/en/144960/",
           "publishedAt": "2026-12-28T07:12:26.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         },
         {
@@ -83,102 +106,6 @@
           "link": "https://www.syria.tv/%D8%B6%D9%85%D9%86-%D8%B1%D8%A4%D9%8A%D8%AA%D9%87-%D9%84%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A-%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A5%D9%84%D9%89-%D8%AA%D8%B7%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D9%85%D8%B9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
           "publishedAt": "2026-12-28T03:14:31.000Z",
           "files": [],
-          "seenBefore": false,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "israel",
-      "label": "الملف الإسرائيلي",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 3,
-      "sources": [
-        "North Press Agency (English)",
-        "تلفزيون سوريا",
-        "The National"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل",
-        "الإعلام المتخصص"
-      ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
-      "echoed": false,
-      "usItems": 0,
-      "score": 22,
-      "items": [
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Israeli shelling disables water station serving 15,000 in Syria&#8217;s Quneitra",
-          "excerpt": "QUNEITRA, Syria (North Press) – The Syrian Energy Ministry on Sunday said that Israeli artillery shelling had put the al-Asbah water pumping station in Quneitra Governorate, southern Syria, out of service and cut electricity to three villag",
-          "link": "https://npasyria.com/en/144951/",
-          "publishedAt": "2026-12-28T06:15:12.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "تصعيد متواصل للاحتلال الإسرائيلي في القنيطرة.. توغلات وإطلاق نار وأعمال تحصين",
-          "excerpt": "أطلقت قوات الاحتلال الإسرائيلي الرصاص ومنعت رعاة الماشية من الوصول إلى المراعي، الأحد غربي قرية أم العظام وحرش بئر عجم في ريف القنيطرة الأوسط.",
-          "link": "https://www.syria.tv/%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%85%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D8%AA-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D9%88%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%AA%D8%AD%D8%B5%D9%8A%D9%86",
-          "publishedAt": "2026-12-27T14:02:41.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "The National",
-          "sourceId": "the-national",
-          "circle": "الإعلام المتخصص",
-          "title": "Israeli shelling damages water pumping station in southern Syria, ministry says",
-          "excerpt": "An Israeli artillery strike damaged a water pumping station in southern Syria's Quneitra province early on Sunday, disrupting supplies to villages in the area, Syria's Energy Ministry said.The strike hit the Al Asbah pumping station, damagi",
-          "link": "https://www.thenationalnews.com/news/mena/2026/12/27/israeli-shelling-damages-water-pumping-station-in-southern-syria-ministry-says/",
-          "publishedAt": "2026-12-27T11:57:40.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "قصف للاحتلال الإسرائيلي يخرج محطة مياه في القنيطرة عن الخدمة |صور",
-          "excerpt": "تسبّب قصف مدفعي إسرائيلي، فجر الأحد، بخروج محطة ضخ مياه الأصبح في ريف القنيطرة الجنوبي عن الخدمة مؤقتاً",
-          "link": "https://www.syria.tv/%D9%82%D8%B5%D9%81-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%AE%D8%B1%D8%AC-%D9%85%D8%AD%D8%B7%D8%A9-%D9%85%D9%8A%D8%A7%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%B9%D9%86-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9-%D8%B5%D9%88%D8%B1",
-          "publishedAt": "2026-12-27T11:51:12.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "وسط نفي مباحثات الانسحاب.. تصعيد إسرائيلي في القنيطرة يطال مدنيين ومحطة مياه",
-          "excerpt": "بالتزامن مع نفي رئيس الوزراء الإسرائيلي غادي آيزنكوت وجود مباحثات بشأن انسحاب القوات الإسرائيلية من الأراضي السورية، شهد ريف القنيطرة الجنوبي، الأحد، تصعيداً عس",
-          "link": "https://www.syria.tv/%D9%88%D8%B3%D8%B7-%D9%86%D9%81%D9%8A-%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%8A%D8%B7%D8%A7%D9%84-%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86-%D9%88%D9%85%D8%AD%D8%B7%D8%A9-%D9%85%D9%8A%D8%A7%D9%87",
-          "publishedAt": "2026-12-27T10:44:23.000Z",
-          "files": [
-            "israel",
-            "diplomacy"
-          ],
           "seenBefore": true,
           "us": false
         }
@@ -189,21 +116,54 @@
       "label": "الملف التركي",
       "verification": "متنازع عليه — يحتاج تحققاً",
       "contested": true,
-      "independentSources": 1,
+      "independentSources": 3,
       "sources": [
+        "Middle East Eye",
+        "Turkish Minute",
         "تلفزيون سوريا"
       ],
       "circles": [
+        "الإعلام المتخصص",
+        "الملف التركي",
         "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 1,
+      "newItems": 2,
       "stale": false,
       "echoed": false,
-      "usItems": 1,
-      "score": 19,
+      "usItems": 0,
+      "score": 27,
       "items": [
+        {
+          "source": "Middle East Eye",
+          "sourceId": "mee",
+          "circle": "الإعلام المتخصص",
+          "title": "Saudi foreign minster discusses regional developments with Syrian, Turkish counterparts",
+          "excerpt": "<article data-history-node-id=\"452890\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/saudi-foreign-minster-discusses-regional-developments-syrian-turkish\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://ww",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-foreign-minster-discusses-regional-developments-syrian-turkish",
+          "publishedAt": "2026-12-28T20:49:32.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Turkish Minute",
+          "sourceId": "turkishminute",
+          "circle": "الملف التركي",
+          "title": "Turkey put Hamas chief under protection over fears of Israeli assassination: report",
+          "excerpt": "Turkey put Khalil al-Hayya, leader of the Palestinian movement Hamas, under protection in İstanbul over fears of an Israeli assassination attempt shortly before Benjamin Netanyahu left office as Israel’s prime minister, the BBC reported on ",
+          "link": "https://turkishminute.com/2026/12/28/turkey-put-hamas-chief-under-protection-over-fears-of-israeli-assassination-report/",
+          "publishedAt": "2026-12-28T15:49:44.000Z",
+          "files": [
+            "turkey",
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -215,71 +175,74 @@
           "files": [
             "turkey"
           ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "سيناريوهات بقاء الاحتلال وانسحابه من جنوبي سوريا.. كيف تؤثر واشنطن وأنقرة؟",
-          "excerpt": "ناقش برنامج \"سوريا اليوم\" سيناريوهات الانتشار العسكري جنوبي سوريا، وفرص التفاهمات بضمانات أميركية، وتأثير التعاون الدفاعي مع تركيا في مسار التفاوض",
-          "link": "https://www.syria.tv/%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D8%A8%D9%82%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8%D9%87-%D9%85%D9%86-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%83%D9%8A%D9%81-%D8%AA%D8%A4%D8%AB%D8%B1-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D8%A3%D9%86%D9%82%D8%B1%D8%A9%D8%9F",
-          "publishedAt": "2026-12-27T10:51:27.000Z",
-          "files": [
-            "turkey"
-          ],
           "seenBefore": true,
-          "us": true
+          "us": false
         }
       ]
     },
     {
-      "id": "lebanon",
-      "label": "المسار اللبناني الموازي",
+      "id": "israel",
+      "label": "الملف الإسرائيلي",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 2,
+      "independentSources": 3,
       "sources": [
-        "تلفزيون سوريا",
-        "Jerusalem Post — الشرق الأوسط"
+        "Jerusalem Post — الشرق الأوسط",
+        "Middle East Eye",
+        "North Press Agency (English)"
       ],
       "circles": [
-        "الإعلام السوري المستقل",
-        "الملف الإسرائيلي والتركي"
+        "الملف الإسرائيلي والتركي",
+        "الإعلام المتخصص",
+        "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 1,
+      "newItems": 2,
       "stale": false,
       "echoed": false,
-      "usItems": 0,
-      "score": 12,
+      "usItems": 1,
+      "score": 27,
       "items": [
         {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "من سوريا إلى غزة ولبنان.. ماذا يريد آيزنكوت من التصعيد وما فرص التهدئة؟",
-          "excerpt": "قدّم باحثون ومحللون، خلال النقاش، قراءات متباينة لأهداف التصعيد الإسرائيلي، وحدود اختلاف سياسة آيزنكوت عن نهج نتنياهو، وفرص التوصل إلى تفاهمات أمنية",
-          "link": "https://www.syria.tv/%D9%85%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-%D9%88%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%B1%D9%8A%D8%AF-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%88%D9%85%D8%A7-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%AA%D9%87%D8%AF%D8%A6%D8%A9%D8%9F",
-          "publishedAt": "2026-12-28T10:15:19.000Z",
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "US pushes January meeting between Israel and Syria as Damascus plays down peace prospects",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3854,w_5782/752743' alt=' US President Donald Trump (R) meets with Ahmed al-Sharaa, President of Syria (L) for bilateral talks at B",
+          "link": "https://www.jpost.com/middle-east/article-919625",
+          "publishedAt": "2026-12-28T19:25:13.000Z",
           "files": [
-            "lebanon"
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "Middle East Eye",
+          "sourceId": "mee",
+          "circle": "الإعلام المتخصص",
+          "title": "US seeks to hold Syria-Israel talks next month, Israeli media reports",
+          "excerpt": "<article data-history-node-id=\"452888\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/us-seeks-hold-syria-israel-talks-next-month-israeli-media-reports\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.m",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-seeks-hold-syria-israel-talks-next-month-israeli-media-reports",
+          "publishedAt": "2026-12-28T18:58:46.000Z",
+          "files": [
+            "israel",
+            "diplomacy"
           ],
           "seenBefore": false,
           "us": false
         },
         {
-          "source": "Jerusalem Post — الشرق الأوسط",
-          "sourceId": "jpost-me",
-          "circle": "الملف الإسرائيلي والتركي",
-          "title": "Syria renews proposal to send troops into Lebanon to fight Hezbollah, sources tell 'Post'",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744778' alt='A military police officer stands on a road following an explosion at a weapons depot in the Al-Eis area, in ",
-          "link": "https://www.jpost.com/middle-east/article-919519",
-          "publishedAt": "2026-12-27T17:57:52.000Z",
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Israeli shelling disables water station serving 15,000 in Syria&#8217;s Quneitra",
+          "excerpt": "QUNEITRA, Syria (North Press) – The Syrian Energy Ministry on Sunday said that Israeli artillery shelling had put the al-Asbah water pumping station in Quneitra Governorate, southern Syria, out of service and cut electricity to three villag",
+          "link": "https://npasyria.com/en/144951/",
+          "publishedAt": "2026-12-28T06:15:12.000Z",
           "files": [
-            "lebanon"
+            "israel"
           ],
           "seenBefore": true,
           "us": false
@@ -304,8 +267,22 @@
       "stale": false,
       "echoed": false,
       "usItems": 1,
-      "score": 11,
+      "score": 12,
       "items": [
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Syrian President al-Sharaa meets Egyptian foreign minister in Damascus",
+          "excerpt": "QAMISHLI, Syria (North Press) – Syrian President Ahmed al-Sharaa met Egyptian Foreign Minister Badr Abdelatty in Damascus on Monday to discuss strengthening bilateral relations and expanding economic and political cooperation. The meeting t",
+          "link": "https://npasyria.com/en/144977/",
+          "publishedAt": "2026-12-28T17:38:48.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "North Press Agency (English)",
           "sourceId": "npasyria-en",
@@ -317,14 +294,14 @@
           "files": [
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         }
       ]
     },
     {
-      "id": "economy",
-      "label": "ملف الاقتصاد وإعادة الإعمار",
+      "id": "lebanon",
+      "label": "المسار اللبناني الموازي",
       "verification": "مصدر واحد",
       "contested": false,
       "independentSources": 1,
@@ -334,7 +311,7 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-28 02:36",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-28 10:20",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
@@ -346,13 +323,12 @@
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
           "circle": "الإعلام السوري المستقل",
-          "title": "مباحثات سورية سعودية لتطوير التعاون الزراعي وتسريع المشاريع الاستثمارية",
-          "excerpt": "بحث وزير الزراعة، مع وزير البيئة والمياه والزراعة السعودي، عبد الرحمن بن عبد المحسن الفضلي، سبل تعزيز التعاون الزراعي وتطوير الشراكات",
-          "link": "https://www.syria.tv/%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A-%D9%88%D8%AA%D8%B3%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A%D8%A9",
-          "publishedAt": "2026-12-27T14:06:48.000Z",
+          "title": "من سوريا إلى غزة ولبنان.. ماذا يريد آيزنكوت من التصعيد وما فرص التهدئة؟",
+          "excerpt": "قدّم باحثون ومحللون، خلال النقاش، قراءات متباينة لأهداف التصعيد الإسرائيلي، وحدود اختلاف سياسة آيزنكوت عن نهج نتنياهو، وفرص التوصل إلى تفاهمات أمنية",
+          "link": "https://www.syria.tv/%D9%85%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-%D9%88%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%B1%D9%8A%D8%AF-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%88%D9%85%D8%A7-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%AA%D9%87%D8%AF%D8%A6%D8%A9%D8%9F",
+          "publishedAt": "2026-12-28T10:15:19.000Z",
           "files": [
-            "economy",
-            "diplomacy"
+            "lebanon"
           ],
           "seenBefore": true,
           "us": false
