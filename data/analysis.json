@@ -1,25 +1,27 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-27T22:55:12.822Z",
+    "generatedAt": "2026-12-28T02:36:55.794Z",
     "windowHours": 24,
-    "from": "2026-12-26T22:55:12.822Z",
-    "to": "2026-12-27T22:55:12.822Z"
+    "from": "2026-12-27T02:36:55.794Z",
+    "to": "2026-12-28T02:36:55.794Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 17,
+    "items": 14,
     "files": 5,
     "withNew": 0,
     "stale": 5,
-    "contested": 1,
+    "contested": 0,
     "echoed": 0,
-    "americanItems": 2,
-    "archiveCycles": 1510
+    "americanItems": 1,
+    "archiveCycles": 1511
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
+    "الكونغرس والتوازن السياسي الأمريكي",
     "مراكز الفكر",
+    "الإعلام الدولي",
     "المصادر الرسمية السورية",
     "التقارير الرسمية الدورية",
     "الملف التركي",
@@ -32,43 +34,24 @@
       "label": "الملف الإسرائيلي",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 5,
+      "independentSources": 3,
       "sources": [
-        "Al Jazeera English",
         "تلفزيون سوريا",
         "The National",
-        "North Press Agency (English)",
-        "The Hill — الكونغرس والسياسة الأمريكية"
+        "North Press Agency (English)"
       ],
       "circles": [
-        "الإعلام الدولي",
         "الإعلام السوري المستقل",
-        "الإعلام المتخصص",
-        "الكونغرس والتوازن السياسي الأمريكي"
+        "الإعلام المتخصص"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-27 19:13",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-27 22:55",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
       "echoed": false,
-      "usItems": 1,
-      "score": 27,
+      "usItems": 0,
+      "score": 16,
       "items": [
-        {
-          "source": "Al Jazeera English",
-          "sourceId": "aljazeera-en",
-          "circle": "الإعلام الدولي",
-          "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-          "excerpt": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-          "publishedAt": "2026-12-27T15:00:43.000Z",
-          "files": [
-            "israel",
-            "lebanon"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -181,20 +164,6 @@
           ],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "The Hill — الكونغرس والسياسة الأمريكية",
-          "sourceId": "thehill",
-          "circle": "الكونغرس والتوازن السياسي الأمريكي",
-          "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
-          "excerpt": "The Israeli army said that the soldier who was abducted by Hamas more than three years ago was killed two days later by an airstrike while being held in a building in Gaza. Staff Sgt. Tamir Nimrodi was one of 251 people who were taken hosta",
-          "link": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/",
-          "publishedAt": "2026-12-27T00:23:35.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": true
         }
       ]
     },
@@ -213,7 +182,7 @@
         "الإعلام السوري المستقل",
         "الملف الإسرائيلي والتركي"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-27 19:13",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-27 22:55",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
@@ -267,52 +236,6 @@
       ]
     },
     {
-      "id": "other",
-      "label": "بنود خارج الملفات المعرّفة",
-      "verification": "متنازع عليه — يحتاج تحققاً",
-      "contested": true,
-      "independentSources": 1,
-      "sources": [
-        "تلفزيون سوريا"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل"
-      ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-27 19:13",
-      "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
-      "echoed": false,
-      "usItems": 0,
-      "score": 3,
-      "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "سوريا في لقاء آيزنكوت وترمب",
-          "excerpt": "التقى الرئيس الأميركي دونالد ترمب رئيس حكومة الاحتلال الإسرائيلي غادي آيزنكوت في منتجع مارالاغو بفلوريدا يوم 22 ديسمبر/كانون الأول 2026، بعد 12 يومًا من تولي",
-          "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%81%D9%8A-%D9%84%D9%82%D8%A7%D8%A1-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%AA%D8%B1%D9%85%D8%A8",
-          "publishedAt": "2026-12-27T03:36:04.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الاحتلال يطلق النار بكثافة في ريف درعا ويعلن عمليات تمشيط جنوبي سوريا",
-          "excerpt": "أطلقت قوات الاحتلال الإسرائيلي النار بكثافة في ريف درعا الغربي، في حين أعلن جيش الاحتلال تنفيذ عمليات تمشيط في الجنوب السوري.",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%A8%D9%83%D8%AB%D8%A7%D9%81%D8%A9-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%AF%D8%B1%D8%B9%D8%A7-%D9%88%D9%8A%D8%B9%D9%84%D9%86-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%AA%D9%85%D8%B4%D9%8A%D8%B7-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-26T23:56:14.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
       "id": "lebanon",
       "label": "المسار اللبناني الموازي",
       "verification": "مصدر واحد",
@@ -324,7 +247,7 @@
       "circles": [
         "الملف الإسرائيلي والتركي"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-27 19:13",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-27 22:55",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
@@ -360,7 +283,7 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-27 19:13",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-27 22:55",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
@@ -380,6 +303,40 @@
             "economy",
             "diplomacy"
           ],
+          "seenBefore": true,
+          "us": false
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "label": "بنود خارج الملفات المعرّفة",
+      "verification": "مصدر واحد",
+      "contested": false,
+      "independentSources": 1,
+      "sources": [
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "الإعلام السوري المستقل"
+      ],
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-27 22:55",
+      "isFollowUp": true,
+      "newItems": 0,
+      "stale": true,
+      "echoed": false,
+      "usItems": 0,
+      "score": -1,
+      "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "سوريا في لقاء آيزنكوت وترمب",
+          "excerpt": "التقى الرئيس الأميركي دونالد ترمب رئيس حكومة الاحتلال الإسرائيلي غادي آيزنكوت في منتجع مارالاغو بفلوريدا يوم 22 ديسمبر/كانون الأول 2026، بعد 12 يومًا من تولي",
+          "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%81%D9%8A-%D9%84%D9%82%D8%A7%D8%A1-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%AA%D8%B1%D9%85%D8%A8",
+          "publishedAt": "2026-12-27T03:36:04.000Z",
+          "files": [],
           "seenBefore": true,
           "us": false
         }
