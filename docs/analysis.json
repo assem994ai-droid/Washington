@@ -1,20 +1,20 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-29T11:27:40.123Z",
+    "generatedAt": "2026-12-29T19:00:16.631Z",
     "windowHours": 24,
-    "from": "2026-12-28T11:27:40.123Z",
-    "to": "2026-12-29T11:27:40.123Z"
+    "from": "2026-12-28T19:00:16.631Z",
+    "to": "2026-12-29T19:00:16.631Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 22,
+    "items": 30,
     "files": 5,
-    "withNew": 5,
-    "stale": 0,
+    "withNew": 4,
+    "stale": 1,
     "contested": 1,
-    "echoed": 0,
+    "echoed": 1,
     "americanItems": 4,
-    "archiveCycles": 1515
+    "archiveCycles": 1516
   },
   "emptyCircles": [
     "الكونغرس",
@@ -22,8 +22,8 @@
     "الكونغرس والتوازن السياسي الأمريكي",
     "مراكز الفكر",
     "الإعلام الدولي",
-    "المصادر الرسمية السورية",
-    "التقارير الرسمية الدورية"
+    "التقارير الرسمية الدورية",
+    "الملف التركي"
   ],
   "errors": [],
   "files": [
@@ -34,26 +34,125 @@
       "contested": false,
       "independentSources": 5,
       "sources": [
-        "تلفزيون سوريا",
         "North Press Agency (English)",
-        "Ynet News (English)",
         "Jerusalem Post — الشرق الأوسط",
-        "Middle East Eye"
+        "تلفزيون سوريا",
+        "سانا — قسم السياسة",
+        "Ynet News (English)"
       ],
       "circles": [
         "الإعلام السوري المستقل",
-        "الملف الإسرائيلي",
         "الملف الإسرائيلي والتركي",
-        "الإعلام المتخصص"
+        "المصادر الرسمية السورية",
+        "الملف الإسرائيلي"
       ],
-      "history": "تطوّر جديد — 4 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 7 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 4,
+      "newItems": 7,
       "stale": false,
       "echoed": false,
       "usItems": 2,
-      "score": 48,
+      "score": 66,
       "items": [
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Israeli forces enter village in Syria’s Daraa countryside",
+          "excerpt": "QAMISHLI, Syria (North Press) – Israeli forces entered Maariya village in western Daraa countryside on Tuesday and headed toward al-Aridah village, as Israeli helicopters flew over the border area. Local sources told North Press that an Isr",
+          "link": "https://npasyria.com/en/144995/",
+          "publishedAt": "2026-12-29T18:38:09.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Israel-Syria-US talks: Three sides, three objectives - analysis",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/711471' alt='Syrian President Ahmed al-Sharaa attends the Ministry of Awqaf conference titled \"Unity of Islamic Discourse",
+          "link": "https://www.jpost.com/middle-east/article-919736",
+          "publishedAt": "2026-12-29T18:37:01.000Z",
+          "files": [
+            "israel",
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "مكتب بريد الرفيد بالقنيطرة يدخل الخدمة.. ما الخدمات التي يوفرها للأهالي؟",
+          "excerpt": "افتتاح مكتب بريد الرفيد في القنيطرة لتقديم خدمات مالية وبريدية وحكومية، فما أبرز الخدمات التي يوفرها؟",
+          "link": "https://www.syria.tv/%D9%85%D9%83%D8%AA%D8%A8-%D8%A8%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%B1%D9%81%D9%8A%D8%AF-%D8%A8%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%8A%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9-%D9%85%D8%A7-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%8A-%D9%8A%D9%88%D9%81%D8%B1%D9%87%D8%A7-%D9%84%D9%84%D8%A3%D9%87%D8%A7%D9%84%D9%8A%D8%9F",
+          "publishedAt": "2026-12-29T17:54:56.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "توغل للاحتلال الإسرائيلي في عابدين وتحليق مروحي قبالة حوض اليرموك غربي درعا",
+          "excerpt": "قوات الاحتلال الإسرائيلي تتوغل بثلاث آليات في قرية عابدين غربي درعا، بالتزامن مع تحليق مروحي قبالة حوض اليرموك.",
+          "link": "https://www.syria.tv/%D8%AA%D9%88%D8%BA%D9%84-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86-%D9%88%D8%AA%D8%AD%D9%84%D9%8A%D9%82-%D9%85%D8%B1%D9%88%D8%AD%D9%8A-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%AD%D9%88%D8%B6-%D8%A7%D9%84%D9%8A%D8%B1%D9%85%D9%88%D9%83-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%AF%D8%B1%D8%B9%D8%A7",
+          "publishedAt": "2026-12-29T17:07:47.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "الشبكة السورية تدين استهداف الاحتلال محطة مياه بالقنيطرة وتدعو للتحقيق والمحاسبة",
+          "excerpt": "الشبكة السورية لحقوق الإنسان تدين قصف محطة مياه الأصبح، وتطالب بالتحقيق ومحاسبة المسؤولين وضمان حماية المنشآت المدنية.",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%85%D8%AD%D8%B7%D8%A9-%D9%85%D9%8A%D8%A7%D9%87-%D8%A8%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%88%D8%AA%D8%AF%D8%B9%D9%88-%D9%84%D9%84%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D9%88%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9",
+          "publishedAt": "2026-12-29T15:28:52.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "الشبكة السورية لحقوق الإنسان تدين قصف إسرائيل محطة مياه الأصبح ‏وتطالب بالتحقيق",
+          "excerpt": "أدانت الشبكة السورية لحقوق الإنسان القصف المدفعي الذي نفّذته قوات ‏الاحتلال الإسرائيلي واستهدف محطة ضخ مياه الأصبح في ريف القنيطرة ‏الجنوبي، وأدى إلى خروجها مؤقتاً من الخدمة وإلحاق أضرار بمنشآتها ‏وتجهيزاتها الكهربائية. ‏",
+          "link": "https://sana.sy/locals/2678044/",
+          "publishedAt": "2026-12-29T13:13:28.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Why Syria won't join the Abraham Accords soon, but could still reach a deal with Israel - analysis",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4480,w_6720/752846' alt='Fireworks burst behind a large Syrian flag flying on a flagpole at night in Idlib, Syria, on December 8, 2",
+          "link": "https://www.jpost.com/middle-east/article-919684",
+          "publishedAt": "2026-12-29T12:43:13.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -65,7 +164,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -79,7 +178,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -94,7 +193,7 @@
             "israel",
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -122,7 +221,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         },
         {
@@ -138,104 +237,88 @@
           ],
           "seenBefore": true,
           "us": true
-        },
-        {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "US seeks to hold Syria-Israel talks next month, Israeli media reports",
-          "excerpt": "<article data-history-node-id=\"452888\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/us-seeks-hold-syria-israel-talks-next-month-israeli-media-reports\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.m",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-seeks-hold-syria-israel-talks-next-month-israeli-media-reports",
-          "publishedAt": "2026-12-28T18:58:46.000Z",
-          "files": [
-            "israel",
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
         }
       ]
     },
     {
-      "id": "lebanon",
-      "label": "المسار اللبناني الموازي",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 4,
+      "id": "turkey",
+      "label": "الملف التركي",
+      "verification": "متنازع عليه — يحتاج تحققاً",
+      "contested": true,
+      "independentSources": 3,
       "sources": [
-        "North Press Agency (English)",
-        "Ynet News (English)",
         "Jerusalem Post — الشرق الأوسط",
-        "The National"
+        "Middle East Eye",
+        "تلفزيون سوريا"
       ],
       "circles": [
-        "الإعلام السوري المستقل",
-        "الملف الإسرائيلي",
         "الملف الإسرائيلي والتركي",
-        "الإعلام المتخصص"
+        "الإعلام المتخصص",
+        "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 4 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 3 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 4,
+      "newItems": 3,
       "stale": false,
       "echoed": false,
       "usItems": 0,
       "score": 32,
       "items": [
         {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Hezbollah recruited Syrian chemical weapons experts after Assad&#8217;s fall &#8211; NYT",
-          "excerpt": "QAMISHLI, Syria (North Press) – Hezbollah took advantage of the collapse of Bashar al-Assad&#8217;s regime in December 2024 to obtain weapons and recruit former Syrian security personnel and chemical weapons experts, The New York Times repo",
-          "link": "https://npasyria.com/en/144986/",
-          "publishedAt": "2026-12-29T09:12:13.000Z",
-          "files": [
-            "lebanon"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Ynet News (English)",
-          "sourceId": "ynet-en",
-          "circle": "الملف الإسرائيلي",
-          "title": "Hezbollah recruited Assad's chemical weapons experts and built a covert network in Syria, report says",
-          "excerpt": "New York Times investigation reveals how Hezbollah exploited the collapse of Assad's regime to loot military bases, recruit hundreds of former Syrian security personnel and rebuild Iranian arms smuggling networks, gradually restoring its mi",
-          "link": "https://www.ynetnews.com/article/bjhrq1wgxx",
-          "publishedAt": "2026-12-29T07:45:52.000Z",
-          "files": [
-            "lebanon"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
           "source": "Jerusalem Post — الشرق الأوسط",
           "sourceId": "jpost-me",
           "circle": "الملف الإسرائيلي والتركي",
-          "title": "Hezbollah rebuilt arsenal with Assad-era weapons, recruited former Syrian soldiers - report",
-          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/706943' alt='Hezbollah terrorists march in the funeral of senior terrorist Haytham Ali Tabatabai, others killed in IDF ai",
-          "link": "https://www.jpost.com/middle-east/article-919652",
-          "publishedAt": "2026-12-29T07:44:00.000Z",
+          "title": "Turkish sources deny reports country hid Hamas chief al-Hayya over fears of Israeli assassination",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/732055' alt='Senior Hamas terrorist Khalil al-Hayya speaks during an anti-Israel rally organised by Hamas in Gaza. (photo",
+          "link": "https://www.jpost.com/middle-east/article-919728",
+          "publishedAt": "2026-12-29T17:46:55.000Z",
           "files": [
-            "lebanon"
+            "turkey",
+            "israel"
           ],
           "seenBefore": false,
           "us": false
         },
         {
-          "source": "The National",
-          "sourceId": "the-national",
+          "source": "Middle East Eye",
+          "sourceId": "mee",
           "circle": "الإعلام المتخصص",
-          "title": "Lebanese flights could be diverted to Damascus airport if needed, officials say",
-          "excerpt": "Lebanon and Syria have agreed on a contingency plan to use Damascus International Airport to circumvent disruption at Beirut's Rafic Hariri International Airport, amid continuing Hezbollah protests.Omar Al Hosari, president of Syria's Gener",
-          "link": "https://www.thenationalnews.com/news/mena/2026/12/29/damascus-airport-could-be-used-for-mea-flights-if-needed-officials-say/",
-          "publishedAt": "2026-12-29T05:32:22.000Z",
+          "title": "Hamas leader Khalil al-Hayya not moved to 'fortified' Istanbul site, Turkish daily disputes BBC report",
+          "excerpt": "<article data-history-node-id=\"452909\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish",
+          "publishedAt": "2026-12-29T16:08:41.000Z",
           "files": [
-            "lebanon"
+            "turkey"
           ],
           "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "أنقرة تجدد دعمها لسوريا وتحذر من تداعيات اعتداءات الاحتلال على استقرار المنطقة",
+          "excerpt": "الرئاسة التركية تندد باعتداءات الاحتلال الإسرائيلية على سوريا وتؤكد استمرار دعم وحدتها وسيادتها وإعادة إعمارها.",
+          "link": "https://www.syria.tv/%D8%A3%D9%86%D9%82%D8%B1%D8%A9-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%AF%D8%B9%D9%85%D9%87%D8%A7-%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9",
+          "publishedAt": "2026-12-29T15:39:53.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "Middle East Eye",
+          "sourceId": "mee",
+          "circle": "الإعلام المتخصص",
+          "title": "Hamas leader Khalil al-Hayya not moved to 'fortified' Istanbul site, Turkish daily disputes BBC report",
+          "excerpt": "<article data-history-node-id=\"452895\" about=\"https://www.middleeasteye.net/news/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish-daily-disputes-bbc-report\" class=\"story default clearfix\"> <h2> <a href=\"https://www.mid",
+          "link": "https://www.middleeasteye.net/news/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish-daily-disputes-bbc-report",
+          "publishedAt": "2026-12-29T10:12:38.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": true,
           "us": false
         }
       ]
@@ -245,26 +328,39 @@
       "label": "بنود خارج الملفات المعرّفة",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 4,
+      "independentSources": 5,
       "sources": [
+        "Al-Monitor",
         "Ynet News (English)",
         "The National",
         "North Press Agency (English)",
         "تلفزيون سوريا"
       ],
       "circles": [
-        "الملف الإسرائيلي",
         "الإعلام المتخصص",
+        "الملف الإسرائيلي",
         "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 2,
+      "newItems": 1,
       "stale": false,
       "echoed": false,
       "usItems": 2,
       "score": 31,
       "items": [
+        {
+          "source": "Al-Monitor",
+          "sourceId": "al-monitor",
+          "circle": "الإعلام المتخصص",
+          "title": "From oil to telecoms, JPMorgan helps Syria reconnect with global finance",
+          "excerpt": "The US banking giant has reportedly facilitated a $747 million payment from Kuwaiti telecoms company Zain to the Syrian government.",
+          "link": "https://www.al-monitor.com/originals/2026/12/oil-telecoms-jpmorgan-helps-syria-reconnect-global-finance",
+          "publishedAt": "2026-12-29T16:23:56.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "Ynet News (English)",
           "sourceId": "ynet-en",
@@ -274,7 +370,7 @@
           "link": "https://www.ynetnews.com/article/sktzp1wfxl",
           "publishedAt": "2026-12-29T07:56:15.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -286,7 +382,7 @@
           "link": "https://www.thenationalnews.com/news/mena/2026/12/29/gazans-fear-new-bloodshed-as-israel-increases-pressure-on-hamas/",
           "publishedAt": "2026-12-29T04:58:42.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -328,67 +424,111 @@
       ]
     },
     {
-      "id": "turkey",
-      "label": "الملف التركي",
-      "verification": "متنازع عليه — يحتاج تحققاً",
-      "contested": true,
-      "independentSources": 2,
+      "id": "lebanon",
+      "label": "المسار اللبناني الموازي",
+      "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
+      "contested": false,
+      "independentSources": 4,
       "sources": [
-        "Middle East Eye",
-        "Turkish Minute"
+        "North Press Agency (English)",
+        "Jerusalem Post — الشرق الأوسط",
+        "Ynet News (English)",
+        "The National"
       ],
       "circles": [
-        "الإعلام المتخصص",
-        "الملف التركي"
+        "الإعلام السوري المستقل",
+        "الملف الإسرائيلي والتركي",
+        "الملف الإسرائيلي",
+        "الإعلام المتخصص"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 1,
+      "newItems": 2,
       "stale": false,
-      "echoed": false,
+      "echoed": true,
       "usItems": 0,
-      "score": 20,
+      "score": 26,
       "items": [
         {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "Hamas leader Khalil al-Hayya not moved to 'fortified' Istanbul site, Turkish daily disputes BBC report",
-          "excerpt": "<article data-history-node-id=\"452895\" about=\"https://www.middleeasteye.net/news/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish-daily-disputes-bbc-report\" class=\"story default clearfix\"> <h2> <a href=\"https://www.mid",
-          "link": "https://www.middleeasteye.net/news/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish-daily-disputes-bbc-report",
-          "publishedAt": "2026-12-29T10:12:38.000Z",
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Reuters reports Iran boosts arms, funding for Iraq’s Kataib Hezbollah",
+          "excerpt": "QAMISHLI, Syria (North Press) – Iran has increased weapons and financial supplies to its allied Iraqi armed group Kataib Hezbollah, seeking to thwart Prime Minister Ali al-Zaidi’s efforts to disarm and dissolve the group, Reuters reported o",
+          "link": "https://npasyria.com/en/144992/",
+          "publishedAt": "2026-12-29T18:06:05.000Z",
           "files": [
-            "turkey"
+            "lebanon"
           ],
           "seenBefore": false,
           "us": false
         },
         {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "Saudi foreign minister discusses regional developments with Syrian, Turkish counterparts",
-          "excerpt": "<article data-history-node-id=\"452890\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/saudi-foreign-minster-discusses-regional-developments-syrian-turkish\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://ww",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-foreign-minster-discusses-regional-developments-syrian-turkish",
-          "publishedAt": "2026-12-28T20:49:32.000Z",
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Iran boosts arms, cash to Iraq's Kataib Hezbollah as terror proxy faces government pressure",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/752869' alt='Members of the Iraqi terrorist group Kataib Hezbollah hold flags during the funeral of their members, who ",
+          "link": "https://www.jpost.com/middle-east/article-919713",
+          "publishedAt": "2026-12-29T15:36:14.000Z",
           "files": [
-            "turkey",
-            "diplomacy"
+            "lebanon"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Hezbollah recruited Syrian chemical weapons experts after Assad&#8217;s fall &#8211; NYT",
+          "excerpt": "QAMISHLI, Syria (North Press) – Hezbollah took advantage of the collapse of Bashar al-Assad&#8217;s regime in December 2024 to obtain weapons and recruit former Syrian security personnel and chemical weapons experts, The New York Times repo",
+          "link": "https://npasyria.com/en/144986/",
+          "publishedAt": "2026-12-29T09:12:13.000Z",
+          "files": [
+            "lebanon"
           ],
           "seenBefore": true,
           "us": false
         },
         {
-          "source": "Turkish Minute",
-          "sourceId": "turkishminute",
-          "circle": "الملف التركي",
-          "title": "Turkey put Hamas chief under protection over fears of Israeli assassination: report",
-          "excerpt": "Turkey put Khalil al-Hayya, leader of the Palestinian movement Hamas, under protection in İstanbul over fears of an Israeli assassination attempt shortly before Benjamin Netanyahu left office as Israel’s prime minister, the BBC reported on ",
-          "link": "https://turkishminute.com/2026/12/28/turkey-put-hamas-chief-under-protection-over-fears-of-israeli-assassination-report/",
-          "publishedAt": "2026-12-28T15:49:44.000Z",
+          "source": "Ynet News (English)",
+          "sourceId": "ynet-en",
+          "circle": "الملف الإسرائيلي",
+          "title": "Hezbollah recruited Assad's chemical weapons experts and built a covert network in Syria, report says",
+          "excerpt": "New York Times investigation reveals how Hezbollah exploited the collapse of Assad's regime to loot military bases, recruit hundreds of former Syrian security personnel and rebuild Iranian arms smuggling networks, gradually restoring its mi",
+          "link": "https://www.ynetnews.com/article/bjhrq1wgxx",
+          "publishedAt": "2026-12-29T07:45:52.000Z",
           "files": [
-            "turkey",
-            "israel"
+            "lebanon"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Hezbollah rebuilt arsenal with Assad-era weapons, recruited former Syrian soldiers - report",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/706943' alt='Hezbollah terrorists march in the funeral of senior terrorist Haytham Ali Tabatabai, others killed in IDF ai",
+          "link": "https://www.jpost.com/middle-east/article-919652",
+          "publishedAt": "2026-12-29T07:44:00.000Z",
+          "files": [
+            "lebanon"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "The National",
+          "sourceId": "the-national",
+          "circle": "الإعلام المتخصص",
+          "title": "Lebanese flights could be diverted to Damascus airport if needed, officials say",
+          "excerpt": "Lebanon and Syria have agreed on a contingency plan to use Damascus International Airport to circumvent disruption at Beirut's Rafic Hariri International Airport, amid continuing Hezbollah protests.Omar Al Hosari, president of Syria's Gener",
+          "link": "https://www.thenationalnews.com/news/mena/2026/12/29/damascus-airport-could-be-used-for-mea-flights-if-needed-officials-say/",
+          "publishedAt": "2026-12-29T05:32:22.000Z",
+          "files": [
+            "lebanon"
           ],
           "seenBefore": true,
           "us": false
@@ -398,25 +538,22 @@
     {
       "id": "diplomacy",
       "label": "الحراك الدبلوماسي حول سوريا",
-      "verification": "مصدران مستقلان فأكثر",
+      "verification": "مصدر واحد",
       "contested": false,
-      "independentSources": 3,
+      "independentSources": 1,
       "sources": [
-        "The National",
-        "Al-Monitor",
-        "North Press Agency (English)"
+        "The National"
       ],
       "circles": [
-        "الإعلام المتخصص",
-        "الإعلام السوري المستقل"
+        "الإعلام المتخصص"
       ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-29 11:27",
       "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
+      "newItems": 0,
+      "stale": true,
       "echoed": false,
       "usItems": 0,
-      "score": 16,
+      "score": -1,
       "items": [
         {
           "source": "The National",
@@ -426,34 +563,6 @@
           "excerpt": "A push for closer political and economic co-operation was at the centre of talks as Egypt's Foreign Minister Badr Abdelatty met Syria's Foreign Minister Asaad Al Shibani in Damascus on Monday evening.The milestone visit indicates a further ",
           "link": "https://www.thenationalnews.com/news/mena/2026/12/29/egyptian-and-syrian-foreign-ministers-meet-in-damascus-as-ties-warm/",
           "publishedAt": "2026-12-29T03:59:12.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Al-Monitor",
-          "sourceId": "al-monitor",
-          "circle": "الإعلام المتخصص",
-          "title": "Syria’s tourism surges 118% to 6.2M visitors so far in 2026: What to know",
-          "excerpt": "Damascus said tourist arrivals from Arab countries and other parts of the world are both increasing as the United Nations notes improvement in the security situation.",
-          "link": "https://www.al-monitor.com/originals/2026/12/syrias-tourism-surges-118-62m-visitors-so-far-2026-what-know",
-          "publishedAt": "2026-12-28T20:57:24.000Z",
-          "files": [
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Syrian President al-Sharaa meets Egyptian foreign minister in Damascus",
-          "excerpt": "QAMISHLI, Syria (North Press) – Syrian President Ahmed al-Sharaa met Egyptian Foreign Minister Badr Abdelatty in Damascus on Monday to discuss strengthening bilateral relations and expanding economic and political cooperation. The meeting t",
-          "link": "https://npasyria.com/en/144977/",
-          "publishedAt": "2026-12-28T17:38:48.000Z",
           "files": [
             "diplomacy"
           ],
