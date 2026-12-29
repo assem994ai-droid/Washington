@@ -1,28 +1,57 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-28T20:55:16.270Z",
+    "generatedAt": "2026-12-29T03:25:11.650Z",
     "windowHours": 24,
-    "from": "2026-12-27T20:55:16.270Z",
-    "to": "2026-12-28T20:55:16.270Z"
+    "from": "2026-12-28T03:25:11.650Z",
+    "to": "2026-12-29T03:25:11.650Z"
   },
   "counts": {
-    "total": 14,
+    "total": 16,
     "byCircle": {
-      "الإعلام المتخصص": 2,
-      "الملف الإسرائيلي والتركي": 1,
       "الإعلام السوري المستقل": 10,
+      "الإعلام المتخصص": 4,
+      "الملف الإسرائيلي والتركي": 1,
       "الملف التركي": 1
     },
     "bySource": {
+      "تلفزيون سوريا": 4,
+      "The National": 1,
+      "Al-Monitor": 1,
       "Middle East Eye": 2,
       "Jerusalem Post — الشرق الأوسط": 1,
       "North Press Agency (English)": 6,
-      "تلفزيون سوريا": 4,
       "Turkish Minute": 1
     }
   },
   "errors": [],
   "items": [
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "\"إسرائيل\" والصراع في سوريا وعليها",
+      "excerpt": "لم يتوقف الصراع في سوريا وعليها، ولم يزل مستمراً لليوم رغم تبدل محاوره وإسقاط نظام الأسد سواء أكان صراعاً محلياً أم إقليمياً ودولياً.",
+      "link": "https://www.syria.tv/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%A7%D9%84%D8%B5%D8%B1%D8%A7%D8%B9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%B9%D9%84%D9%8A%D9%87%D8%A7",
+      "publishedAt": "2026-12-29T03:18:08.000Z"
+    },
+    {
+      "source": "The National",
+      "sourceId": "the-national",
+      "circle": "الإعلام المتخصص",
+      "title": "2026: A year of reckoning for America's Kurdish allies",
+      "excerpt": "For years, Kurdish forces have been among Washington's most important local partners in the Middle East, fighting alongside US troops against ISIS in Iraq and Syria.But the US-Kurdish relationship came under intense pressure in 2026, leavin",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/29/2026-a-year-of-reckoning-for-americas-kurdish-allies/",
+      "publishedAt": "2026-12-29T03:00:00.000Z"
+    },
+    {
+      "source": "Al-Monitor",
+      "sourceId": "al-monitor",
+      "circle": "الإعلام المتخصص",
+      "title": "Syria’s tourism surges 118% to 6.2M visitors so far in 2026: What to know",
+      "excerpt": "Damascus said tourist arrivals from Arab countries and other parts of the world are both increasing as the United Nations notes improvement in the security situation.",
+      "link": "https://www.al-monitor.com/originals/2026/12/syrias-tourism-surges-118-62m-visitors-so-far-2026-what-know",
+      "publishedAt": "2026-12-28T20:57:24.000Z"
+    },
     {
       "source": "Middle East Eye",
       "sourceId": "mee",
@@ -139,15 +168,6 @@
       "excerpt": "QUNEITRA, Syria (North Press) – The Syrian Energy Ministry on Sunday said that Israeli artillery shelling had put the al-Asbah water pumping station in Quneitra Governorate, southern Syria, out of service and cut electricity to three villag",
       "link": "https://npasyria.com/en/144951/",
       "publishedAt": "2026-12-28T06:15:12.000Z"
-    },
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "circle": "الإعلام السوري المستقل",
-      "title": "ضمن رؤيته للسلام الإقليمي.. ترمب يدعو آيزنكوت إلى تطبيع العلاقات مع سوريا",
-      "excerpt": "كشف الرئيس الأميركي دونالد ترمب أنه طلب من رئيس وزراء الاحتلال الإسرائيلي غادي آيزنكوت تطبيع العلاقات مع سوريا ضمن رؤيته للسلام في المنطقة.",
-      "link": "https://www.syria.tv/%D8%B6%D9%85%D9%86-%D8%B1%D8%A4%D9%8A%D8%AA%D9%87-%D9%84%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A-%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A5%D9%84%D9%89-%D8%AA%D8%B7%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D9%85%D8%B9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-      "publishedAt": "2026-12-28T03:14:31.000Z"
     }
   ]
 }

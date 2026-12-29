@@ -1,20 +1,20 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-28T20:55:16.270Z",
+    "generatedAt": "2026-12-29T03:25:11.650Z",
     "windowHours": 24,
-    "from": "2026-12-27T20:55:16.270Z",
-    "to": "2026-12-28T20:55:16.270Z"
+    "from": "2026-12-28T03:25:11.650Z",
+    "to": "2026-12-29T03:25:11.650Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 14,
+    "items": 16,
     "files": 5,
-    "withNew": 4,
-    "stale": 1,
+    "withNew": 3,
+    "stale": 2,
     "contested": 1,
     "echoed": 0,
-    "americanItems": 5,
-    "archiveCycles": 1513
+    "americanItems": 6,
+    "archiveCycles": 1514
   },
   "emptyCircles": [
     "الكونغرس",
@@ -33,22 +33,36 @@
       "label": "بنود خارج الملفات المعرّفة",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 2,
+      "independentSources": 3,
       "sources": [
+        "The National",
         "North Press Agency (English)",
         "تلفزيون سوريا"
       ],
       "circles": [
+        "الإعلام المتخصص",
         "الإعلام السوري المستقل"
       ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 2,
+      "newItems": 1,
       "stale": false,
       "echoed": false,
-      "usItems": 3,
-      "score": 28,
+      "usItems": 4,
+      "score": 30,
       "items": [
+        {
+          "source": "The National",
+          "sourceId": "the-national",
+          "circle": "الإعلام المتخصص",
+          "title": "2026: A year of reckoning for America's Kurdish allies",
+          "excerpt": "For years, Kurdish forces have been among Washington's most important local partners in the Middle East, fighting alongside US troops against ISIS in Iraq and Syria.But the US-Kurdish relationship came under intense pressure in 2026, leavin",
+          "link": "https://www.thenationalnews.com/news/us/2026/12/29/2026-a-year-of-reckoning-for-americas-kurdish-allies/",
+          "publishedAt": "2026-12-29T03:00:00.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
         {
           "source": "North Press Agency (English)",
           "sourceId": "npasyria-en",
@@ -58,7 +72,7 @@
           "link": "https://npasyria.com/en/144980/",
           "publishedAt": "2026-12-28T19:10:12.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         },
         {
@@ -70,7 +84,7 @@
           "link": "https://www.syria.tv/%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%AC%D8%AF%D8%AF-%D9%86%D9%81%D9%8A%D9%87-%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%85%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D9%84%D9%82%D8%A7%D8%A6%D9%87-%D8%AA%D8%B1%D9%85%D8%A8",
           "publishedAt": "2026-12-28T19:03:07.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -96,87 +110,6 @@
           "files": [],
           "seenBefore": true,
           "us": true
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "ضمن رؤيته للسلام الإقليمي.. ترمب يدعو آيزنكوت إلى تطبيع العلاقات مع سوريا",
-          "excerpt": "كشف الرئيس الأميركي دونالد ترمب أنه طلب من رئيس وزراء الاحتلال الإسرائيلي غادي آيزنكوت تطبيع العلاقات مع سوريا ضمن رؤيته للسلام في المنطقة.",
-          "link": "https://www.syria.tv/%D8%B6%D9%85%D9%86-%D8%B1%D8%A4%D9%8A%D8%AA%D9%87-%D9%84%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A-%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A5%D9%84%D9%89-%D8%AA%D8%B7%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D9%85%D8%B9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-28T03:14:31.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "turkey",
-      "label": "الملف التركي",
-      "verification": "متنازع عليه — يحتاج تحققاً",
-      "contested": true,
-      "independentSources": 3,
-      "sources": [
-        "Middle East Eye",
-        "Turkish Minute",
-        "تلفزيون سوريا"
-      ],
-      "circles": [
-        "الإعلام المتخصص",
-        "الملف التركي",
-        "الإعلام السوري المستقل"
-      ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 2,
-      "stale": false,
-      "echoed": false,
-      "usItems": 0,
-      "score": 27,
-      "items": [
-        {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "Saudi foreign minster discusses regional developments with Syrian, Turkish counterparts",
-          "excerpt": "<article data-history-node-id=\"452890\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/saudi-foreign-minster-discusses-regional-developments-syrian-turkish\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://ww",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-foreign-minster-discusses-regional-developments-syrian-turkish",
-          "publishedAt": "2026-12-28T20:49:32.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "Turkish Minute",
-          "sourceId": "turkishminute",
-          "circle": "الملف التركي",
-          "title": "Turkey put Hamas chief under protection over fears of Israeli assassination: report",
-          "excerpt": "Turkey put Khalil al-Hayya, leader of the Palestinian movement Hamas, under protection in İstanbul over fears of an Israeli assassination attempt shortly before Benjamin Netanyahu left office as Israel’s prime minister, the BBC reported on ",
-          "link": "https://turkishminute.com/2026/12/28/turkey-put-hamas-chief-under-protection-over-fears-of-israeli-assassination-report/",
-          "publishedAt": "2026-12-28T15:49:44.000Z",
-          "files": [
-            "turkey",
-            "israel"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "ما حقيقة فرار نائب مدير السورية للبترول إلى تركيا بعد اختلاسه 30 مليون دولار؟",
-          "excerpt": "تنفي منصة \"كشّاف\" فرار أحمد قبه جي إلى تركيا واختلاسه 30 مليون دولار، وتوضح حقيقة الادعاءات المتداولة بشأنه وملف الشركة السورية للبترول",
-          "link": "https://www.syria.tv/%D9%85%D8%A7-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D9%81%D8%B1%D8%A7%D8%B1-%D9%86%D8%A7%D8%A6%D8%A8-%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D8%A5%D9%84%D9%89-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D8%B3%D9%87-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%9F",
-          "publishedAt": "2026-12-28T07:35:53.000Z",
-          "files": [
-            "turkey"
-          ],
-          "seenBefore": true,
-          "us": false
         }
       ]
     },
@@ -185,25 +118,40 @@
       "label": "الملف الإسرائيلي",
       "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 3,
+      "independentSources": 4,
       "sources": [
+        "تلفزيون سوريا",
         "Jerusalem Post — الشرق الأوسط",
         "Middle East Eye",
         "North Press Agency (English)"
       ],
       "circles": [
+        "الإعلام السوري المستقل",
         "الملف الإسرائيلي والتركي",
-        "الإعلام المتخصص",
-        "الإعلام السوري المستقل"
+        "الإعلام المتخصص"
       ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 2,
+      "newItems": 1,
       "stale": false,
       "echoed": false,
       "usItems": 1,
       "score": 27,
       "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "\"إسرائيل\" والصراع في سوريا وعليها",
+          "excerpt": "لم يتوقف الصراع في سوريا وعليها، ولم يزل مستمراً لليوم رغم تبدل محاوره وإسقاط نظام الأسد سواء أكان صراعاً محلياً أم إقليمياً ودولياً.",
+          "link": "https://www.syria.tv/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%A7%D9%84%D8%B5%D8%B1%D8%A7%D8%B9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%B9%D9%84%D9%8A%D9%87%D8%A7",
+          "publishedAt": "2026-12-29T03:18:08.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "Jerusalem Post — الشرق الأوسط",
           "sourceId": "jpost-me",
@@ -215,7 +163,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": true
         },
         {
@@ -230,7 +178,7 @@
             "israel",
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -252,13 +200,15 @@
     {
       "id": "diplomacy",
       "label": "الحراك الدبلوماسي حول سوريا",
-      "verification": "مصدر واحد",
+      "verification": "مصدران مستقلان فأكثر",
       "contested": false,
-      "independentSources": 1,
+      "independentSources": 2,
       "sources": [
+        "Al-Monitor",
         "North Press Agency (English)"
       ],
       "circles": [
+        "الإعلام المتخصص",
         "الإعلام السوري المستقل"
       ],
       "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
@@ -267,8 +217,22 @@
       "stale": false,
       "echoed": false,
       "usItems": 1,
-      "score": 12,
+      "score": 16,
       "items": [
+        {
+          "source": "Al-Monitor",
+          "sourceId": "al-monitor",
+          "circle": "الإعلام المتخصص",
+          "title": "Syria’s tourism surges 118% to 6.2M visitors so far in 2026: What to know",
+          "excerpt": "Damascus said tourist arrivals from Arab countries and other parts of the world are both increasing as the United Nations notes improvement in the security situation.",
+          "link": "https://www.al-monitor.com/originals/2026/12/syrias-tourism-surges-118-62m-visitors-so-far-2026-what-know",
+          "publishedAt": "2026-12-28T20:57:24.000Z",
+          "files": [
+            "diplomacy"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "North Press Agency (English)",
           "sourceId": "npasyria-en",
@@ -280,7 +244,7 @@
           "files": [
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -300,6 +264,75 @@
       ]
     },
     {
+      "id": "turkey",
+      "label": "الملف التركي",
+      "verification": "متنازع عليه — يحتاج تحققاً",
+      "contested": true,
+      "independentSources": 3,
+      "sources": [
+        "Middle East Eye",
+        "Turkish Minute",
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "الإعلام المتخصص",
+        "الملف التركي",
+        "الإعلام السوري المستقل"
+      ],
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-28 20:55",
+      "isFollowUp": true,
+      "newItems": 0,
+      "stale": true,
+      "echoed": false,
+      "usItems": 0,
+      "score": 14,
+      "items": [
+        {
+          "source": "Middle East Eye",
+          "sourceId": "mee",
+          "circle": "الإعلام المتخصص",
+          "title": "Saudi foreign minster discusses regional developments with Syrian, Turkish counterparts",
+          "excerpt": "<article data-history-node-id=\"452890\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/saudi-foreign-minster-discusses-regional-developments-syrian-turkish\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://ww",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-foreign-minster-discusses-regional-developments-syrian-turkish",
+          "publishedAt": "2026-12-28T20:49:32.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "Turkish Minute",
+          "sourceId": "turkishminute",
+          "circle": "الملف التركي",
+          "title": "Turkey put Hamas chief under protection over fears of Israeli assassination: report",
+          "excerpt": "Turkey put Khalil al-Hayya, leader of the Palestinian movement Hamas, under protection in İstanbul over fears of an Israeli assassination attempt shortly before Benjamin Netanyahu left office as Israel’s prime minister, the BBC reported on ",
+          "link": "https://turkishminute.com/2026/12/28/turkey-put-hamas-chief-under-protection-over-fears-of-israeli-assassination-report/",
+          "publishedAt": "2026-12-28T15:49:44.000Z",
+          "files": [
+            "turkey",
+            "israel"
+          ],
+          "seenBefore": true,
+          "us": false
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "ما حقيقة فرار نائب مدير السورية للبترول إلى تركيا بعد اختلاسه 30 مليون دولار؟",
+          "excerpt": "تنفي منصة \"كشّاف\" فرار أحمد قبه جي إلى تركيا واختلاسه 30 مليون دولار، وتوضح حقيقة الادعاءات المتداولة بشأنه وملف الشركة السورية للبترول",
+          "link": "https://www.syria.tv/%D9%85%D8%A7-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D9%81%D8%B1%D8%A7%D8%B1-%D9%86%D8%A7%D8%A6%D8%A8-%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D8%A5%D9%84%D9%89-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D8%B3%D9%87-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%9F",
+          "publishedAt": "2026-12-28T07:35:53.000Z",
+          "files": [
+            "turkey"
+          ],
+          "seenBefore": true,
+          "us": false
+        }
+      ]
+    },
+    {
       "id": "lebanon",
       "label": "المسار اللبناني الموازي",
       "verification": "مصدر واحد",
@@ -311,7 +344,7 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-28 10:20",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-28 20:55",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
