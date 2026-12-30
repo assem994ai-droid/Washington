@@ -1,36 +1,154 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-30T06:52:21.613Z",
+    "generatedAt": "2026-12-30T14:50:50.899Z",
     "windowHours": 24,
-    "from": "2026-12-29T06:52:21.613Z",
-    "to": "2026-12-30T06:52:21.613Z"
+    "from": "2026-12-29T14:50:50.899Z",
+    "to": "2026-12-30T14:50:50.899Z"
   },
   "counts": {
-    "total": 25,
+    "total": 29,
     "byCircle": {
-      "الإعلام السوري المستقل": 13,
+      "الملف التركي": 1,
+      "الإعلام المتخصص": 2,
       "المصادر الرسمية السورية": 2,
-      "الملف الإسرائيلي والتركي": 7,
-      "الإعلام المتخصص": 1,
-      "الملف الإسرائيلي": 2
+      "الإعلام السوري المستقل": 18,
+      "الملف الإسرائيلي والتركي": 6
     },
     "bySource": {
-      "تلفزيون سوريا": 9,
-      "سانا — قسم السياسة": 2,
-      "Jerusalem Post — الشرق الأوسط": 7,
-      "North Press Agency (English)": 4,
+      "Turkish Minute": 1,
       "Al-Monitor": 1,
-      "Ynet News (English)": 2
+      "سانا — قسم السياسة": 2,
+      "North Press Agency (English)": 6,
+      "تلفزيون سوريا": 12,
+      "Jerusalem Post — الشرق الأوسط": 6,
+      "The National": 1
     }
   },
   "errors": [],
   "items": [
     {
+      "source": "Turkish Minute",
+      "sourceId": "turkishminute",
+      "circle": "الملف التركي",
+      "title": "US ambassador calls for agreement on any Turkish military presence near Israel’s border with Syria",
+      "excerpt": "US Ambassador to Turkey Tom Barrack on Tuesday called for an agreement on any Turkish military presence in Syria near the Israeli border to prevent an accidental clash between Turkish and Israeli forces. Washington wants to ensure that “the",
+      "link": "https://turkishminute.com/2026/12/30/us-ambassador-calls-for-agreement-on-any-turkish-military-presence-near-israels-border-with-syria/",
+      "publishedAt": "2026-12-30T13:32:53.000Z"
+    },
+    {
+      "source": "Al-Monitor",
+      "sourceId": "al-monitor",
+      "circle": "الإعلام المتخصص",
+      "title": "Massive reconstruction project draws anger in Damascus",
+      "excerpt": "<p>On a scale model of a massive reconstruction project for his neighbourhood in the suburbs of the Syrian capital, an area destroyed during the country's civil war, Mohammad Yasser Halbouni cannot find his home.</p> <p>\"I found a large tow",
+      "link": "https://www.al-monitor.com/originals/2026/12/massive-reconstruction-project-draws-anger-damascus",
+      "publishedAt": "2026-12-30T13:30:26.000Z"
+    },
+    {
+      "source": "سانا — قسم السياسة",
+      "sourceId": "sana-ar",
+      "circle": "المصادر الرسمية السورية",
+      "title": "مباحثات سوريّة صومالية بدمشق لتطوير التعاون الثنائي وتعزيز التنسيق",
+      "excerpt": "التقى مدير إدارة التعاون الدولي في وزارة الداخلية العميد ‏عبد الرحيم جبارة وفداً من السفارة الصومالية بدمشق برئاسة ‏السفير أبيب موسى فارح.",
+      "link": "https://sana.sy/syria-and-the-world/2678807/",
+      "publishedAt": "2026-12-30T12:45:52.000Z"
+    },
+    {
+      "source": "North Press Agency (English)",
+      "sourceId": "npasyria-en",
+      "circle": "الإعلام السوري المستقل",
+      "title": "Eisenkot denies reports of willingness to partially withdraw from Syria",
+      "excerpt": "DAMASCUS, Syria (North Press) – The office of Israeli Prime Minister Gadi Eisenkot on Wednesday described foreign media reports about security arrangements along the border with Syria as “false and baseless.” In a statement, the office said",
+      "link": "https://npasyria.com/en/145022/",
+      "publishedAt": "2026-12-30T12:13:54.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "من السياسة إلى الرياضة.. 8 خرائط تفاعلية ترصد حصاد سوريا عام 2026",
+      "excerpt": "نرصد في حصاد سوريا 2026 أبرز التحولات السياسية والاقتصادية والاجتماعية، وملفات العدالة والمفقودين والسويداء والاعتداءات الإسرائيلية، وصولاً إلى إنجازات الرياضة.",
+      "link": "https://www.syria.tv/%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-8-%D8%AE%D8%B1%D8%A7%D8%A6%D8%B7-%D8%AA%D9%81%D8%A7%D8%B9%D9%84%D9%8A%D8%A9-%D8%AA%D8%B1%D8%B5%D8%AF-%D8%AD%D8%B5%D8%A7%D8%AF-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%B9%D8%A7%D9%85-2026",
+      "publishedAt": "2026-12-30T11:46:14.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "عقوبات مالية تطول أندية الدوري السوري الممتاز.. ما التفاصيل؟",
+      "excerpt": "فرضت لجنة الانضباط والأخلاق في الاتحاد العربي السوري لكرة القدم غرامات مالية وعقوبات انضباطية بحق عدد من الأندية واللاعبين، على خلفية مخالفات شهدتها مباريات..",
+      "link": "https://www.syria.tv/%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B7%D9%88%D9%84-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2-%D9%85%D8%A7-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D8%9F",
+      "publishedAt": "2026-12-30T11:10:37.000Z"
+    },
+    {
+      "source": "Jerusalem Post — الشرق الأوسط",
+      "sourceId": "jpost-me",
+      "circle": "الملف الإسرائيلي والتركي",
+      "title": "Post-Assad Syria weakened Hezbollah offer Israel historic opportunity - analysis",
+      "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3000,w_4500/752974' alt='View of the snow-covered Mount Hermon from the Galilee mountains in northern Israel, December 20, 2026. (p",
+      "link": "https://www.jpost.com/middle-east/article-919795",
+      "publishedAt": "2026-12-30T10:26:42.000Z"
+    },
+    {
+      "source": "North Press Agency (English)",
+      "sourceId": "npasyria-en",
+      "circle": "الإعلام السوري المستقل",
+      "title": "Turkey says Russian S-400 air defense systems have left country",
+      "excerpt": "DAMASCUS, Syria (North Press) – Turkey’s Defense Ministry on Wednesday announced that the Russian-made S-400 air defense system had left the country, days after saying it had begun procedures to relinquish the system. The ministry said in a",
+      "link": "https://npasyria.com/en/145007/",
+      "publishedAt": "2026-12-30T09:49:28.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "وزير الزراعة في القنيطرة.. ثاني زيارة وزارية للمحافظة خلال يومين",
+      "excerpt": "زار وزير الزراعة السوري، باسل حافظ سويدان، اليوم الأربعاء، محافظة القنيطرة، لبحث واقع القطاع الزراعي وأبرز التحديات التي تواجهه..",
+      "link": "https://www.syria.tv/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%88%D8%B2%D8%A7%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-%D9%8A%D9%88%D9%85%D9%8A%D9%86",
+      "publishedAt": "2026-12-30T09:19:08.000Z"
+    },
+    {
+      "source": "The National",
+      "sourceId": "the-national",
+      "circle": "الإعلام المتخصص",
+      "title": "Omani co-pilot accused of flydubai hijacking to stand trial on terrorism charges",
+      "excerpt": "The Omani co-pilot accused of hijacking flydubai Flight 1073 has been referred to criminal trial after investigators uncovered a premeditated terrorist plot.The UAE's Attorney General, Dr Hamad Al Shamsi, ordered the trial after the Public ",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/30/omani-co-pilot-accused-of-flydubai-hijacking-to-stand-trial-on-terrorism-charges/",
+      "publishedAt": "2026-12-30T09:07:22.000Z"
+    },
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "circle": "الإعلام السوري المستقل",
+      "title": "انتهاكات مستمرة.. الاحتلال الإسرائيلي يتوغل في قرية تل كروم بريف القنيطرة",
+      "excerpt": "توغلت قوات الاحتلال الإسرائيلي بـ 15 آلية عسكرية في قرية تل كروم بريف القنيطرة الأوسط، وسط استمرار الانتهاكات في الجنوب السوري",
+      "link": "https://www.syria.tv/%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D9%82%D8%B1%D9%8A%D8%A9-%D8%AA%D9%84-%D9%83%D8%B1%D9%88%D9%85-%D8%A8%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9",
+      "publishedAt": "2026-12-30T09:01:57.000Z"
+    },
+    {
+      "source": "North Press Agency (English)",
+      "sourceId": "npasyria-en",
+      "circle": "الإعلام السوري المستقل",
+      "title": "U.S. seeks more constructive dialogue between Syria, Israel – Tom Barrack",
+      "excerpt": "DAMASCUS, Syria (North Press) – U.S. Special Envoy for Syria Tom Barrack on Tuesday said Washington hoped to resume a “more constructive dialogue” between Damascus and Israel’s new government headed by Prime Minister Gadi Eisenkot. In writt",
+      "link": "https://npasyria.com/en/145001/",
+      "publishedAt": "2026-12-30T07:49:26.000Z"
+    },
+    {
+      "source": "North Press Agency (English)",
+      "sourceId": "npasyria-en",
+      "circle": "الإعلام السوري المستقل",
+      "title": "Israel considers partial withdrawal from Syria for security deal – U.S. sources",
+      "excerpt": "DAMASCUS, Syria (North Press) – Israeli Prime Minister Gadi Eisenkot has expressed willingness to discuss a partial withdrawal from some positions seized by Israeli forces in Syria following the fall of Bashar al-Assad’s regime, in exchange",
+      "link": "https://npasyria.com/en/144998/",
+      "publishedAt": "2026-12-30T07:03:15.000Z"
+    },
+    {
       "source": "تلفزيون سوريا",
       "sourceId": "syriatv-ar",
       "circle": "الإعلام السوري المستقل",
       "title": "توم باراك: نأمل في استئناف \"حوار بناء أكثر\" بين سوريا وإسرائيل",
-      "excerpt": "قال المبعوث الأميركي إلى سوريا، توم باراك، إن الولايات المتحدة تأمل في استئناف \"حوار بنّاء أكثر\" بين دمشق والحكومة الإسرائيلية الجديدة برئاسة غادي آيزنكوت، مشير",
+      "excerpt": "قال المبعوث الأميركي إلى سوريا، توم باراك، إن الولايات المتحدة تأمل في استئناف \"حوار بنّاء أكثر\" بين دمشق والحكومة الإسرائيلية الجديدة برئاسة غادي آيزنكوت،",
       "link": "https://www.syria.tv/%D8%AA%D9%88%D9%85-%D8%A8%D8%A7%D8%B1%D8%A7%D9%83-%D9%86%D8%A3%D9%85%D9%84-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%AD%D9%88%D8%A7%D8%B1-%D8%A8%D9%86%D8%A7%D8%A1-%D8%A3%D9%83%D8%AB%D8%B1-%D8%A8%D9%8A%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
       "publishedAt": "2026-12-30T05:19:51.000Z"
     },
@@ -143,15 +261,6 @@
       "publishedAt": "2026-12-29T17:07:47.000Z"
     },
     {
-      "source": "Al-Monitor",
-      "sourceId": "al-monitor",
-      "circle": "الإعلام المتخصص",
-      "title": "From oil to telecoms, JPMorgan helps Syria reconnect with global finance",
-      "excerpt": "The US banking giant has reportedly facilitated a $747 million payment from Kuwaiti telecoms company Zain to the Syrian government.",
-      "link": "https://www.al-monitor.com/originals/2026/12/oil-telecoms-jpmorgan-helps-syria-reconnect-global-finance",
-      "publishedAt": "2026-12-29T16:23:56.000Z"
-    },
-    {
       "source": "تلفزيون سوريا",
       "sourceId": "syriatv-ar",
       "circle": "الإعلام السوري المستقل",
@@ -177,78 +286,6 @@
       "excerpt": "الشبكة السورية لحقوق الإنسان تدين قصف محطة مياه الأصبح، وتطالب بالتحقيق ومحاسبة المسؤولين وضمان حماية المنشآت المدنية.",
       "link": "https://www.syria.tv/%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%85%D8%AD%D8%B7%D8%A9-%D9%85%D9%8A%D8%A7%D9%87-%D8%A8%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%88%D8%AA%D8%AF%D8%B9%D9%88-%D9%84%D9%84%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D9%88%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9",
       "publishedAt": "2026-12-29T15:28:52.000Z"
-    },
-    {
-      "source": "سانا — قسم السياسة",
-      "sourceId": "sana-ar",
-      "circle": "المصادر الرسمية السورية",
-      "title": "الشبكة السورية لحقوق الإنسان تدين قصف إسرائيل محطة مياه الأصبح ‏وتطالب بالتحقيق",
-      "excerpt": "أدانت الشبكة السورية لحقوق الإنسان القصف المدفعي الذي نفّذته قوات ‏الاحتلال الإسرائيلي واستهدف محطة ضخ مياه الأصبح في ريف القنيطرة ‏الجنوبي، وأدى إلى خروجها مؤقتاً من الخدمة وإلحاق أضرار بمنشآتها ‏وتجهيزاتها الكهربائية. ‏",
-      "link": "https://sana.sy/locals/2678044/",
-      "publishedAt": "2026-12-29T13:13:28.000Z"
-    },
-    {
-      "source": "Jerusalem Post — الشرق الأوسط",
-      "sourceId": "jpost-me",
-      "circle": "الملف الإسرائيلي والتركي",
-      "title": "Syria is far from joining the Abraham Accords but eyes a security deal with Israel - analysis",
-      "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4480,w_6720/752846' alt='Fireworks burst behind a large Syrian flag flying on a flagpole at night in Idlib, Syria, on December 8, 2",
-      "link": "https://www.jpost.com/middle-east/article-919684",
-      "publishedAt": "2026-12-29T12:43:13.000Z"
-    },
-    {
-      "source": "تلفزيون سوريا",
-      "sourceId": "syriatv-ar",
-      "circle": "الإعلام السوري المستقل",
-      "title": "الاحتلال الإسرائيلي يتوغل غربي درعا ويعتدي بالضرب على أحد المدنيين",
-      "excerpt": "أفاد مراسل تلفزيون سوريا بتوغل قوات الاحتلال الإسرائيلي، فجر الثلاثاء، في قرية جملة بريف درعا الغربي، حيث داهمت منزلاً وفتشته واعتدت بالضرب على أحد السكان.",
-      "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%AF%D8%B1%D8%B9%D8%A7-%D9%88%D9%8A%D8%B9%D8%AA%D8%AF%D9%8A-%D8%A8%D8%A7%D9%84%D8%B6%D8%B1%D8%A8-%D8%B9%D9%84%D9%89-%D8%A3%D8%AD%D8%AF-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86",
-      "publishedAt": "2026-12-29T11:13:59.000Z"
-    },
-    {
-      "source": "North Press Agency (English)",
-      "sourceId": "npasyria-en",
-      "circle": "الإعلام السوري المستقل",
-      "title": "Israeli forces assault resident during raid in Syria&#8217;s Daraa",
-      "excerpt": "DARAA, Syria (North Press) – Israeli forces on Tuesday assaulted a resident in the western countryside of Daraa, southern Syria, during a military incursion involving nine vehicles. Local sources told North Press that Israeli forces deploye",
-      "link": "https://npasyria.com/en/144989/",
-      "publishedAt": "2026-12-29T09:58:21.000Z"
-    },
-    {
-      "source": "North Press Agency (English)",
-      "sourceId": "npasyria-en",
-      "circle": "الإعلام السوري المستقل",
-      "title": "Hezbollah recruited Syrian chemical weapons experts after Assad&#8217;s fall &#8211; NYT",
-      "excerpt": "QAMISHLI, Syria (North Press) – Hezbollah took advantage of the collapse of Bashar al-Assad&#8217;s regime in December 2024 to obtain weapons and recruit former Syrian security personnel and chemical weapons experts, The New York Times repo",
-      "link": "https://npasyria.com/en/144986/",
-      "publishedAt": "2026-12-29T09:12:13.000Z"
-    },
-    {
-      "source": "Ynet News (English)",
-      "sourceId": "ynet-en",
-      "circle": "الملف الإسرائيلي",
-      "title": "Naftali Bennett seeks to declare Qatar an enemy state, challenging Eisenkot's coalition",
-      "excerpt": "Former prime minister introduces legislation previously championed by Foreign Minister Yair Lapid before their political split; Bennett accuses Qatar of funding Hamas and orchestrating a global antisemitic propaganda campaign against Israel",
-      "link": "https://www.ynetnews.com/article/sktzp1wfxl",
-      "publishedAt": "2026-12-29T07:56:15.000Z"
-    },
-    {
-      "source": "Ynet News (English)",
-      "sourceId": "ynet-en",
-      "circle": "الملف الإسرائيلي",
-      "title": "Hezbollah recruited Assad's chemical weapons experts and built a covert network in Syria, report says",
-      "excerpt": "New York Times investigation reveals how Hezbollah exploited the collapse of Assad's regime to loot military bases, recruit hundreds of former Syrian security personnel and rebuild Iranian arms smuggling networks, gradually restoring its mi",
-      "link": "https://www.ynetnews.com/article/bjhrq1wgxx",
-      "publishedAt": "2026-12-29T07:45:52.000Z"
-    },
-    {
-      "source": "Jerusalem Post — الشرق الأوسط",
-      "sourceId": "jpost-me",
-      "circle": "الملف الإسرائيلي والتركي",
-      "title": "Hezbollah rebuilt arsenal with Assad-era weapons, recruited former Syrian soldiers - report",
-      "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/706943' alt='Hezbollah terrorists march in the funeral of senior terrorist Haytham Ali Tabatabai, others killed in IDF ai",
-      "link": "https://www.jpost.com/middle-east/article-919652",
-      "publishedAt": "2026-12-29T07:44:00.000Z"
     }
   ]
 }
