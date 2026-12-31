@@ -1,60 +1,93 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-31T16:42:41.116Z",
+    "generatedAt": "2026-12-31T22:16:52.923Z",
     "windowHours": 24,
-    "from": "2026-12-30T16:42:41.116Z",
-    "to": "2026-12-31T16:42:41.116Z"
+    "from": "2026-12-30T22:16:52.923Z",
+    "to": "2026-12-31T22:16:52.923Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
-    "items": 22,
-    "files": 5,
-    "withNew": 2,
-    "stale": 3,
-    "contested": 2,
-    "echoed": 2,
-    "americanItems": 1,
-    "archiveCycles": 1523
+    "items": 16,
+    "files": 3,
+    "withNew": 3,
+    "stale": 0,
+    "contested": 1,
+    "echoed": 0,
+    "americanItems": 2,
+    "archiveCycles": 1524
   },
   "emptyCircles": [
     "الكونغرس",
     "الإدارة التنفيذية الأمريكية",
     "الكونغرس والتوازن السياسي الأمريكي",
     "مراكز الفكر",
-    "الملف الإسرائيلي والتركي",
     "الإعلام الدولي",
     "التقارير الرسمية الدورية",
     "الملف التركي",
     "الملف الإسرائيلي"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "تلفزيون سوريا",
+      "sourceId": "syriatv-ar",
+      "message": "fetch failed"
+    }
+  ],
   "files": [
     {
       "id": "israel",
       "label": "الملف الإسرائيلي",
       "verification": "متنازع عليه — يحتاج تحققاً",
       "contested": true,
-      "independentSources": 5,
+      "independentSources": 4,
       "sources": [
+        "Jerusalem Post — الشرق الأوسط",
         "سانا — قسم السياسة",
         "North Press Agency (English)",
-        "The National",
-        "تلفزيون سوريا",
-        "Middle East Eye"
+        "The National"
       ],
       "circles": [
+        "الملف الإسرائيلي والتركي",
         "المصادر الرسمية السورية",
         "الإعلام السوري المستقل",
         "الإعلام المتخصص"
       ],
-      "history": "تطوّر جديد — 6 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 6,
+      "newItems": 2,
       "stale": false,
-      "echoed": true,
+      "echoed": false,
       "usItems": 0,
-      "score": 62,
+      "score": 39,
       "items": [
+        {
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Syrian president uses Nepalese channel to tell Israel he wants security negotiations resumed",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/641213' alt=' Leader of new Syrian administration, Ahmed al Sharaa and Turkish Foreign Minister Hakan Fidan (not seen) wa",
+          "link": "https://www.jpost.com/middle-east/article-920012",
+          "publishedAt": "2026-12-31T20:33:47.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "رابطة العالم الإسلامي تدين الاعتداءات الإسرائيلية في ريفي درعا ‏والقنيطرة",
+          "excerpt": "أدانت رابطة العالم الإسلامي بشدة، اليوم الخميس، الاعتداءات الإسرائيلية ‏في ريفي درعا والقنيطرة، مؤكدة أنها تستهدف أمن سوريا واستقرارها، ‏ومجددة موقفها الداعم لسيادة البلاد ووحدة أراضيها وسلامة شعبها.‏",
+          "link": "https://sana.sy/politics/2679990/",
+          "publishedAt": "2026-12-31T19:14:06.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "سانا — قسم السياسة",
           "sourceId": "sana-ar",
@@ -66,7 +99,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -80,7 +113,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -94,7 +127,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -108,7 +141,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -122,7 +155,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -136,7 +169,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -182,21 +215,6 @@
           "us": false
         },
         {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الخارجية السورية تدين اعتداءات الاحتلال الإسرائيلي في ريفي درعا والقنيطرة",
-          "excerpt": "دانت وزارة الخارجية والمغتربين السورية، الأربعاء، بأشد العبارات الاعتداءات الإسرائيلية التي استهدفت مناطق في ريفي درعا والقنيطرة جنوبي البلاد، مؤكدة أنها تشكل ا",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81%D9%8A-%D8%AF%D8%B1%D8%B9%D8%A7-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9",
-          "publishedAt": "2026-12-30T23:14:45.000Z",
-          "files": [
-            "israel",
-            "diplomacy"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
           "source": "سانا — قسم السياسة",
           "sourceId": "sana-ar",
           "circle": "المصادر الرسمية السورية",
@@ -209,114 +227,88 @@
           ],
           "seenBefore": true,
           "us": false
-        },
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "label": "بنود خارج الملفات المعرّفة",
+      "verification": "مصدران مستقلان فأكثر",
+      "contested": false,
+      "independentSources": 2,
+      "sources": [
+        "Jerusalem Post — الشرق الأوسط",
+        "North Press Agency (English)"
+      ],
+      "circles": [
+        "الملف الإسرائيلي والتركي",
+        "الإعلام السوري المستقل"
+      ],
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
+      "isFollowUp": true,
+      "newItems": 1,
+      "stale": false,
+      "echoed": false,
+      "usItems": 2,
+      "score": 18,
+      "items": [
         {
-          "source": "Middle East Eye",
-          "sourceId": "mee",
-          "circle": "الإعلام المتخصص",
-          "title": "Syria receives bodies of six men killed by Israel near Golan Heights",
-          "excerpt": "<article data-history-node-id=\"452959\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/syria-receives-bodies-six-men-killed-israel-near-golan-heights\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.midd",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/syria-receives-bodies-six-men-killed-israel-near-golan-heights",
-          "publishedAt": "2026-12-30T22:38:49.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "إصابة مدني غربي درعا.. الاحتلال يتوغل ويقصف ويستهدف المنازل بالمروحيات",
-          "excerpt": "مروحيات الاحتلال تستهدف منازل المدنيين وتصيب شاباً غربي درعا",
-          "link": "https://www.syria.tv/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%85%D8%AF%D9%86%D9%8A-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%AF%D8%B1%D8%B9%D8%A7-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%AA%D9%88%D8%BA%D9%84-%D9%88%D9%8A%D9%82%D8%B5%D9%81-%D9%88%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D8%A8%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%AD%D9%8A%D8%A7%D8%AA",
-          "publishedAt": "2026-12-30T20:20:53.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Israel strikes bus carrying weapons shipment from Syria in Lebanon",
-          "excerpt": "QAMISHLI, Syria (North Press) – The Israeli military said on Wednesday that its air force struck a bus in northern Lebanon carrying weapons from Syria intended for Hezbollah, in a rare attack in the country&#8217;s northern region. The Isra",
-          "link": "https://npasyria.com/en/145040/",
-          "publishedAt": "2026-12-30T18:57:58.000Z",
-          "files": [
-            "israel",
-            "lebanon"
-          ],
-          "seenBefore": true,
-          "us": false
+          "source": "Jerusalem Post — الشرق الأوسط",
+          "sourceId": "jpost-me",
+          "circle": "الملف الإسرائيلي والتركي",
+          "title": "Qatari emir, Trump discuss efforts to prevent widening of regional conflict, statement says",
+          "excerpt": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/725875' alt='US President Donald Trump attends a bilateral meeting with the Emir of Qatar, Sheikh Tamim bin Hamad Al Than",
+          "link": "https://www.jpost.com/middle-east/article-920014",
+          "publishedAt": "2026-12-31T20:46:46.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
         },
         {
           "source": "North Press Agency (English)",
           "sourceId": "npasyria-en",
           "circle": "الإعلام السوري المستقل",
-          "title": "Israel returns bodies of 6 men killed near Syria border",
-          "excerpt": "QAMISHLI, Syria (North Press) – Israel returned to Syria on Wednesday the bodies of six men killed during a confrontation near the Israeli-occupied Golan Heights earlier this month, according to Israeli media reports. The six men were kille",
-          "link": "https://npasyria.com/en/145037/",
-          "publishedAt": "2026-12-30T18:36:57.000Z",
-          "files": [
-            "israel"
-          ],
+          "title": "Trump considers renewed military action against Iran",
+          "excerpt": "QAMISHLI, Syria (North Press) – &#160;U.S. President Donald Trump is considering new military strikes against Iran, several U.S. media outlets reported on Wednesday, amid stalled negotiations and rising tensions in the region. The New York ",
+          "link": "https://npasyria.com/en/145052/",
+          "publishedAt": "2026-12-31T07:11:28.000Z",
+          "files": [],
           "seenBefore": true,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "قوات الاحتلال الإسرائيلي تنصب حاجزا في القنيطرة وتطلق النار غربي درعا",
-          "excerpt": "أقامت قوات الاحتلال الإسرائيلي حاجزا عسكريا مؤقتا على دوار قرية رويحينة في ريف القنيطرة الأوسط، مستخدمة خمس آليات عسكرية، وفق ما أفاد به مراسل تلفزيون سوريا.",
-          "link": "https://www.syria.tv/%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%AA%D9%86%D8%B5%D8%A8-%D8%AD%D8%A7%D8%AC%D8%B2%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%88%D8%AA%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%AF%D8%B1%D8%B9%D8%A7",
-          "publishedAt": "2026-12-30T18:10:12.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
+          "us": true
         }
       ]
     },
     {
       "id": "turkey",
       "label": "الملف التركي",
-      "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
+      "verification": "مصدر واحد",
       "contested": false,
-      "independentSources": 2,
+      "independentSources": 1,
       "sources": [
-        "تلفزيون سوريا",
         "سانا — قسم السياسة"
       ],
       "circles": [
-        "الإعلام السوري المستقل",
         "المصادر الرسمية السورية"
       ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 2,
+      "newItems": 1,
       "stale": false,
-      "echoed": true,
+      "echoed": false,
       "usItems": 0,
-      "score": 20,
+      "score": 13,
       "items": [
         {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "الخارجية السورية تعزّي تركيا بضحايا حادث انقلاب حافلة أودى بحياة 23 شخصا",
-          "excerpt": "أعربت وزارة الخارجية والمغتربين السورية، اليوم الخميس، عن تعازيها للجمهورية التركية بضحايا حادث انقلاب حافلة سياحية في ولاية أرضروم شرقي البلاد..",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B2%D9%91%D9%8A-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%A8%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7-%D8%AD%D8%A7%D8%AF%D8%AB-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D8%AD%D8%A7%D9%81%D9%84%D8%A9-%D8%A3%D9%88%D8%AF%D9%89-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-23-%D8%B4%D8%AE%D8%B5%D8%A7",
-          "publishedAt": "2026-12-31T10:44:31.000Z",
+          "source": "سانا — قسم السياسة",
+          "sourceId": "sana-ar",
+          "circle": "المصادر الرسمية السورية",
+          "title": "تركيا تدين الاعتداءات الإسرائيلية في سوريا وتطالب بانسحاب فوري للاحتلال",
+          "excerpt": "أدانت وزارة الخارجية التركية اليوم الخميس الاعتداءات الإسرائيلية في ريفي درعا والقنيطرة، مؤكدة أنها تشكل انتهاكاً صارخاً للقانون الدولي وتهدد وحدة الأراضي السورية.",
+          "link": "https://sana.sy/politics/2679880/",
+          "publishedAt": "2026-12-31T17:37:39.000Z",
           "files": [
             "turkey",
-            "economy",
-            "diplomacy"
+            "israel"
           ],
           "seenBefore": false,
           "us": false
@@ -332,125 +324,6 @@
           "files": [
             "turkey",
             "economy"
-          ],
-          "seenBefore": false,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "other",
-      "label": "بنود خارج الملفات المعرّفة",
-      "verification": "مصدران مستقلان فأكثر",
-      "contested": false,
-      "independentSources": 2,
-      "sources": [
-        "North Press Agency (English)",
-        "تلفزيون سوريا"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل"
-      ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-31 08:33",
-      "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
-      "echoed": false,
-      "usItems": 1,
-      "score": 6,
-      "items": [
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Trump considers renewed military action against Iran",
-          "excerpt": "QAMISHLI, Syria (North Press) – &#160;U.S. President Donald Trump is considering new military strikes against Iran, several U.S. media outlets reported on Wednesday, amid stalled negotiations and rising tensions in the region. The New York ",
-          "link": "https://npasyria.com/en/145052/",
-          "publishedAt": "2026-12-31T07:11:28.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": true
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "خيارات آيزنكوت الصعبة في سوريا",
-          "excerpt": "ورث رئيس الحكومة الإسرائيلي الجديد غادي آيزنكوت تركة ثقيلة عن سلفه بنيامين نتنياهو الذي ترك خلفه عمليات مفتوحة في غزة وجنوب لبنان، وانتشار داخل الأراضي السورية.",
-          "link": "https://www.syria.tv/%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A7%D9%84%D8%B5%D8%B9%D8%A8%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-31T03:19:37.000Z",
-          "files": [],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "sdf",
-      "label": "ملف اندماج قسد",
-      "verification": "مصدر واحد",
-      "contested": false,
-      "independentSources": 1,
-      "sources": [
-        "North Press Agency (English)"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل"
-      ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-31 08:33",
-      "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
-      "echoed": false,
-      "usItems": 0,
-      "score": 3,
-      "items": [
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Mazloum Abdi offers condolences to Kurdish politician Ahmet Turk",
-          "excerpt": "QAMISHLI, Syria (North Press) – Syrian presidential adviser Mazloum Abdi on Wednesday offered condolences by phone to veteran Kurdish politician Ahmet Turk following the death of his daughter, Mezgin Turk. Mezgin, 46, died after battling ca",
-          "link": "https://npasyria.com/en/145043/",
-          "publishedAt": "2026-12-30T20:18:14.000Z",
-          "files": [
-            "sdf"
-          ],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
-      "id": "lebanon",
-      "label": "المسار اللبناني الموازي",
-      "verification": "متنازع عليه — يحتاج تحققاً",
-      "contested": true,
-      "independentSources": 1,
-      "sources": [
-        "تلفزيون سوريا"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل"
-      ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-31 08:33",
-      "isFollowUp": true,
-      "newItems": 0,
-      "stale": true,
-      "echoed": false,
-      "usItems": 0,
-      "score": 2,
-      "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "تأكيدا لما نشره تلفزيون سوريا.. الجيش اللبناني: حافلة طرابلس مدنية ولا سلاح فيها",
-          "excerpt": "خلافا لمزاعم الاحتلال الإسرائيلي، أعلن الجيش اللبناني التفاصيل الأولية بشأن الحافلة التي استهدفها الاحتلال في طرابلس بلبنان",
-          "link": "https://www.syria.tv/%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%D8%A7-%D9%84%D9%85%D8%A7-%D9%86%D8%B4%D8%B1%D9%87-%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%AD%D8%A7%D9%81%D9%84%D8%A9-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D9%85%D8%AF%D9%86%D9%8A%D8%A9-%D9%88%D9%84%D8%A7-%D8%B3%D9%84%D8%A7%D8%AD-%D9%81%D9%8A%D9%87%D8%A7",
-          "publishedAt": "2026-12-30T19:57:58.000Z",
-          "files": [
-            "lebanon"
           ],
           "seenBefore": true,
           "us": false
