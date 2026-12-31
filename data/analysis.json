@@ -1,20 +1,20 @@
 {
   "cycle": {
-    "generatedAt": "2026-12-31T01:36:05.329Z",
+    "generatedAt": "2026-12-31T08:33:44.147Z",
     "windowHours": 24,
-    "from": "2026-12-30T01:36:05.329Z",
-    "to": "2026-12-31T01:36:05.329Z"
+    "from": "2026-12-30T08:33:44.147Z",
+    "to": "2026-12-31T08:33:44.147Z"
   },
   "generatedBy": "analyze.mjs (قواعد فقط — بلا ذكاء اصطناعي)",
   "totals": {
     "items": 31,
     "files": 7,
-    "withNew": 3,
-    "stale": 4,
-    "contested": 2,
+    "withNew": 2,
+    "stale": 5,
+    "contested": 3,
     "echoed": 1,
-    "americanItems": 4,
-    "archiveCycles": 1521
+    "americanItems": 3,
+    "archiveCycles": 1522
   },
   "emptyCircles": [
     "الكونغرس",
@@ -30,45 +30,70 @@
     {
       "id": "israel",
       "label": "الملف الإسرائيلي",
-      "verification": "مصدران بصياغة متطابقة — قد يعودان لأصل واحد",
-      "contested": false,
-      "independentSources": 8,
+      "verification": "متنازع عليه — يحتاج تحققاً",
+      "contested": true,
+      "independentSources": 7,
       "sources": [
-        "Al Jazeera English",
+        "North Press Agency (English)",
+        "The National",
         "تلفزيون سوريا",
         "سانا — قسم السياسة",
         "Middle East Eye",
-        "North Press Agency (English)",
         "Al-Monitor",
-        "The National",
         "Jerusalem Post — الشرق الأوسط"
       ],
       "circles": [
-        "الإعلام الدولي",
         "الإعلام السوري المستقل",
-        "المصادر الرسمية السورية",
         "الإعلام المتخصص",
+        "المصادر الرسمية السورية",
         "الملف الإسرائيلي والتركي"
       ],
-      "history": "تطوّر جديد — 8 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 3 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 8,
+      "newItems": 3,
       "stale": false,
       "echoed": true,
-      "usItems": 3,
-      "score": 89,
+      "usItems": 0,
+      "score": 58,
       "items": [
         {
-          "source": "Al Jazeera English",
-          "sourceId": "aljazeera-en",
-          "circle": "الإعلام الدولي",
-          "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-          "excerpt": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-          "publishedAt": "2026-12-31T00:45:45.000Z",
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Syria condemns Israeli attacks on Daraa, Quneitra, urges UN to take action",
+          "excerpt": "DAMASCUS, Syria (North Press) – &#160;Syrian Ministry of Foreign Affairs and Expatriates on Thursday condemned attacks by Israeli forces in the countryside of Daraa and Quneitra in southern Syria. In a statement, the ministry said the attac",
+          "link": "https://npasyria.com/en/145049/",
+          "publishedAt": "2026-12-31T06:49:35.000Z",
           "files": [
-            "israel",
-            "lebanon"
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Israeli forces injure civilian, abduct 2 during raid in Syria&#8217;s Daraa",
+          "excerpt": "DAMASCUS, Syria (North Press) – &#160;One person was injured in Israeli shelling targeting the outskirts of Abidin village in western Daraa, southern Syria, coinciding with an Israeli incursion into the village. Al-Ikhbariya Syria TV report",
+          "link": "https://npasyria.com/en/145046/",
+          "publishedAt": "2026-12-31T06:13:46.000Z",
+          "files": [
+            "israel"
+          ],
+          "seenBefore": false,
+          "us": false
+        },
+        {
+          "source": "The National",
+          "sourceId": "the-national",
+          "circle": "الإعلام المتخصص",
+          "title": "Israeli troops under fire in Syria as Eisenkot denies willingness to withdraw",
+          "excerpt": "The Israeli military on Thursday said its troops had come under fire in southern Syria, with no injuries reported.It said soldiers were conducting searches in occupied territories when the attack happened, Israeli military aircraft had been",
+          "link": "https://www.thenationalnews.com/news/mena/2026/12/31/israeli-troops-under-fire-in-syria-as-eisenkot-denies-willingness-to-withdraw/",
+          "publishedAt": "2026-12-31T04:36:53.000Z",
+          "files": [
+            "israel"
           ],
           "seenBefore": false,
           "us": false
@@ -85,7 +110,7 @@
             "israel",
             "diplomacy"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -99,7 +124,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -113,7 +138,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -127,7 +152,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -141,7 +166,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -184,7 +209,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -228,7 +253,7 @@
           "files": [
             "israel"
           ],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -289,62 +314,6 @@
           ],
           "seenBefore": true,
           "us": false
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "U.S. seeks more constructive dialogue between Syria, Israel – Tom Barrack",
-          "excerpt": "DAMASCUS, Syria (North Press) – U.S. Special Envoy for Syria Tom Barrack on Tuesday said Washington hoped to resume a “more constructive dialogue” between Damascus and Israel’s new government headed by Prime Minister Gadi Eisenkot. In writt",
-          "link": "https://npasyria.com/en/145001/",
-          "publishedAt": "2026-12-30T07:49:26.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": true
-        },
-        {
-          "source": "North Press Agency (English)",
-          "sourceId": "npasyria-en",
-          "circle": "الإعلام السوري المستقل",
-          "title": "Israel considers partial withdrawal from Syria for security deal – U.S. sources",
-          "excerpt": "DAMASCUS, Syria (North Press) – Israeli Prime Minister Gadi Eisenkot has expressed willingness to discuss a partial withdrawal from some positions seized by Israeli forces in Syria following the fall of Bashar al-Assad’s regime, in exchange",
-          "link": "https://npasyria.com/en/144998/",
-          "publishedAt": "2026-12-30T07:03:15.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": true
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "توم باراك: نأمل في استئناف \"حوار بناء أكثر\" بين سوريا وإسرائيل",
-          "excerpt": "قال المبعوث الأميركي إلى سوريا، توم باراك، إن الولايات المتحدة تأمل في استئناف \"حوار بنّاء أكثر\" بين دمشق والحكومة الإسرائيلية الجديدة برئاسة غادي آيزنكوت،",
-          "link": "https://www.syria.tv/%D8%AA%D9%88%D9%85-%D8%A8%D8%A7%D8%B1%D8%A7%D9%83-%D9%86%D8%A3%D9%85%D9%84-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%AD%D9%88%D8%A7%D8%B1-%D8%A8%D9%86%D8%A7%D8%A1-%D8%A3%D9%83%D8%AB%D8%B1-%D8%A8%D9%8A%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
-          "publishedAt": "2026-12-30T05:19:51.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": true
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "مياه الجنوب السوري.. ثروة مهددة بين الجفاف وأطماع الاحتلال الإسرائيلي",
-          "excerpt": "لم تعد أزمة المياه في الجنوب السوري تقتصر على تراجع معدلات الهطول المطري واستنزاف المياه الجوفية وتضرر البنية التحتية خلال سنوات الحرب",
-          "link": "https://www.syria.tv/%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D8%AB%D8%B1%D9%88%D8%A9-%D9%85%D9%87%D8%AF%D8%AF%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D9%81%D8%A7%D9%81-%D9%88%D8%A3%D8%B7%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
-          "publishedAt": "2026-12-30T03:38:32.000Z",
-          "files": [
-            "israel"
-          ],
-          "seenBefore": true,
-          "us": false
         }
       ]
     },
@@ -353,24 +322,62 @@
       "label": "بنود خارج الملفات المعرّفة",
       "verification": "متنازع عليه — يحتاج تحققاً",
       "contested": true,
-      "independentSources": 3,
+      "independentSources": 4,
       "sources": [
-        "تلفزيون سوريا",
         "North Press Agency (English)",
+        "Al Jazeera English",
+        "تلفزيون سوريا",
         "The National"
       ],
       "circles": [
         "الإعلام السوري المستقل",
+        "الإعلام الدولي",
         "الإعلام المتخصص"
       ],
-      "history": "تطوّر جديد — 2 بند جديد على ملف رُصد سابقاً",
+      "history": "تطوّر جديد — 3 بند جديد على ملف رُصد سابقاً",
       "isFollowUp": true,
-      "newItems": 2,
+      "newItems": 3,
       "stale": false,
       "echoed": false,
-      "usItems": 0,
-      "score": 25,
+      "usItems": 2,
+      "score": 41,
       "items": [
+        {
+          "source": "North Press Agency (English)",
+          "sourceId": "npasyria-en",
+          "circle": "الإعلام السوري المستقل",
+          "title": "Trump considers renewed military action against Iran",
+          "excerpt": "QAMISHLI, Syria (North Press) – &#160;U.S. President Donald Trump is considering new military strikes against Iran, several U.S. media outlets reported on Wednesday, amid stalled negotiations and rising tensions in the region. The New York ",
+          "link": "https://npasyria.com/en/145052/",
+          "publishedAt": "2026-12-31T07:11:28.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "Al Jazeera English",
+          "sourceId": "aljazeera-en",
+          "circle": "الإعلام الدولي",
+          "title": "Shamans in Peru urge peace, warn of natural disasters in 2027",
+          "excerpt": "A group of Shamans in Peru called for peace particularly between the United States and Cuba.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
+          "publishedAt": "2026-12-31T07:07:48.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": true
+        },
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "خيارات آيزنكوت الصعبة في سوريا",
+          "excerpt": "ورث رئيس الحكومة الإسرائيلي الجديد غادي آيزنكوت تركة ثقيلة عن سلفه بنيامين نتنياهو الذي ترك خلفه عمليات مفتوحة في غزة وجنوب لبنان، وانتشار داخل الأراضي السورية.",
+          "link": "https://www.syria.tv/%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A7%D9%84%D8%B5%D8%B9%D8%A8%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+          "publishedAt": "2026-12-31T03:19:37.000Z",
+          "files": [],
+          "seenBefore": false,
+          "us": false
+        },
         {
           "source": "تلفزيون سوريا",
           "sourceId": "syriatv-ar",
@@ -380,7 +387,7 @@
           "link": "https://www.syria.tv/%D8%AE%D8%A7%D8%B5-%D9%85%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D9%85%D8%B5%D8%A7%D8%AF%D8%B1-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D8%A7%D9%81%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%A9-%D9%88%D8%B3%D8%A7%D8%A6%D9%82%D9%8A%D9%87%D8%A7",
           "publishedAt": "2026-12-30T16:25:11.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -392,7 +399,7 @@
           "link": "https://www.syria.tv/%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A8%D8%B1%D9%8A%D8%AF-%D8%AA%D9%81%D8%AA%D8%AA%D8%AD-%D8%AE%D9%85%D8%B3%D8%A9-%D9%85%D9%83%D8%A7%D8%AA%D8%A8-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF-%D8%AE%D9%84%D8%A7%D9%84-%D9%8A%D9%88%D9%85%D9%8A%D9%86",
           "publishedAt": "2026-12-30T15:32:47.000Z",
           "files": [],
-          "seenBefore": false,
+          "seenBefore": true,
           "us": false
         },
         {
@@ -434,56 +441,6 @@
       ]
     },
     {
-      "id": "lebanon",
-      "label": "المسار اللبناني الموازي",
-      "verification": "متنازع عليه — يحتاج تحققاً",
-      "contested": true,
-      "independentSources": 1,
-      "sources": [
-        "تلفزيون سوريا"
-      ],
-      "circles": [
-        "الإعلام السوري المستقل"
-      ],
-      "history": "تطوّر جديد — 1 بند جديد على ملف رُصد سابقاً",
-      "isFollowUp": true,
-      "newItems": 1,
-      "stale": false,
-      "echoed": false,
-      "usItems": 0,
-      "score": 12,
-      "items": [
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "تأكيدا لما نشره تلفزيون سوريا.. الجيش اللبناني: حافلة طرابلس مدنية ولا سلاح فيها",
-          "excerpt": "خلافا لمزاعم الاحتلال الإسرائيلي، أعلن الجيش اللبناني التفاصيل الأولية بشأن الحافلة التي استهدفها الاحتلال في طرابلس بلبنان",
-          "link": "https://www.syria.tv/%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%D8%A7-%D9%84%D9%85%D8%A7-%D9%86%D8%B4%D8%B1%D9%87-%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%AD%D8%A7%D9%81%D9%84%D8%A9-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D9%85%D8%AF%D9%86%D9%8A%D8%A9-%D9%88%D9%84%D8%A7-%D8%B3%D9%84%D8%A7%D8%AD-%D9%81%D9%8A%D9%87%D8%A7",
-          "publishedAt": "2026-12-30T19:57:58.000Z",
-          "files": [
-            "lebanon"
-          ],
-          "seenBefore": false,
-          "us": false
-        },
-        {
-          "source": "تلفزيون سوريا",
-          "sourceId": "syriatv-ar",
-          "circle": "الإعلام السوري المستقل",
-          "title": "مأزق \"حزب الله\" ورسائل التصعيد إلى سوريا",
-          "excerpt": "تتسارع الأحداث على الساحة اللبنانية. فمنذ إعلان الحكومة، في الأول من ديسمبر، قرار إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي، اتجه حزب الله إلى تغيير نمط..",
-          "link": "https://www.syria.tv/%D9%85%D8%A3%D8%B2%D9%82-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D8%B1%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A5%D9%84%D9%89-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-          "publishedAt": "2026-12-30T03:43:06.000Z",
-          "files": [
-            "lebanon"
-          ],
-          "seenBefore": true,
-          "us": false
-        }
-      ]
-    },
-    {
       "id": "sanctions",
       "label": "ملف العقوبات والاعتراف الأمريكي",
       "verification": "مصدر واحد",
@@ -495,7 +452,7 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-30 14:50",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-31 01:36",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
@@ -531,7 +488,7 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-30 21:00",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-31 01:36",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
@@ -567,7 +524,7 @@
       "circles": [
         "الإعلام السوري المستقل"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-30 21:00",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-31 01:36",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
@@ -592,6 +549,42 @@
       ]
     },
     {
+      "id": "lebanon",
+      "label": "المسار اللبناني الموازي",
+      "verification": "متنازع عليه — يحتاج تحققاً",
+      "contested": true,
+      "independentSources": 1,
+      "sources": [
+        "تلفزيون سوريا"
+      ],
+      "circles": [
+        "الإعلام السوري المستقل"
+      ],
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-31 01:36",
+      "isFollowUp": true,
+      "newItems": 0,
+      "stale": true,
+      "echoed": false,
+      "usItems": 0,
+      "score": 2,
+      "items": [
+        {
+          "source": "تلفزيون سوريا",
+          "sourceId": "syriatv-ar",
+          "circle": "الإعلام السوري المستقل",
+          "title": "تأكيدا لما نشره تلفزيون سوريا.. الجيش اللبناني: حافلة طرابلس مدنية ولا سلاح فيها",
+          "excerpt": "خلافا لمزاعم الاحتلال الإسرائيلي، أعلن الجيش اللبناني التفاصيل الأولية بشأن الحافلة التي استهدفها الاحتلال في طرابلس بلبنان",
+          "link": "https://www.syria.tv/%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%D8%A7-%D9%84%D9%85%D8%A7-%D9%86%D8%B4%D8%B1%D9%87-%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%AD%D8%A7%D9%81%D9%84%D8%A9-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D9%85%D8%AF%D9%86%D9%8A%D8%A9-%D9%88%D9%84%D8%A7-%D8%B3%D9%84%D8%A7%D8%AD-%D9%81%D9%8A%D9%87%D8%A7",
+          "publishedAt": "2026-12-30T19:57:58.000Z",
+          "files": [
+            "lebanon"
+          ],
+          "seenBefore": true,
+          "us": false
+        }
+      ]
+    },
+    {
       "id": "diplomacy",
       "label": "الحراك الدبلوماسي حول سوريا",
       "verification": "مصدر واحد",
@@ -603,7 +596,7 @@
       "circles": [
         "المصادر الرسمية السورية"
       ],
-      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-30 21:00",
+      "history": "لا جديد — نفس البنود المرصودة في دورة 2026-12-31 01:36",
       "isFollowUp": true,
       "newItems": 0,
       "stale": true,
